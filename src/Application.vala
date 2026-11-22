@@ -281,7 +281,7 @@ public class Gth.Application : Adw.Application {
 
 	public override bool local_command_line (ref unowned string[] arguments, out int exit_status) {
 		var handled_locally = false;
-		exit_status = 0;
+		exit_status = Posix.EXIT_SUCCESS;
 
 		// Parse command line options.
 		string[] local_arguments = arguments;
@@ -293,7 +293,7 @@ public class Gth.Application : Adw.Application {
 			critical ("Failed to parse arguments: %s", e.message);
 			stderr.printf ("%s", context.get_help (true, null));
 			handled_locally = true;
-			exit_status = 1;
+			exit_status = Posix.EXIT_FAILURE;
 		}
 
 		if (arg_version) {
@@ -314,7 +314,7 @@ public class Gth.Application : Adw.Application {
 		catch (OptionError e) {
 			critical ("Failed to parse arguments: %s", e.message);
 			stderr.printf ("%s", context.get_help (true, null));
-			return 1;
+			return Posix.EXIT_FAILURE;
 		}
 
 		// Exec the command line.
@@ -335,7 +335,7 @@ public class Gth.Application : Adw.Application {
 				open_window (File.new_for_commandline_arg (arg), null, one_per_window);
 			}
 		}
-		return 0;
+		return Posix.EXIT_SUCCESS;
 	}
 
 	public void register_sorter (Gth.SortInfo sorter) {
