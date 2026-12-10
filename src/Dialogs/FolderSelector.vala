@@ -113,7 +113,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 					folder_tree.load_folder.begin (selected_folder);
 				}
 				else {
-					show_message (error.message);
+					show_error (error);
 				}
 			}
 		});
@@ -138,7 +138,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 			try_select_folder (folder_tree.get_selected_file_data ());
 		}
 		catch (Error error) {
-			show_message (error.message);
+			show_error (error);
 		}
 	}
 
@@ -188,7 +188,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 			yield folder_tree.load_folder (catalog, LoadAction.OPEN_NEW_FOLDER);
 		}
 		catch (Error error) {
-			window.show_error (error);
+			show_error (error);
 		}
 		finally {
 			local_job.done ();
@@ -203,7 +203,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 			yield folder_tree.load_folder (catalog, LoadAction.OPEN_NEW_FOLDER);
 		}
 		catch (Error error) {
-			show_message (error.message);
+			show_error (error);
 		}
 		finally {
 			local_job.done ();
@@ -221,9 +221,12 @@ class Gth.FolderSelectorDialog : Adw.Window {
 		return parent;
 	}
 
-	void show_message (string message) {
+	void show_error (Error error) {
 		toast_overlay.dismiss_all ();
-		toast_overlay.add_toast (Util.new_literal_toast (message));
+		var toast = Util.new_toast_for_error (error);
+		if (toast != null) {
+			toast_overlay.add_toast (toast);
+		}
 	}
 
 	[GtkChild] unowned Gth.FolderTree folder_tree;

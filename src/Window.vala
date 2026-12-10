@@ -15,15 +15,10 @@ public class Gth.Window : Adw.ApplicationWindow {
 	}
 
 	public void show_error (Error error) {
-		if ((error is IOError.CANCELLED)
-			|| (error is Gtk.DialogError.DISMISSED)
-			|| (error is Gtk.DialogError.CANCELLED))
-		{
-			return;
+		var toast = Util.new_toast_for_error (error);
+		if (toast != null) {
+			add_toast (toast);
 		}
-		var toast = Util.new_literal_toast (error.message);
-		toast.priority = Adw.ToastPriority.HIGH;
-		add_toast (toast);
 	}
 
 	public void edge_reached (string? msg = null) {

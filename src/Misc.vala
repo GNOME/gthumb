@@ -367,6 +367,18 @@ namespace Gth.Util {
 		return toast;
 	}
 
+	public Adw.Toast? new_toast_for_error (Error error) {
+		if ((error is IOError.CANCELLED)
+			|| (error is Gtk.DialogError.DISMISSED)
+			|| (error is Gtk.DialogError.CANCELLED))
+		{
+			return null;
+		}
+		var toast = Util.new_literal_toast (error.message);
+		toast.priority = Adw.ToastPriority.HIGH;
+		return toast;
+	}
+
 	public static File get_xmp_sidecar (File file) {
 		var uri = file.get_uri ();
 		var sidecar_uri = Util.remove_extension (uri) + ".xmp";

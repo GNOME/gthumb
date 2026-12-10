@@ -70,8 +70,10 @@ class Gth.SearchDialog : Adw.Dialog {
 			changed ();
 		}
 		catch (Error error) {
-			toast_overlay.dismiss_all ();
-			toast_overlay.add_toast (Util.new_literal_toast (error.message));
+			var toast = Util.new_toast_for_error (error);
+			if (toast != null) {
+				toast_overlay.add_toast (toast);
+			}
 		}
 	}
 
