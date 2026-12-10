@@ -954,6 +954,14 @@ gboolean exiv2_can_write_metadata (const char *mime_type) {
 }
 
 
+extern "C"
+gboolean exiv2_can_write_iptc (const char *mime_type) {
+	return (g_content_type_equals (mime_type, "image/jpeg")
+		|| g_content_type_equals (mime_type, "image/tiff")
+		|| g_content_type_equals (mime_type, "image/png"));
+}
+
+
 #if 0
 
 static void dump_exif_data (Exiv2::ExifData &exifData, const char *prefix) {

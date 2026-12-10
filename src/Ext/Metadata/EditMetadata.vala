@@ -83,7 +83,7 @@ class Gth.MetadataDialog : Adw.Dialog {
 		// IPTC
 		var can_write_iptc = true;
 		foreach (var file in files) {
-			if (!Exiv2.can_write_metadata (file.get_content_type ())) {
+			if (!Exiv2.can_write_iptc (file.get_content_type ())) {
 				can_write_iptc = false;
 				break;
 			}
