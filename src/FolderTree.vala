@@ -12,8 +12,12 @@ public class Gth.FolderTree : Gtk.Box {
 			return _show_hidden;
 		}
 		set {
-			_show_hidden = value;
-			reload ();
+			if (_show_hidden != value) {
+				_show_hidden = value;
+				tree_filter.changed (_show_hidden
+					? Gtk.FilterChange.LESS_STRICT
+					: Gtk.FilterChange.MORE_STRICT);
+			}
 		}
 	}
 	public Gth.Sort sort;
@@ -295,7 +299,7 @@ public class Gth.FolderTree : Gtk.Box {
 				if (row != null) {
 					var parent_data = row.item as Gth.FileData;
 					if (parent_data.children_state == ChildrenState.LOADED) {
-						parent_data.children.model.insert_sorted (file_data, sort_func);
+						parent_data.children.model.append (file_data);
 						parent_data.children_changed ();
 					}
 				}
@@ -312,9 +316,24 @@ public class Gth.FolderTree : Gtk.Box {
 		return (load_job != null) && load_job.is_running ();
 	}
 
-	public void set_sort_order (string name, bool inverse) {
-		sort = { name, inverse };
-		reload ();
+	public void set_sort_name (string name) {
+		if (name == sort.name) {
+			return;
+		}
+		sort = { name, sort.inverse };
+		sort_info = app.get_folder_sorter_by_id (sort.name);
+		tree_sorter.changed (Gtk.SorterChange.DIFFERENT);
+		queue_select_current_folder ();
+	}
+
+	public void set_sort_direction (bool inverse) {
+		if (inverse == sort.inverse) {
+			return;
+		}
+		sort = { sort.name, inverse };
+		sort_info = app.get_folder_sorter_by_id (sort.name);
+		tree_sorter.changed (Gtk.SorterChange.INVERTED);
+		queue_select_current_folder ();
 	}
 
 	void collapse_folder_tree () {
@@ -474,32 +493,16 @@ public class Gth.FolderTree : Gtk.Box {
 	}
 
 	void set_file_data_children (FileData file_data, GenericList<FileData> all_children) {
-		// Filter the folders
-		var folders = new GenericList<FileData> ();
-		foreach (unowned var file in all_children) {
-			if (file.info.get_file_type () == FileType.DIRECTORY) {
-				if (!_show_hidden
-					&& file.info.has_attribute (FileAttribute.STANDARD_IS_HIDDEN)
-					&& file.info.get_is_hidden ())
-				{
-					continue;
-				}
-				if (skip_nochild_folders && file.info.get_attribute_boolean ("gthumb::no-child")) {
-					continue;
-				}
-				folders.model.append (file);
-			}
-		}
-
-		// Sort the folders
-		sort_info = app.get_folder_sorter_by_id (sort.name);
-		folders.model.sort (sort_func);
-
 		// Update file_data
 		var file_model = file_data.get_children_model ();
 		file_model.model.remove_all ();
-		foreach (unowned var file in folders) {
-			file_model.model.append (file);
+		foreach (unowned var file in all_children) {
+			if (file.info.get_file_type () == FileType.DIRECTORY) {
+				if (skip_nochild_folders && file.info.get_attribute_boolean ("gthumb::no-child")) {
+					continue;
+				}
+				file_model.model.append (file);
+			}
 		}
 		file_data.children_state = ChildrenState.LOADED;
 		file_data.children_changed ();
@@ -597,10 +600,23 @@ public class Gth.FolderTree : Gtk.Box {
 		expand_parents = new Queue<File>();
 		current_folder_as_root = false;
 
-		tree_model = new Gtk.TreeListModel (visible_roots.model, false, false, (obj) => {
-			var file_data = obj as Gth.FileData;
+		tree_filter = new Gtk.CustomFilter ((obj) => {
+			unowned var file = (FileData) obj;
+			return _show_hidden
+				|| !file.info.has_attribute (FileAttribute.STANDARD_IS_HIDDEN)
+				|| !file.info.get_is_hidden ();
+		});
+
+		tree_sorter = new Gtk.CustomSorter ((a, b) => {
+			return sort_func ((Object) a, (Object) b);
+		});
+
+		tree_model = new Gtk.TreeListModel (visible_roots.model, false, true, (obj) => {
+			unowned var file_data = obj as Gth.FileData;
 			if (file_data != null) {
-				return file_data.get_children_model ().model;
+				var children_model = file_data.get_children_model ().model;
+				var filter_model = new Gtk.FilterListModel (children_model, tree_filter);
+				return new Gtk.SortListModel (filter_model, tree_sorter);
 			}
 			return null;
 		});
@@ -736,4 +752,6 @@ public class Gth.FolderTree : Gtk.Box {
 	bool context_menu_visible;
 	FileSet watched_files;
 	GenericList<FileData> roots;
+	Gtk.Sorter tree_sorter;
+	Gtk.Filter tree_filter;
 }

@@ -24,8 +24,7 @@ public class Gth.SortFoldersDialog : Adw.PreferencesDialog {
 				check_button.group = first_check_button;
 			}
 			check_button.toggled.connect (() => {
-				sort_name = sort_id;
-				browser.folder_tree.set_sort_order (sort_name, inverse_order);
+				browser.folder_tree.set_sort_name (sort_id);
 			});
 			row.add_prefix (check_button);
 			row.activatable_widget = check_button;
@@ -36,8 +35,7 @@ public class Gth.SortFoldersDialog : Adw.PreferencesDialog {
 
 		inverse_order_switch.active = inverse_order;
 		inverse_order_switch.notify["active"].connect (() => {
-			inverse_order = inverse_order_switch.active;
-			browser.folder_tree.set_sort_order (sort_name, inverse_order);
+			browser.folder_tree.set_sort_direction (inverse_order_switch.active);
 		});
 	}
 
