@@ -265,10 +265,16 @@ public class Gth.Browser : Gtk.Box {
 
 	public void set_file_order (string name, bool inverse) {
 		file_sorter.set_order (name, inverse);
+		if (window.current_page == MainWindow.Page.VIEWER) {
+			window.viewer.update_current_file_position ();
+		}
 	}
 
 	public void set_file_inverse_order (bool inverse) {
 		file_sorter.set_inverse (inverse);
+		if (window.current_page == MainWindow.Page.VIEWER) {
+			window.viewer.update_current_file_position ();
+		}
 	}
 
 	void set_sidebar_state (SidebarState state) {
@@ -303,7 +309,10 @@ public class Gth.Browser : Gtk.Box {
 	void set_show_hidden (bool show) {
 		show_hidden_files = show;
 		folder_tree.show_hidden = show_hidden_files;
-		file_filter.update_filter ();
+		file_filter.update_filter (show_hidden_files
+			? Gtk.FilterChange.LESS_STRICT
+			: Gtk.FilterChange.MORE_STRICT
+		);
 		update_total_files ();
 	}
 
@@ -2490,7 +2499,7 @@ public class Gth.FileFilter : Gtk.Filter {
 		visible = new GenericSet<File> (Util.file_hash, Util.file_equal);
 	}
 
-	public void update_filter () {
+	public void update_filter (Gtk.FilterChange filter_change = Gtk.FilterChange.DIFFERENT) {
 		filter = app.add_general_filter (browser.filter_bar.filter);
 		if (!browser.show_hidden_files) {
 			filter.tests.add (new Gth.TestVisible ());

@@ -219,11 +219,7 @@ public class Gth.Viewer : Gtk.Box {
 		}
 	}
 
-	public void list_changed () {
-		update_current_file_position ();
-	}
-
-	void update_current_file_position () {
+	public void update_current_file_position () {
 		if (current_file == null) {
 			return;
 		}
