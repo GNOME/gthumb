@@ -17,7 +17,7 @@ public class Gth.ProgressDialog : Adw.Dialog {
 			// Show older jobs first.
 			return (job_a.id < job_b.id) ? -1 : (job_a.id > job_b.id) ? 1 : 0;
 		}));
-		job_list.bind_model (jobs.model, (obj) => {
+		job_list.bind_model (sorted_model, (obj) => {
 			return new ProgressRow (this, obj as Job);
 		});
 	}
