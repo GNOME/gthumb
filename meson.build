@@ -90,10 +90,14 @@ gstreamer_video_dep = dependency('gstreamer-video-1.0',
   version: gstreamer_version,
   required: false
 )
+gstgtk4_dep = dependency('gstgtk4',
+  required: false
+)
 gstreamer_dep_list = [
   gstreamer_dep,
   gstreamer_plugins_base_dep,
-  gstreamer_video_dep
+  gstreamer_video_dep,
+  gstgtk4_dep
 ]
 
 # libportal
