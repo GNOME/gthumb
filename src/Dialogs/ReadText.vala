@@ -60,7 +60,6 @@ public class Gth.ReadText : Object {
 	string result = null;
 }
 
-
 public delegate bool CheckTextFunc (string value) throws Error;
 public delegate string GenerateTextFunc (string value) throws Error;
 
@@ -71,7 +70,7 @@ public class Gth.TextGenerator {
 }
 
 [GtkTemplate (ui = "/org/gnome/gthumb/ui/entry-dialog.ui")]
-public class Gth.EntryDialog : Adw.Dialog {
+class Gth.EntryDialog : Adw.Dialog {
 	public signal void saved ();
 
 	public unowned CheckTextFunc check_func;
