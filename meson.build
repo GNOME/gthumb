@@ -80,19 +80,14 @@ endif
 
 gstreamer_dep = dependency('gstreamer-1.0',
   version: gstreamer_version,
-  required: false
 )
 gstreamer_plugins_base_dep = dependency('gstreamer-plugins-base-1.0',
   version: gstreamer_version,
-  required: false
 )
 gstreamer_video_dep = dependency('gstreamer-video-1.0',
   version: gstreamer_version,
-  required: false
 )
-gstgtk4_dep = dependency('gstgtk4',
-  required: false
-)
+gstgtk4_dep = dependency('gstgtk4')
 gstreamer_dep_list = [
   gstreamer_dep,
   gstreamer_plugins_base_dep,
