@@ -9,11 +9,11 @@ public class Gth.FolderRow : Adw.ActionRow {
 				var info = vfs.get_display_info (_folder);
 				folder_name.label = info.get_display_name ();
 				folder_icon.set_from_gicon (info.get_symbolic_icon ());
-				folder_icon.visible = true;
+				folder_name.visible = true;
 			}
 			else {
-				folder_name.label = "...";
-				folder_icon.visible = false;
+				folder_icon.set_from_icon_name ("folder-symbolic");
+				folder_name.visible = false;
 			}
 		}
 	}
