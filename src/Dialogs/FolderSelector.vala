@@ -184,7 +184,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 		var local_job = window.new_job ("New Catalog");
 		try {
 			var dialog = new Gth.NewCatalogDialog ();
-			var catalog = yield dialog.new_catalog (get_context_library (), window, local_job);
+			var catalog = yield dialog.new_catalog (get_context_library (), this, local_job);
 			yield folder_tree.load_folder (catalog, LoadAction.OPEN_NEW_FOLDER);
 		}
 		catch (Error error) {
@@ -199,7 +199,7 @@ class Gth.FolderSelectorDialog : Adw.Window {
 		var local_job = window.new_job ("New Catalog");
 		try {
 			var dialog = new Gth.NewCatalogDialog ();
-			var catalog = yield dialog.new_library (get_context_library (), window, local_job);
+			var catalog = yield dialog.new_library (get_context_library (), this, local_job);
 			yield folder_tree.load_folder (catalog, LoadAction.OPEN_NEW_FOLDER);
 		}
 		catch (Error error) {
