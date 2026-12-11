@@ -245,4 +245,13 @@ namespace Gth.Util {
 		}
 		return true;
 	}
+
+	public static int string_index (string[] strv, string str) {
+		for (var i = 0; i < strv.length; i++) {
+			if (strv[i] == str) {
+				return i;
+			}
+		}
+		return -1;
+	}
 }

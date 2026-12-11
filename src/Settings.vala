@@ -114,7 +114,7 @@ const string PREF_PRINT_LAYOUT_COLUMNS = "columns";
 const string PREF_PRINT_UNIT = "unit";
 const string PREF_PRINT_OUTPUT_DIR = "output-dir";
 
-const string PREF_CROP_CUSTOM_RATIO = "custom-ratio";
+const string PREF_CROP_ASPECT_RATIO = "aspect-ratio";
 const string PREF_CROP_GRID_TYPE = "grid-type";
 const string PREF_CROP_GRID_STEP = "grid-step";
 

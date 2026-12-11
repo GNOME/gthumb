@@ -103,7 +103,7 @@ public class Gth.ResizeImage : ImageTool {
 		});
 
 		var aspect_ratio_group = builder.get_object ("aspect_ratio_group") as Gth.AspectRatioGroup;
-		aspect_ratio_group.activate (window, original, true);
+		aspect_ratio_group.activate (window, original, "image");
 		aspect_ratio_group.changed.connect ((local_group, after_rotation) => {
 			update_ratio (after_rotation);
 		});

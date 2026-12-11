@@ -21,25 +21,15 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 		}
 	}
 
-	public new void activate (Gtk.Window window, Gth.Image original, bool activate_image_ratio = false) {
-		entry.icon_release.connect (() => {
-			entry.visible = false;
-			entry.text = "";
-			other_list.visible = true;
-			other_list.selected = 0;
-		});
-		entry.activate.connect ((obj) => {
-			set_other_ratio ();
-			update_ratio ();
-		});
-
+	public new void activate (Gtk.Window window, Gth.Image original, string? state = "none") {
 		ratios = {};
 		descriptions = {};
+		states = {};
 		uint pos = 0;
 
 		ratios += 0;
 		descriptions += C_("Aspect Ratio", "Disabled");
-		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Disabled"), pos), (int) pos);
+		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Disabled"), "none"), (int) pos);
 		pos++;
 
 		var display = window.root.get_display ();
@@ -51,19 +41,19 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 			ratios += (float) geometry.width / geometry.height;
 			descriptions += C_("Aspect Ratio", "Screen");
 			var _description = "%u:%u".printf ((uint) geometry.width, (uint) geometry.height);
-			ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Screen"), pos, _description), (int) pos);
+			ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Screen"), "screen %d".printf (i), _description), (int) pos);
 			pos++;
 		}
 
 		ratios += (float) original.width / original.height;
 		descriptions += C_("Aspect Ratio", "Image");
-		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Image"), pos, "%u:%u".printf (original.width, original.height)), (int) pos);
+		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Image"), "image", "%u:%u".printf (original.width, original.height)), (int) pos);
 		image_pos = pos;
 		pos++;
 
 		ratios += 1;
 		descriptions += C_("Aspect Ratio", "Square");
-		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Square"), pos, "1:1"), (int) pos);
+		ratio_list.insert (new_ratio_row (C_("Aspect Ratio", "Square"), "square", "1:1"), (int) pos);
 		pos++;
 
 		fixed_ratios = pos;
@@ -74,23 +64,38 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 			ratio_names.append (name);
 			ratios += (float) (other.width / other.height);
 			descriptions += name;
+			states += "other " + name;
 		}
 
 		ratio_names.append (C_("Aspect Ratio", "A4"));
 		ratios += (float) (1.0 / Math.sqrt (2));
 		descriptions += C_("Aspect Ratio", "A4");
+		states += "other A4";
 
 		ratio_names.append (_("Other…"));
 		ratios += 0.0f;
 
 		other_list.model = ratio_names;
-		float entry_ratio = float.parse (entry.text);
-		if (entry_ratio != 0) {
-			// Select "Other"
-			other_list.selected = entry_index () - fixed_ratios;
-			other_list.visible = false;
-			entry.visible = true;
+
+		rotated.sensitive = false;
+
+		if (state != null) {
+			set_state (state);
 		}
+
+		// Signals
+
+		entry.icon_release.connect (() => {
+			entry.visible = false;
+			entry.text = "";
+			other_list.visible = true;
+			other_list.selected = 0;
+		});
+		entry.activate.connect ((obj) => {
+			set_other_ratio ();
+			update_ratio ();
+		});
+
 		other_list.notify["selected"].connect ((obj, param) => {
 			set_other_ratio ();
 			var idx = update_ratio ();
@@ -102,13 +107,7 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 				}
 			}
 		});
-
 		rotated.notify["active"].connect (() => update_ratio (true));
-		rotated.sensitive = false;
-
-		if (activate_image_ratio) {
-			set_image_ratio ();
-		}
 	}
 
 	public void disable_ratio () {
@@ -120,15 +119,98 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 		action_group.activate_action ("aspect-ratio", new Variant.string ("%u".printf (image_pos)));
 	}
 
+	public string get_state () {
+		var state = new StringBuilder ();
+		var idx = get_selected_ratio_index ();
+		if (idx == entry_index ()) {
+			state.append ("entry ");
+			state.append (RATIO_FORMAT.printf (ratio));
+		}
+		else {
+			state.append (states[idx]);
+			if ((idx > 0) && rotated.active) {
+				state.append (" rotated");
+			}
+		}
+		return state.str;
+	}
+
+	public void set_state (string state) {
+		var argv = state.split (" ");
+		var arg_idx = 0;
+		string action_state = null;
+		var use_rotated = true;
+		switch (argv[0]) {
+		case "none", "image", "square":
+			action_state = argv[0];
+			break;
+		case "screen":
+			var ratio_idx = -1;
+			arg_idx++;
+			if (arg_idx < argv.length) {
+				action_state = "screen " + argv[arg_idx];
+				ratio_idx = Util.string_index (states, action_state);
+			}
+			if (ratio_idx < 0) {
+				// Screen list can change, if the original screen was not found
+				// use the first screen.
+				action_state = "screen 0";
+				ratio_idx = Util.string_index (states, action_state);
+			}
+			if (ratio_idx < 0) {
+				action_state = null;
+			}
+			break;
+		case "other":
+			var ratio_idx = -1;
+			arg_idx++;
+			if (arg_idx < argv.length) {
+				ratio_idx = Util.string_index (states, "other " + argv[arg_idx]);
+			}
+			if (ratio_idx >= fixed_ratios) {
+				action_state = "other";
+				other_list.selected = ratio_idx - fixed_ratios;
+				other_list.visible = true;
+				entry.visible = false;
+			}
+			break;
+		case "entry":
+			arg_idx++;
+			if (arg_idx < argv.length) {
+				unowned var custom_value = argv[arg_idx];
+				var custom_ratio = 0f;
+				if (float.try_parse (custom_value, out custom_ratio, null)) {
+					entry.text = RATIO_FORMAT.printf (custom_ratio);
+					action_state = "other";
+					if (custom_ratio != 0) {
+						// Select "Other"
+						other_list.selected = entry_index () - fixed_ratios;
+						other_list.visible = false;
+						entry.visible = true;
+						use_rotated = false;
+					}
+				}
+			}
+			break;
+		}
+		if (action_state == null) {
+			// Syntax error.
+			return;
+		}
+		arg_idx++;
+		rotated.active = use_rotated && (arg_idx < argv.length) && (argv[arg_idx] == "rotated");
+		action_group.activate_action ("aspect-ratio", new Variant.string (action_state));
+	}
+
 	uint entry_index () {
 		return ratios.length - 1;
 	}
 
-	Gtk.Widget new_ratio_row (string name, uint idx, string? _description = null) {
+	Gtk.Widget new_ratio_row (string name, string state, string? _description = null) {
 		var row = new Adw.ActionRow ();
 		var check_button = new Gtk.CheckButton ();
 		check_button.action_name = "aspect-ratio-group.aspect-ratio";
-		check_button.action_target = "%u".printf (idx);
+		check_button.action_target = "%s".printf (state);
 		row.add_prefix (check_button);
 		if (_description != null) {
 			var label = new Gtk.Label (_description);
@@ -138,6 +220,7 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 		row.set_title (name);
 		row.activatable = true;
 		row.activatable_widget = check_button;
+		states += state;
 		return row;
 	}
 
@@ -149,7 +232,10 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 			idx = other_list.selected + fixed_ratios;
 		}
 		else {
-			idx = uint.parse (value, 10);
+			var state_idx = Util.string_index (states, value);
+			if (state_idx >= 0) {
+				idx = (uint) state_idx;
+			}
 		}
 		return idx;
 	}
@@ -183,7 +269,6 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 				_description = RATIO_FORMAT.printf (ratio);
 			}
 			else {
-				_description = descriptions[idx];
 				if (rotated.active) {
 					if (idx >= fixed_ratios) {
 						var other = OTHER_RATIOS[idx - fixed_ratios];
@@ -224,6 +309,7 @@ public class Gth.AspectRatioGroup : Adw.PreferencesGroup {
 	SimpleActionGroup action_group;
 	float[] ratios;
 	string[] descriptions;
+	string[] states;
 	uint fixed_ratios;
 	uint image_pos;
 	string _description = null;

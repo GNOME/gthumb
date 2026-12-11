@@ -95,8 +95,7 @@ public class Gth.Crop : ImageTool {
 		});
 
 		var aspect_ratio_group = builder.get_object ("aspect_ratio_group") as Gth.AspectRatioGroup;
-		aspect_ratio_group.custom_ratio = (float) settings.get_double (PREF_CROP_CUSTOM_RATIO);
-		aspect_ratio_group.activate (window, original);
+		aspect_ratio_group.activate (window, original, settings.get_string (PREF_CROP_ASPECT_RATIO));
 		aspect_ratio_group.changed.connect ((local_group, after_rotation) => {
 			update_ratio (after_rotation);
 		});
@@ -131,7 +130,7 @@ public class Gth.Crop : ImageTool {
 
 	public override void before_deactivate () {
 		var aspect_ratio_group = builder.get_object ("aspect_ratio_group") as Gth.AspectRatioGroup;
-		settings.set_double (PREF_CROP_CUSTOM_RATIO, aspect_ratio_group.custom_ratio);
+		settings.set_string (PREF_CROP_ASPECT_RATIO, aspect_ratio_group.get_state ());
 		settings.set_enum (PREF_CROP_GRID_TYPE, selector.grid_type);
 		settings.set_uint (PREF_CROP_GRID_STEP, selector.grid_step);
 		window.editor.sidebar.insert_action_group ("crop", null);
