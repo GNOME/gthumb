@@ -13,6 +13,16 @@ public class Gth.ImageSelector : Object, ImageController {
 		}
 	}
 
+	public uint grid_step {
+		get { return _grid_step; }
+		set {
+			_grid_step = value;
+			if ((view != null) && (_grid_type == GridType.UNIFORM)) {
+				view.queue_draw ();
+			}
+		}
+	}
+
 	public float ratio { get { return _ratio; } }
 
 	public int step {
@@ -821,11 +831,11 @@ public class Gth.ImageSelector : Object, ImageController {
 		case GridType.UNIFORM:
 			color = { 1, 1, 1, 0.6f };
 			stroke = new Gsk.Stroke (0.75f);
-			for (var x = GRID_STEP; x < rect.size.width; x += GRID_STEP) {
+			for (var x = (float) _grid_step; x < rect.size.width; x += _grid_step) {
 				builder.move_to (rect.origin.x + x, rect.origin.y);
 				builder.line_to (rect.origin.x + x, rect.origin.y + rect.size.height);
 			}
-			for (var y = GRID_STEP; y < rect.size.height; y += GRID_STEP) {
+			for (var y = (float) _grid_step; y < rect.size.height; y += _grid_step) {
 				builder.move_to (rect.origin.x, rect.origin.y + y);
 				builder.line_to (rect.origin.x + rect.size.width, rect.origin.y + y);
 			}
@@ -898,6 +908,7 @@ public class Gth.ImageSelector : Object, ImageController {
 		_ratio = 0;
 		_step = 1;
 		_grid_type = GridType.RULE_OF_THIRDS;
+		_grid_step = 100;
 		view = null;
 		active = false;
 		dragging = false;
@@ -958,6 +969,7 @@ public class Gth.ImageSelector : Object, ImageController {
 	Graphene.Point drag_start;
 	Graphene.Rect selection_at_drag_start;
 	GridType _grid_type;
+	uint _grid_step;
 	Gtk.GestureClick click_events;
 	Gtk.EventControllerMotion motion_events;
 	ulong view_resized_id;
@@ -965,6 +977,5 @@ public class Gth.ImageSelector : Object, ImageController {
 
 	const float GOLDEN_RATIO = 1.6180339887f;
 	const float GOLDER_RATIO_FACTOR = (GOLDEN_RATIO / (1.0f + 2.0f * GOLDEN_RATIO));
-	const float GRID_STEP = 100f;
 	const int MAX_GRID_LINES = 50;
 }

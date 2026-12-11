@@ -115,6 +115,8 @@ const string PREF_PRINT_UNIT = "unit";
 const string PREF_PRINT_OUTPUT_DIR = "output-dir";
 
 const string PREF_CROP_CUSTOM_RATIO = "custom-ratio";
+const string PREF_CROP_GRID_TYPE = "grid-type";
+const string PREF_CROP_GRID_STEP = "grid-step";
 
 const string PREF_IMPORT_DESTINATION = "destination";
 const string PREF_IMPORT_AUTOMATIC_SUBFOLDER = "automatic-subfolder";

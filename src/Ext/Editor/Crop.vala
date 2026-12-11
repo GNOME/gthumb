@@ -115,9 +115,15 @@ public class Gth.Crop : ImageTool {
 		var grid_group = builder.get_object ("grid_group") as Gth.GridGroup;
 		grid_group.notify["grid-type"].connect ((obj, _param) => {
 			var local_grid = obj as Gth.GridGroup;
+			selector.grid_step = local_grid.grid_step;
 			selector.grid_type = local_grid.grid_type;
 		});
-		grid_group.grid_type = Gth.GridType.RULE_OF_THIRDS;
+		grid_group.notify["grid-step"].connect ((obj, _param) => {
+			var local_grid = obj as Gth.GridGroup;
+			selector.grid_step = local_grid.grid_step;
+		});
+		grid_group.grid_step = settings.get_uint (PREF_CROP_GRID_STEP);
+		grid_group.grid_type = (Gth.GridType) settings.get_enum (PREF_CROP_GRID_TYPE);
 
 		update_ratio ();
 		selector.changed ();
@@ -126,6 +132,8 @@ public class Gth.Crop : ImageTool {
 	public override void before_deactivate () {
 		var aspect_ratio_group = builder.get_object ("aspect_ratio_group") as Gth.AspectRatioGroup;
 		settings.set_double (PREF_CROP_CUSTOM_RATIO, aspect_ratio_group.custom_ratio);
+		settings.set_enum (PREF_CROP_GRID_TYPE, selector.grid_type);
+		settings.set_uint (PREF_CROP_GRID_STEP, selector.grid_step);
 		window.editor.sidebar.insert_action_group ("crop", null);
 		image_view.controller = null;
 		builder = null;

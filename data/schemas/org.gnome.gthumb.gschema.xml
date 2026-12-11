@@ -187,9 +187,23 @@
     </key>
   </schema>
 
+  <enum id="org.gnome.gthumb.GthGridType">
+    <value nick="none" value="0"/>
+    <value nick="rule-of-thirds" value="1"/>
+    <value nick="golden-ratio" value="2"/>
+    <value nick="center-lines" value="3"/>
+    <value nick="uniform" value="4"/>
+  </enum>
+
   <schema id="org.gnome.gthumb.crop" path="/org/gnome/gthumb/crop/" gettext-domain="gthumb">
     <key name="custom-ratio" type="d">
       <default>0</default>
+    </key>
+    <key name="grid-type" enum="org.gnome.gthumb.GthGridType">
+      <default>'rule-of-thirds'</default>
+    </key>
+    <key name="grid-step" type="u">
+      <default>100</default>
     </key>
   </schema>
 
