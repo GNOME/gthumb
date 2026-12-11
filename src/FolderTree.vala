@@ -492,25 +492,54 @@ public class Gth.FolderTree : Gtk.Box {
 		return true;
 	}
 
-	void set_file_data_children (FileData file_data, GenericList<FileData> all_children) {
-		// Update file_data
+	void set_file_data_children (FileData file_data, GenericList<FileData> children) {
+		// Add and update children list.
+
 		var file_model = file_data.get_children_model ();
-		file_model.model.remove_all ();
-		foreach (unowned var file in all_children) {
-			if (file.info.get_file_type () == FileType.DIRECTORY) {
-				if (skip_nochild_folders && file.info.get_attribute_boolean ("gthumb::no-child")) {
+
+		var old_children = new HashTable<File, FileData> (Util.file_hash, Util.file_equal);
+		foreach (unowned var old_child in file_model) {
+			old_children.set (old_child.file, old_child);
+		}
+
+		foreach (unowned var new_file in children) {
+			var old_file = old_children.get (new_file.file);
+			if (old_file != null) {
+				old_file.update_info (new_file.info);
+			}
+			else if (new_file.info.get_file_type () == FileType.DIRECTORY) {
+				if (skip_nochild_folders && new_file.info.get_attribute_boolean ("gthumb::no-child")) {
 					continue;
 				}
-				file_model.model.append (file);
+				file_model.model.append (new_file);
 			}
 		}
-		file_data.children_state = ChildrenState.LOADED;
+
+		// Remove files not present in new children.
+
+		var new_children = new GenericSet<FileData> (FileData.hash, FileData.equal);
+		foreach (unowned var new_child in children) {
+			new_children.add (new_child);
+		}
+
+		var iter = new ListStoreIterator<FileData> (file_model.model);
+		while (iter.next ()) {
+			var old_file = iter.get ();
+			if (!new_children.contains (old_file)) {
+				iter.remove ();
+			}
+		}
+
+		// Update file data state
+
 		file_data.children_changed ();
+		file_data.children_state = ChildrenState.LOADED;
 		if (expand_file_row (file_data.file)) {
 			watch_directory (file_data, true);
 		}
 
 		// Continue building the folder tree.
+
 		if ((last_expanded != null) && last_expanded.file.equal (file_data.file)) {
 			expand_next_parent_for_current_folder ();
 		}
@@ -611,7 +640,7 @@ public class Gth.FolderTree : Gtk.Box {
 			return sort_func ((Object) a, (Object) b);
 		});
 
-		tree_model = new Gtk.TreeListModel (visible_roots.model, false, true, (obj) => {
+		tree_model = new Gtk.TreeListModel (visible_roots.model, false, false, (obj) => {
 			unowned var file_data = obj as Gth.FileData;
 			if (file_data != null) {
 				if (file_data.visible_children == null) {
