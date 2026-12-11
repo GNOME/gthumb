@@ -470,7 +470,7 @@ public class Gth.FolderTree : Gtk.Box {
 			after_expand_tree ();
 		}
 		else {
-			var iter = last_expanded.children.iterator ();
+			var iter = last_expanded.visible_children.iterator ();
 			var file_data = iter.find_first_item ((file_data) => file_data.file.equal (next_parent));
 			if (file_data != null) {
 				last_expanded = file_data;
@@ -614,9 +614,13 @@ public class Gth.FolderTree : Gtk.Box {
 		tree_model = new Gtk.TreeListModel (visible_roots.model, false, true, (obj) => {
 			unowned var file_data = obj as Gth.FileData;
 			if (file_data != null) {
-				var children_model = file_data.get_children_model ().model;
-				var filter_model = new Gtk.FilterListModel (children_model, tree_filter);
-				return new Gtk.SortListModel (filter_model, tree_sorter);
+				if (file_data.visible_children == null) {
+					var children_model = file_data.get_children_model ().model;
+					var filter_model = new Gtk.FilterListModel (children_model, tree_filter);
+					var sort_model = new Gtk.SortListModel (filter_model, tree_sorter);
+					file_data.visible_children = new IterableList<FileData> (sort_model);
+				}
+				return file_data.visible_children.model;
 			}
 			return null;
 		});

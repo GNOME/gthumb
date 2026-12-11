@@ -81,7 +81,9 @@ public class Gth.FolderTreeItem : Gtk.Box {
 
 	void update_expander_visibility () {
 		expander.hide_expander = file_data.info.get_attribute_boolean ("gthumb::no-child")
-			|| ((file_data.children_state == ChildrenState.LOADED) && file_data.children.is_empty ());
+			|| ((file_data.children_state == ChildrenState.LOADED)
+				&& (file_data.visible_children != null)
+				&& (file_data.visible_children.model.get_n_items () == 0));
 	}
 
 	weak Gth.FolderTree folder_tree;

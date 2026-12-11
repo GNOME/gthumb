@@ -2,12 +2,14 @@ public class Gth.FileData : Object {
 	public File file;
 	public FileInfo info;
 	public GenericList<FileData> children;
+	public IterableList<FileData> visible_children;
 	public ChildrenState children_state { get; set; }
 
 	public FileData (File _file, FileInfo? _info = null) {
 		file = _file;
 		info = (_info != null) ? _info : new FileInfo ();
 		children = null;
+		visible_children = null;
 		children_state = ChildrenState.NONE;
 	}
 
