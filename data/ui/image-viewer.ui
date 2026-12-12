@@ -74,7 +74,7 @@
     </child>
     <child>
       <object class="GtkMenuButton" id="zoom_button">
-        <property name="direction">down</property>
+        <property name="direction">up</property>
         <property name="icon-name">gth-zoom-menu-symbolic</property>
         <style>
           <class name="flat"/>
