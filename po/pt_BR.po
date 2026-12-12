@@ -20,9 +20,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gthumb\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/issues/\n"
-"POT-Creation-Date: 2026-09-02 19:40+0000\n"
-"PO-Revision-Date: 2026-09-07 16:17-0300\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
+"POT-Creation-Date: 2026-12-12 08:37+0000\n"
+"PO-Revision-Date: 2026-12-12 06:26-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -30,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 "X-DL-Lang: pt_BR\n"
 "X-DL-Module: gthumb\n"
@@ -213,7 +213,7 @@ msgstr "Abrir com"
 #: data/ui/convert-dialog.ui:14 data/ui/folder-selector-dialog.ui:28
 #: data/ui/format-dialog.ui:15 data/ui/importer-dialog.ui:33
 #: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14
-#: src/Browser.vala:2275 src/Ext/Color/ColorSelector.vala:64
+#: src/Browser.vala:2179 src/Ext/Color/ColorSelector.vala:64
 #: src/Ext/FileManager/FileManager.vala:23
 #: src/Ext/FileManager/OverwriteDialog.vala:125
 #: src/Ext/FileManager/OverwriteDialog.vala:132
@@ -277,12 +277,12 @@ msgid "Location"
 msgstr "Local"
 
 #: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24
-#: data/ui/viewer.ui:233 src/Ext/Shortcuts/Shortcuts.vala:241
+#: data/ui/viewer.ui:242 src/Ext/Shortcuts/Shortcuts.vala:241
 msgid "Save"
 msgstr "Salvar"
 
 #: data/ui/bookmarks-dialog.ui:51 data/ui/catalog-dialog.ui:40
-#: data/ui/entry-dialog.ui:22 data/ui/filter-editor-page.ui:33
+#: data/ui/filename-dialog.ui:51 data/ui/filter-editor-page.ui:33
 #: data/ui/rename-dialog.ui:44 data/ui/rename-dialog.ui:180
 #: data/ui/script-editor-page.ui:30 src/Application.vala:105
 #: src/Application.vala:128 src/DefaultTests.vala:100
@@ -301,6 +301,7 @@ msgid "_Open…"
 msgstr "Abrir…"
 
 #: data/ui/browser-menu.ui:14 data/ui/editor-menu.ui:14
+#: data/ui/viewer-menu.ui:14
 msgid "Open _Clipboard"
 msgstr "Abrir _área de transferência"
 
@@ -308,7 +309,7 @@ msgstr "Abrir _área de transferência"
 msgid "_Import Files…"
 msgstr "_Importar arquivos…"
 
-#: data/ui/browser-menu.ui:24
+#: data/ui/browser-menu.ui:24 data/ui/viewer-menu.ui:24
 msgid "_Sort Files"
 msgstr "Ordenar arquivos"
 
@@ -316,51 +317,51 @@ msgstr "Ordenar arquivos"
 msgid "_Sort Folders"
 msgstr "Ordenar pastas"
 
-#: data/ui/browser-menu.ui:32
+#: data/ui/browser-menu.ui:32 data/ui/viewer-menu.ui:28
 msgid "_Hidden Files"
 msgstr "Arquivos _ocultos"
 
 #: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20
 #: data/ui/preferences-dialog.ui:4 data/ui/preferences-dialog.ui:19
-#: data/ui/viewer-menu.ui:24 src/Ext/Shortcuts/Shortcuts.vala:136
+#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:136
 msgid "Preferences"
 msgstr "Preferências"
 
 #: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24
-#: data/ui/viewer-menu.ui:28 src/Ext/Shortcuts/Shortcuts.vala:137
+#: data/ui/viewer-menu.ui:38 src/Ext/Shortcuts/Shortcuts.vala:137
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de teclado"
 
 #: data/ui/browser-menu.ui:46 data/ui/editor-menu.ui:28
-#: data/ui/viewer-menu.ui:32
+#: data/ui/viewer-menu.ui:42
 msgid "About Thumbnails"
 msgstr "Sobre miniaturas"
 
-#: data/ui/browser-preferences.ui:17
+#: data/ui/browser-preferences.ui:21
 msgid "Thumbnail Size"
 msgstr "Tamanho da miniatura"
 
-#: data/ui/browser-preferences.ui:42
+#: data/ui/browser-preferences.ui:46
 msgid "Caption"
 msgstr "Legenda"
 
-#: data/ui/browser-preferences.ui:45
+#: data/ui/browser-preferences.ui:49
 msgid "First Row"
 msgstr "Primeira linha"
 
-#: data/ui/browser-preferences.ui:52
+#: data/ui/browser-preferences.ui:56
 msgid "Second Row"
 msgstr "Segunda linha"
 
-#: data/ui/browser-preferences.ui:59
+#: data/ui/browser-preferences.ui:63
 msgid "Third Row"
 msgstr "Terceira linha"
 
-#: data/ui/browser-preferences.ui:68
+#: data/ui/browser-preferences.ui:72
 msgid "Behavior"
 msgstr "Comportamento"
 
-#: data/ui/browser-preferences.ui:71 src/Application.vala:652
+#: data/ui/browser-preferences.ui:75 src/Application.vala:654
 msgid "Open files in fullscreen mode"
 msgstr "Abrir arquivos em modo tela cheia"
 
@@ -374,7 +375,7 @@ msgstr "Pastas"
 msgid "Catalogs"
 msgstr "Catálogos"
 
-#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:177
+#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:179
 #: src/Ext/Shortcuts/Shortcut.vala:265
 msgid "Selections"
 msgstr "Seleções"
@@ -400,7 +401,7 @@ msgstr "Recarregar"
 msgid "Catalog Properties"
 msgstr "Propriedades do catálogo"
 
-#: data/ui/browser.ui:255 src/Browser.vala:353
+#: data/ui/browser.ui:255 src/Browser.vala:361
 msgid "Reorder Files"
 msgstr "Reordenar arquivos"
 
@@ -415,18 +416,18 @@ msgstr "Apresentação"
 msgid "File Properties"
 msgstr "Propriedades do arquivo"
 
-#: data/ui/browser.ui:285 data/ui/viewer.ui:88
+#: data/ui/browser.ui:285 data/ui/viewer.ui:97
 #: src/Ext/Shortcuts/Shortcuts.vala:156 src/Ext/Shortcuts/Shortcuts.vala:213
 msgid "Edit Image"
 msgstr "Editar imagem"
 
-#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:95
+#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:104
 #: src/Ext/Shortcuts/Shortcuts.vala:177 src/MainWindow.vala:349
 msgid "Edit Comment"
 msgstr "Editar comentário"
 
 #: data/ui/browser.ui:298 data/ui/scripts-dialog.ui:4
-#: data/ui/scripts-dialog.ui:11 data/ui/viewer.ui:101
+#: data/ui/scripts-dialog.ui:11 data/ui/viewer.ui:110
 #: src/Ext/Tools/FileActions.vala:19
 msgid "Tools"
 msgstr "Ferramentas"
@@ -441,11 +442,11 @@ msgid "Open Fullscreen"
 msgstr "Abrir em tela cheia"
 
 #: data/ui/browser.ui:425 data/ui/browser.ui:575 data/ui/browser.ui:640
-#: data/ui/browser.ui:680 data/ui/viewer.ui:225
+#: data/ui/browser.ui:680 data/ui/viewer.ui:234
 msgid "Open in New Window"
 msgstr "Abrir em nova janela"
 
-#: data/ui/browser.ui:429 data/ui/viewer.ui:229
+#: data/ui/browser.ui:429 data/ui/viewer.ui:238
 msgid "Open _With…"
 msgstr "Abrir com…"
 
@@ -455,12 +456,12 @@ msgstr "Abrir pasta"
 
 #: data/ui/browser.ui:440 data/ui/print-layout-dialog.ui:4
 #: data/ui/print-layout-dialog.ui:339 data/ui/print-layout-dialog.ui:393
-#: data/ui/viewer.ui:245 src/Ext/Print/PrintImages.vala:61
+#: data/ui/viewer.ui:254 src/Ext/Print/PrintImages.vala:61
 #: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:428
 msgid "Print"
 msgstr "Imprimir"
 
-#: data/ui/browser.ui:444 data/ui/viewer.ui:250
+#: data/ui/browser.ui:444 data/ui/viewer.ui:259
 #: src/Ext/Shortcuts/Shortcuts.vala:183 src/MainWindow.vala:333
 msgid "Set as Desktop Background"
 msgstr "Definir como plano de fundo"
@@ -473,7 +474,7 @@ msgstr "Cortar"
 
 #. Translators: it's a verb, as in "Copy Files"
 #: data/ui/browser.ui:457 data/ui/browser.ui:602
-#: data/ui/file-property-view.ui:32 data/ui/viewer.ui:258
+#: data/ui/file-property-view.ui:32 data/ui/viewer.ui:267
 #: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:166
 msgid "Copy"
 msgstr "Copiar"
@@ -491,19 +492,19 @@ msgstr "Colar"
 msgid "Select All"
 msgstr "Selecionar tudo"
 
-#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:274
+#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:283
 msgid "Copy To…"
 msgstr "Copiar para…"
 
 #: data/ui/browser.ui:478 data/ui/browser.ui:617 data/ui/browser.ui:666
-#: data/ui/viewer.ui:278
+#: data/ui/viewer.ui:287
 msgid "Move To…"
 msgstr "Mover para…"
 
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
-#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:283
-#: src/Browser.vala:2176 src/Browser.vala:2239
+#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
+#: src/Browser.vala:2080 src/Browser.vala:2143
 #: src/Ext/Shortcuts/Shortcuts.vala:170 src/MainWindow.vala:383
 msgid "Rename"
 msgstr "Renomear"
@@ -513,42 +514,42 @@ msgstr "Renomear"
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:288
+#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:297
 #: src/Ext/Shortcuts/Shortcuts.vala:175
 msgid "Move to Trash"
 msgstr "Mover para a lixeira"
 
 #: data/ui/browser.ui:500 data/ui/browser.ui:632 data/ui/browser.ui:672
 #: data/ui/filter-row.ui:63 data/ui/script-row.ui:40
-#: data/ui/template-token-row.ui:219 data/ui/viewer.ui:292
+#: data/ui/template-token-row.ui:219 data/ui/viewer.ui:301
 msgid "Delete"
 msgstr "Excluir"
 
-#: data/ui/browser.ui:507 data/ui/viewer.ui:299
+#: data/ui/browser.ui:507 data/ui/viewer.ui:308
 msgid "Add to Selection"
 msgstr "Adicionar à seleção"
 
-#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:302
+#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:311
 msgid "Selection 1"
 msgstr "Seleção 1"
 
-#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:308
+#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:317
 msgid "Selection 2"
 msgstr "Seleção 2"
 
-#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:314
+#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:323
 msgid "Selection 3"
 msgstr "Seleção 3"
 
-#: data/ui/browser.ui:529 data/ui/viewer.ui:321
+#: data/ui/browser.ui:529 data/ui/viewer.ui:330
 msgid "Add to Catalog…"
 msgstr "Adicionar ao catálogo…"
 
-#: data/ui/browser.ui:536 data/ui/viewer.ui:328
+#: data/ui/browser.ui:536 data/ui/viewer.ui:337
 msgid "Remove from Selection"
 msgstr "Remover da seleção"
 
-#: data/ui/browser.ui:541 data/ui/viewer.ui:333
+#: data/ui/browser.ui:541 data/ui/viewer.ui:342
 msgid "Remove from Catalog"
 msgstr "Remover do catálogo"
 
@@ -580,15 +581,15 @@ msgstr "Nova biblioteca"
 msgid "Catalog"
 msgstr "Catálogo"
 
-#: data/ui/catalog-dialog.ui:23 data/ui/entry-dialog.ui:60
+#: data/ui/catalog-dialog.ui:23 data/ui/filename-dialog.ui:34
 #: data/ui/filter-editor-page.ui:14 data/ui/script-command-page.ui:14
-#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:236
-#: src/Ext/Image/ImageViewer.vala:292 src/Viewer.vala:161
+#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:250
+#: src/Ext/Image/ImageViewer.vala:310 src/Viewer.vala:161
 msgid "_Save"
 msgstr "_Salvar"
 
 #: data/ui/catalog-dialog.ui:45 data/ui/importer-dialog.ui:91
-#: data/ui/metadata-dialog.ui:89 src/Application.vala:149
+#: data/ui/metadata-dialog.ui:89 src/Application.vala:150
 msgid "Date"
 msgstr "Data"
 
@@ -615,7 +616,7 @@ msgctxt "Position"
 msgid "Top"
 msgstr "Topo"
 
-#: data/ui/convert-dialog.ui:4 src/Application.vala:247 src/MainWindow.vala:413
+#: data/ui/convert-dialog.ui:4 src/Application.vala:249 src/MainWindow.vala:413
 msgid "Convert Format"
 msgstr "Converter formato"
 
@@ -693,7 +694,7 @@ msgstr "Arquivos"
 msgid "Delete imported files from source"
 msgstr "Excluir arquivos importados da fonte"
 
-#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:238
+#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:247
 msgid "Save As…"
 msgstr "Salvar como…"
 
@@ -753,7 +754,7 @@ msgstr "Transformar"
 msgid "Resize"
 msgstr "Redimensiona"
 
-#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:146
+#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:153
 #: src/Ext/Shortcuts/Shortcuts.vala:251
 msgid "Crop"
 msgstr "Recortar"
@@ -763,8 +764,8 @@ msgstr "Recortar"
 msgid "Rotate"
 msgstr "Girar"
 
-#: data/ui/editor.ui:37 data/ui/viewer.ui:60
-#: src/Ext/Shortcuts/Shortcuts.vala:186 src/Viewer.vala:470
+#: data/ui/editor.ui:37 data/ui/viewer.ui:69
+#: src/Ext/Shortcuts/Shortcuts.vala:186 src/Viewer.vala:473
 msgid "Fullscreen"
 msgstr "Tela cheia"
 
@@ -781,6 +782,14 @@ msgstr "Mover para baixo"
 #: data/ui/file-property-view.ui:36
 msgid "Copy Raw Value"
 msgstr "Copiar Valor Bruto"
+
+#: data/ui/filename-dialog.ui:61
+msgid "Automatic Filename"
+msgstr "Nome de arquivo automático"
+
+#: data/ui/filename-dialog.ui:78
+msgid "Select _File…"
+msgstr "_Selecionar arquivo…"
 
 #: data/ui/filter-editor-page.ui:4
 msgid "Filter"
@@ -814,16 +823,12 @@ msgstr "Ascendente"
 msgid "Descending"
 msgstr "Descendente"
 
-#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:25
+#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:23
 #: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:161
 msgid "Filters"
 msgstr "Filtros"
 
-#: data/ui/filters-dialog.ui:15
-msgid "General Filter"
-msgstr "Filtro geral"
-
-#: data/ui/filters-dialog.ui:34 data/ui/scripts-dialog.ui:33
+#: data/ui/filters-dialog.ui:32 data/ui/scripts-dialog.ui:33
 #: data/ui/search-source-editor-group.ui:13 data/ui/template-page.ui:49
 #: data/ui/test-expr-editor-group.ui:13 src/Dialogs/FolderSelector.vala:95
 msgid "_Add"
@@ -864,7 +869,7 @@ msgstr "Abrir a pasta pessoal"
 msgid "Reuse the active window to open files"
 msgstr "Reusar a janela ativa para abrir arquivos"
 
-#: data/ui/general-preferences.ui:64 src/Browser.vala:2526
+#: data/ui/general-preferences.ui:64 src/Browser.vala:2376
 msgid "Terminal"
 msgstr "Terminal"
 
@@ -969,7 +974,9 @@ msgstr "200%"
 msgid "300%"
 msgstr "300%"
 
+#. Images
 #: data/ui/images-preferences.ui:4 src/DefaultTests.vala:35
+#: src/Dialogs/ReadFilename.vala:238
 #: src/Ext/Preferences/PreferencesDialog.vala:7
 #: src/Ext/Print/PrintLayout.vala:92 src/Ext/Tools/FileActions.vala:17
 msgid "Images"
@@ -1056,7 +1063,7 @@ msgstr "Lento"
 msgid "Save only cha_nged fields"
 msgstr "Salvar so_mente campos alterados"
 
-#: data/ui/metadata-dialog.ui:46 src/Application.vala:147
+#: data/ui/metadata-dialog.ui:46 src/Application.vala:148
 msgid "Comment"
 msgstr "Comentário"
 
@@ -1067,12 +1074,12 @@ msgid "Metadata"
 msgstr "Metadados"
 
 #: data/ui/metadata-dialog.ui:73 data/ui/template-token-row.ui:174
-#: src/Application.vala:146 src/DefaultTests.vala:172
+#: src/Application.vala:147 src/DefaultTests.vala:172
 #: src/Ext/Template/TemplateTokenRow.vala:215
 msgid "Title"
 msgstr "Título"
 
-#: data/ui/metadata-dialog.ui:81 src/Application.vala:148
+#: data/ui/metadata-dialog.ui:81 src/Application.vala:149
 #: src/DefaultTests.vala:222
 msgid "Place"
 msgstr "Lugar"
@@ -1081,7 +1088,7 @@ msgstr "Lugar"
 msgid "Time of Day"
 msgstr "Hora do dia"
 
-#: data/ui/metadata-dialog.ui:99 src/Application.vala:151
+#: data/ui/metadata-dialog.ui:99 src/Application.vala:152
 #: src/DefaultTests.vala:196
 msgid "Rating"
 msgstr "Classificação"
@@ -1092,7 +1099,7 @@ msgid "IPTC"
 msgstr "IPTC"
 
 # Mantive Copyright porque é mais usado no Brasil do que Direito Autoral.
-#: data/ui/metadata-dialog.ui:115 src/Application.vala:153
+#: data/ui/metadata-dialog.ui:115 src/Application.vala:154
 msgid "Copyright"
 msgstr "Direito autorial"
 
@@ -1249,7 +1256,7 @@ msgstr "Modelo"
 msgid "First Index"
 msgstr "Primeiro índice"
 
-#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:26
+#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:36
 msgid "None"
 msgstr "Nenhum"
 
@@ -1309,7 +1316,7 @@ msgid "Preserve Aspect Ratio"
 msgstr "Preservar proporção"
 
 #. Translators: width and height of images or videos.
-#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:141
+#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:142
 msgid "Pixels"
 msgstr "Pixels"
 
@@ -1356,7 +1363,7 @@ msgstr "Desenhe uma linha na imagem para definir o alinhamento."
 
 #. stdout.printf ("> %s (pos: %u)\n", file_data.get_display_name (), file_data.get_position ());
 #. Translators: section for the file saving options in the preferences dialog.
-#: data/ui/savers-preferences.ui:4 src/Browser.vala:2466
+#: data/ui/savers-preferences.ui:4 src/Browser.vala:2336
 #: src/Ext/Preferences/PreferencesDialog.vala:10
 msgid "Saving"
 msgstr "Salvar"
@@ -1412,7 +1419,7 @@ msgid "Scripts"
 msgstr "Scripts"
 
 #. Translators: noun (not verb)
-#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:104
+#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:106
 msgctxt "Noun"
 msgid "Search"
 msgstr "Pesquisar"
@@ -1457,7 +1464,7 @@ msgstr "Pressione uma combinação de teclas a usar como atalho."
 msgid "Press Esc to cancel"
 msgstr "Pressione Esc para cancelar"
 
-#: data/ui/shortcut-row.ui:52 src/Browser.vala:2276
+#: data/ui/shortcut-row.ui:52 src/Browser.vala:2180
 #: src/Ext/FileManager/FileManager.vala:24
 msgid "_Delete"
 msgstr "E_xcluir"
@@ -1552,6 +1559,22 @@ msgstr "Escolha uma regra para adicionar ao filtro."
 #: data/ui/text-viewer-dialog.ui:4 src/Ext/Scripts/Script.vala:106
 msgid "Details"
 msgstr "Detalhes"
+
+# Referente a extensões
+#: data/ui/tiff-preferences.ui:12
+msgctxt "Compression"
+msgid "Disabled"
+msgstr "Desabilitada"
+
+#: data/ui/tiff-preferences.ui:13
+msgctxt "Compression"
+msgid "Lossless"
+msgstr "Sem perdas"
+
+#: data/ui/tiff-preferences.ui:14
+msgctxt "Compression"
+msgid "JPEG"
+msgstr "JPEG"
 
 #: data/ui/tiff-preferences.ui:22
 msgid "Horizontal Resolution"
@@ -1671,6 +1694,10 @@ msgstr "Obtém uma captura de tela"
 msgid "Playback Speed"
 msgstr "Velocidade da reprodução"
 
+#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:276
+msgid "Normal Speed"
+msgstr "Velocidade normal"
+
 #: data/ui/videos-preferences.ui:4 src/DefaultTests.vala:47
 #: src/Ext/Preferences/PreferencesDialog.vala:8
 msgid "Videos"
@@ -1692,10 +1719,6 @@ msgstr "Respeitar orientação"
 msgid "Screenshots"
 msgstr "Capturas de tela"
 
-#: data/ui/viewer-menu.ui:14 src/Ext/Shortcuts/Shortcuts.vala:179
-msgid "Open Clipboard"
-msgstr "Abrir área de transferência"
-
 #: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:208
 #: src/Ext/Shortcuts/Shortcuts.vala:269
 msgid "Previous File"
@@ -1706,23 +1729,23 @@ msgstr "Arquivo anterior"
 msgid "Next File"
 msgstr "Próximo arquivo"
 
-#: data/ui/viewer.ui:44 src/Ext/Shortcuts/Shortcuts.vala:214
+#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:214
 msgid "View Thumbnails"
 msgstr "Ver miniaturas"
 
-#: data/ui/viewer.ui:51 src/Ext/Shortcuts/Shortcuts.vala:215
+#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:215
 msgid "Adapt Window to Content"
 msgstr "Adaptar a janela ao conteúdo"
 
-#: data/ui/viewer.ui:81 src/FilePropertyView.vala:216
+#: data/ui/viewer.ui:90 src/FilePropertyView.vala:216
 msgid "Properties"
 msgstr "Propriedades"
 
-#: data/ui/viewer.ui:262
+#: data/ui/viewer.ui:271
 msgid "Copy Image"
 msgstr "Copiar imagem"
 
-#: data/ui/viewer.ui:267 src/Ext/Shortcuts/Shortcuts.vala:288
+#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:288
 msgid "Copy Frame"
 msgstr "Copiar quadro"
 
@@ -1768,114 +1791,116 @@ msgstr "Tipo"
 msgid "Folder"
 msgstr "Pastas"
 
-#: src/Application.vala:142
+#: src/Application.vala:143
 msgid "Duration"
 msgstr "Duração"
 
-#: src/Application.vala:143
+#: src/Application.vala:144
 msgid "Color Profile"
 msgstr "Perfil de cor"
 
-#: src/Application.vala:144
+#: src/Application.vala:145
 msgid "Frames"
 msgstr "Quadros"
 
-#: src/Application.vala:150 src/TagEntry.vala:73
+#: src/Application.vala:151 src/TagEntry.vala:73
 msgid "Tags"
 msgstr "Etiquetas"
 
-#: src/Application.vala:154
+#: src/Application.vala:155
 msgid "Author"
 msgstr "Autor"
 
-#: src/Application.vala:155
+#: src/Application.vala:156
 msgid "Coordinates"
 msgstr "Coordenadas"
 
-#: src/Application.vala:157
+#: src/Application.vala:158
 msgid "Camera Model"
 msgstr "Modelo da câmera"
 
-#: src/Application.vala:158 src/lib/exiv2-utils.cpp:686
+#: src/Application.vala:159 src/lib/exiv2-utils.cpp:686
 msgid "Exposure"
 msgstr "Exposição"
 
-#: src/Application.vala:159
+#: src/Application.vala:160
 msgid "Aperture"
 msgstr "Abertura"
 
-#: src/Application.vala:160
+#: src/Application.vala:161
 msgid "ISO Speed"
 msgstr "Velocidade da ISO"
 
-#: src/Application.vala:161
+#: src/Application.vala:162
 msgid "Exposure Time"
 msgstr "Tempo de exposição"
 
-#: src/Application.vala:162
+#: src/Application.vala:163
 msgid "Shutter Speed"
 msgstr "Velocidade do obturador"
 
-#: src/Application.vala:163
+#: src/Application.vala:164
 msgid "Focal Length"
 msgstr "Distância focal"
 
-#: src/Application.vala:164
+#: src/Application.vala:165
 msgid "Flash"
 msgstr "Flash"
 
-#: src/Application.vala:245 src/Ext/Image/ImageViewer.vala:484
-#: src/Ext/Image/ImageViewer.vala:497 src/Ext/Shortcuts/Shortcuts.vala:258
-#: src/MainWindow.vala:829
+#: src/Application.vala:247 src/Ext/Image/ImageViewer.vala:502
+#: src/Ext/Image/ImageViewer.vala:515 src/Ext/Shortcuts/Shortcuts.vala:258
+#: src/MainWindow.vala:939
 msgid "Rotate Right"
 msgstr "Girar para direita"
 
-#: src/Application.vala:246 src/Ext/Shortcuts/Shortcuts.vala:259
-#: src/MainWindow.vala:817
+#: src/Application.vala:248 src/Ext/Shortcuts/Shortcuts.vala:259
+#: src/MainWindow.vala:927
 msgid "Rotate Left"
 msgstr "Girar para esquerda"
 
-#: src/Application.vala:248 src/MainWindow.vala:398
+#: src/Application.vala:250 src/MainWindow.vala:398
 msgid "Resize Images"
 msgstr "Redimensionar imagens"
 
-#: src/Application.vala:249 src/MainWindow.vala:865
+#: src/Application.vala:251 src/MainWindow.vala:975
 msgid "Clear Metadata"
 msgstr "Limpar metadados"
 
-#: src/Application.vala:250 src/MainWindow.vala:841
+#: src/Application.vala:252 src/MainWindow.vala:951
 msgid "Rotate Physically"
 msgstr "Girar fisicamente"
 
-#: src/Application.vala:252
+#: src/Application.vala:254
 msgid "Reset EXIF Orientation"
 msgstr "Restaurar a orientação EXIF"
 
-#: src/Application.vala:254 src/MainWindow.vala:877
+#: src/Application.vala:256 src/MainWindow.vala:987
 msgid "Update Thumbnail"
 msgstr "Atualizar miniatura"
 
-#: src/Application.vala:417 src/DefaultTests.vala:23
+#. All Files
+#: src/Application.vala:419 src/DefaultTests.vala:23
+#: src/Dialogs/ReadFilename.vala:246
 msgid "All Files"
 msgstr "Todos arquivos"
 
-#: src/Application.vala:634
+#: src/Application.vala:636
 msgid "Show the application version"
 msgstr "Mostrar versão da aplicação"
 
-#: src/Application.vala:643
+#: src/Application.vala:645
 msgid "Open a new window"
 msgstr "Abre uma nova janela"
 
-#: src/Application.vala:662
+#: src/Application.vala:664
 msgid "[FILE…] [DIRECTORY…]"
 msgstr "[ARQUIVO…] [DIRETÓRIO…]"
 
-#: src/Application.vala:666
+#: src/Application.vala:668
 msgid "— Image Browser and Viewer"
 msgstr "— Visualizador e navegador de imagens"
 
-#: src/Application.vala:729
+#: src/Application.vala:731
 msgid "translator-credits"
 msgstr ""
 "Enrico Nicoletto <hiko@duck.com>\n"
@@ -1887,114 +1912,107 @@ msgstr ""
 "Viviani Ap. dos Santos <vivi_olivetti@brfree.com.br>\n"
 "Matheus Barbosa <mdpb.matheus@gmail.com>\n"
 "Álvaro Burns\n"
-"Renan de Jesus Melo <renanjmelo@gmail.com>"
+"Renan de Jesus Melo <renanjmelo@gmail.com>\n"
+"Juliano de Souza Camargo <julianosc@pm.me>"
 
 #: src/Browser.vala:47
 msgid "Path"
 msgstr "Caminho"
 
-#: src/Browser.vala:353
+#: src/Browser.vala:361
 msgid "Drag Files"
 msgstr "Arrastar arquivos"
 
-#: src/Browser.vala:508
+#: src/Browser.vala:516
 msgid "No Matches"
 msgstr "Sem correspondências"
 
-#: src/Browser.vala:516
+#: src/Browser.vala:524
 msgid "No Files Found"
 msgstr "Nenhum arquivo encontrado"
 
-#: src/Browser.vala:520
+#: src/Browser.vala:528
 msgid "Empty Catalog"
 msgstr "Catálogo vazio"
 
-#: src/Browser.vala:524
+#: src/Browser.vala:532
 msgid "Empty Selection"
 msgstr "Seleção vazia"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:531
+#: src/Browser.vala:539
 #, c-format
 msgid "Use %s to add files to selection %u"
 msgstr "Usar %s para adicionar arquivos à seleção %u"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:540
+#: src/Browser.vala:548
 #, c-format
 msgid "Use %s to view selection %u"
 msgstr "Usar %s para ver a seleção %u"
 
-#: src/Browser.vala:553
+#: src/Browser.vala:561
 msgid "Empty Folder"
 msgstr "Pasta vazia"
 
-#: src/Browser.vala:591
+#: src/Browser.vala:599
 msgid "_Add To Bookmarks"
 msgstr "_Adicionar aos marcadores"
 
-#: src/Browser.vala:595
+#: src/Browser.vala:603
 msgid "_Edit Bookmarks…"
 msgstr "_Editar marcadores…"
 
 #. Show a message on the browser.
-#: src/Browser.vala:929 src/Ext/Import/ImportFiles.vala:63
+#: src/Browser.vala:937 src/Ext/Import/ImportFiles.vala:63
 #: src/Ext/Search/UpdateSearch.vala:34
 msgid "Searching Files"
 msgstr "Buscando arquivos"
 
-#: src/Browser.vala:956 src/Browser.vala:983 src/Browser.vala:1766
-#: src/Browser.vala:2002
+#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1687
+#: src/Browser.vala:1924
 #, c-format
 msgid "Updating %s"
 msgstr "Atualizando %s"
 
-#: src/Browser.vala:1054 src/Browser.vala:1231
+#: src/Browser.vala:1152 src/MainWindow.vala:1029
 msgid "Pasting Files"
 msgstr "Colando arquivos"
 
-#: src/Browser.vala:1072 src/Browser.vala:2112
-msgid "Cannot move files here"
-msgstr "Não foi possível mover arquivos para cá"
-
-#: src/Browser.vala:1079
-msgid "Duplicating Files"
-msgstr "Duplicando arquivos"
-
-#: src/Browser.vala:1594 src/Browser.vala:1598 src/Browser.vala:2487
-#: src/Browser.vala:2497 src/MainWindow.vala:257 src/MainWindow.vala:329
-#: src/MainWindow.vala:692 src/MainWindow.vala:705 src/MainWindow.vala:813
-#: src/MainWindow.vala:825 src/MainWindow.vala:837 src/MainWindow.vala:849
-#: src/MainWindow.vala:861 src/MainWindow.vala:873 src/MainWindow.vala:885
-#: src/MainWindow.vala:896 src/MainWindow.vala:934 src/MainWindow.vala:945
-#: src/MainWindow.vala:956 src/MainWindow.vala:967
+#: src/Browser.vala:1515 src/Browser.vala:1519 src/MainWindow.vala:257
+#: src/MainWindow.vala:329 src/MainWindow.vala:695 src/MainWindow.vala:705
+#: src/MainWindow.vala:777 src/MainWindow.vala:790 src/MainWindow.vala:923
+#: src/MainWindow.vala:935 src/MainWindow.vala:947 src/MainWindow.vala:959
+#: src/MainWindow.vala:971 src/MainWindow.vala:983 src/MainWindow.vala:995
+#: src/MainWindow.vala:1006 src/MainWindow.vala:1068 src/MainWindow.vala:1079
+#: src/MainWindow.vala:1090 src/MainWindow.vala:1101 src/MainWindow.vala:1159
 msgid "No files selected"
 msgstr "Nenhum arquivo selecionado"
 
 #. Note: changed_files are in folder_tree.current_children as well.
 #. Get the etag as well to avoid to reload an image saved by the editor.
-#: src/Browser.vala:1804
+#: src/Browser.vala:1725
 msgid "Updating Files"
 msgstr "Atualizando arquivos"
 
-#: src/Browser.vala:2068
+#: src/Browser.vala:1990
 msgid "Adding Files"
 msgstr "Adicionando arquivos"
 
-#: src/Browser.vala:2068 src/MainWindow.vala:613
+#: src/Browser.vala:1990 src/MainWindow.vala:644
 msgid "Moving Files"
 msgstr "Movendo arquivos"
 
-#: src/Browser.vala:2156
+#: src/Browser.vala:2060
 msgid "New Folder"
 msgstr "Nova pasta"
 
-#: src/Browser.vala:2156 src/Ext/Catalogs/NewCatalogDialog.vala:3
+#: src/Browser.vala:2060 src/Ext/Catalogs/NewCatalogDialog.vala:3
 #: src/Ext/Catalogs/NewCatalogDialog.vala:13
 msgid "_Create"
 msgstr "_Criar"
 
-#: src/Browser.vala:2239 src/Ext/FileManager/OverwriteDialog.vala:94
+#: src/Browser.vala:2143 src/Ext/FileManager/OverwriteDialog.vala:94
 #: src/Ext/FileManager/OverwriteDialog.vala:127
 #: src/Ext/FileManager/OverwriteDialog.vala:135
 #: src/Ext/FileManager/OverwriteDialog.vala:149
@@ -2004,20 +2022,20 @@ msgid "_Rename"
 msgstr "_Renomear"
 
 #. Ask confirmation
-#: src/Browser.vala:2270 src/Ext/FileManager/FileManager.vala:8
+#: src/Browser.vala:2174 src/Ext/FileManager/FileManager.vala:8
 msgid "Delete Permanently?"
 msgstr "Excluir permanentemente?"
 
-#: src/Browser.vala:2272 src/Ext/FileManager/FileManager.vala:12
+#: src/Browser.vala:2176 src/Ext/FileManager/FileManager.vala:12
 #, c-format
 msgid "This action is not reversable. Do you want to delete <i>%s</i>?"
 msgstr "Esta ação não é reversível. Você quer apagar <i>%s</i>?"
 
-#: src/Browser.vala:2307
+#: src/Browser.vala:2211
 msgid "Source and destination are the same"
 msgstr "Fonte e destino são os mesmos"
 
-#: src/Browser.vala:2340 src/Ext/Image/ImageViewer.vala:645
+#: src/Browser.vala:2244 src/Ext/Image/ImageViewer.vala:663
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2061,37 +2079,23 @@ msgstr "Nenhuma aplicação disponível para esse tipo de arquivo"
 msgid "_Move"
 msgstr "_Mover"
 
-#: src/Dialogs/FolderSelector.vala:143
+#: src/Dialogs/FolderSelector.vala:147
 msgid "No file selected"
 msgstr "Nenhum arquivo selecionado"
 
 #. Cannot copy to libraries.
-#: src/Dialogs/FolderSelector.vala:148
+#: src/Dialogs/FolderSelector.vala:152
 #: src/Ext/Bookmarks/BookmarksDialog.vala:67
 msgid "Invalid location"
 msgstr "Local inválido"
 
-#: src/Dialogs/ReadFilename.vala:17
-msgid "Automatic Filename"
-msgstr "Nome de arquivo automático"
-
-#: src/Dialogs/ReadFilename.vala:27
-msgid "Enter a file extension"
-msgstr "Digite uma extensão de arquivo"
-
-#: src/Dialogs/ReadFilename.vala:31
-#: src/Ext/Tools/Internal/ImageRotation.vala:112 src/ImageSaver.vala:66
-#: src/ImageSaver.vala:71
-msgid "Cannot save this kind of files"
-msgstr "Não foi possível salvar este tipo de arquivo"
-
-#: src/Dialogs/ReadFilename.vala:37
-msgid "Name already used"
-msgstr "Nome já usado"
-
-#: src/Dialogs/ReadText.vala:125
+#: src/Dialogs/ReadFilename.vala:185
 msgid "Enter a value"
 msgstr "Digite um valor"
+
+#: src/Dialogs/ReadFilename.vala:211
+msgid "Name already used"
+msgstr "Nome já usado"
 
 #: src/Ext/Bookmarks/Bookmarks.vala:10
 msgid "Locations"
@@ -2102,7 +2106,7 @@ msgid "Location already saved"
 msgstr "Local já usado"
 
 #: src/Ext/Bookmarks/BookmarksDialog.vala:5
-#: src/Ext/Filters/FiltersDialog.vala:30
+#: src/Ext/Filters/FiltersDialog.vala:11
 #: src/Ext/Filters/TestExprEditorGroup.vala:25
 #: src/Ext/Scripts/ScriptsDialog.vala:8
 #: src/Ext/Search/SearchSourceEditorGroup.vala:8
@@ -2177,46 +2181,46 @@ msgid "Equalize"
 msgstr "Equalizar"
 
 # Referente a extensões
-#: src/Ext/Editor/AspectRatioGroup.vala:41
-#: src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:31
+#: src/Ext/Editor/AspectRatioGroup.vala:32
 msgctxt "Aspect Ratio"
 msgid "Disabled"
 msgstr "Desabilitadas"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:52
-#: src/Ext/Editor/AspectRatioGroup.vala:54
+#: src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:44
 msgctxt "Aspect Ratio"
 msgid "Screen"
 msgstr "Tela"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:59
-#: src/Ext/Editor/AspectRatioGroup.vala:60
+#: src/Ext/Editor/AspectRatioGroup.vala:49
+#: src/Ext/Editor/AspectRatioGroup.vala:50
 msgctxt "Aspect Ratio"
 msgid "Image"
 msgstr "Imagem"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:65
-#: src/Ext/Editor/AspectRatioGroup.vala:66
+#: src/Ext/Editor/AspectRatioGroup.vala:55
+#: src/Ext/Editor/AspectRatioGroup.vala:56
 #: src/Ext/Filters/TestAspectRatio.vala:169
 msgctxt "Aspect Ratio"
 msgid "Square"
 msgstr "Quadrado"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:79
-#: src/Ext/Editor/AspectRatioGroup.vala:81
+#: src/Ext/Editor/AspectRatioGroup.vala:70
+#: src/Ext/Editor/AspectRatioGroup.vala:72
 #: src/Ext/Filters/TestAspectRatio.vala:180
 msgctxt "Aspect Ratio"
 msgid "A4"
 msgstr "A4"
 
 #. Translators: choose another value
-#: src/Ext/Editor/AspectRatioGroup.vala:83
+#: src/Ext/Editor/AspectRatioGroup.vala:75
 #: src/Ext/Filters/TestAspectRatio.vala:89
 #: src/Ext/Template/TemplateTokenRow.vala:57
 msgid "Other…"
 msgstr "Outros…"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:193
+#: src/Ext/Editor/AspectRatioGroup.vala:278
 #, c-format
 msgid "%s (Rotated)"
 msgstr "%s (Rotacionado)"
@@ -2231,19 +2235,19 @@ msgstr "Mosaico"
 msgid "Blur"
 msgstr "Desfocado"
 
-#: src/Ext/Editor/GridGroup.vala:27
+#: src/Ext/Editor/GridGroup.vala:37
 msgid "Rule of Thirds"
 msgstr "Regra de três"
 
-#: src/Ext/Editor/GridGroup.vala:28
+#: src/Ext/Editor/GridGroup.vala:38
 msgid "Golden Ratio"
 msgstr "Proporção áurea"
 
-#: src/Ext/Editor/GridGroup.vala:29
+#: src/Ext/Editor/GridGroup.vala:39
 msgid "Center Lines"
 msgstr "Linhas centrais"
 
-#: src/Ext/Editor/GridGroup.vala:30
+#: src/Ext/Editor/GridGroup.vala:40
 msgid "Uniform"
 msgstr "Uniformizar"
 
@@ -2435,6 +2439,10 @@ msgstr "Personalizar…"
 msgid "Name is empty"
 msgstr "Nome está vazio"
 
+#: src/Ext/Filters/GeneralFilterRow.vala:3
+msgid "General Filter"
+msgstr "Filtro geral"
+
 #: src/Ext/Filters/Test.vala:56
 msgid "Greater Than"
 msgstr "é maior que"
@@ -2515,48 +2523,58 @@ msgstr "inclui apenas"
 msgid "Not Includes"
 msgstr "não inclui"
 
+#. var chooser = new Gtk.FileDialog ();
+#. chooser.title = _("Save File");
+#. chooser.accept_label = _("_Save");
+#. chooser.initial_folder = initial_folder;
+#. chooser.filters = get_file_filters_for_saving ();
+#. chooser.initial_name = default_value;
+#. new_file = yield chooser.save (window, local_job.cancellable);
+#. var basename = new_file.get_basename ();
+#. var ext = Util.check_extension_for_saving (basename);
+#. app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 #. Ask the filename
-#: src/Ext/Image/ImageViewer.vala:236 src/Ext/Image/ImageViewer.vala:292
+#: src/Ext/Image/ImageViewer.vala:250 src/Ext/Image/ImageViewer.vala:310
 msgid "Save File"
 msgstr "Salvar arquivo"
 
-#: src/Ext/Image/ImageViewer.vala:271
+#: src/Ext/Image/ImageViewer.vala:289
 #, c-format
 msgid "Saving %s"
 msgstr "Salvando %s"
 
-#: src/Ext/Image/ImageViewer.vala:303 src/FolderTree.vala:81
-#: src/MainWindow.vala:1086
+#: src/Ext/Image/ImageViewer.vala:321 src/FolderTree.vala:85
+#: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "Não há suporte ao tipo de arquivo"
 
-#: src/Ext/Image/ImageViewer.vala:458 src/Ext/Shortcuts/Shortcuts.vala:257
+#: src/Ext/Image/ImageViewer.vala:476 src/Ext/Shortcuts/Shortcuts.vala:257
 msgid "Horizontal Flip"
 msgstr "Espelhar horizontalmente"
 
-#: src/Ext/Image/ImageViewer.vala:471 src/Ext/Shortcuts/Shortcuts.vala:256
+#: src/Ext/Image/ImageViewer.vala:489 src/Ext/Shortcuts/Shortcuts.vala:256
 msgid "Vertical Flip"
 msgstr "Espelhar verticalmente"
 
-#: src/Ext/Image/ImageViewer.vala:636 src/Ext/Video/VideoViewer.vala:658
+#: src/Ext/Image/ImageViewer.vala:654 src/Ext/Video/VideoViewer.vala:658
 msgid "Copying to the Clipboard"
 msgstr "Copiando para a área de transferência"
 
-#: src/Ext/Image/ImageViewer.vala:644 src/Ext/Video/VideoViewer.vala:675
+#: src/Ext/Image/ImageViewer.vala:662 src/Ext/Video/VideoViewer.vala:675
 msgid "Copied to the Clipboard"
 msgstr "Copiado para a área de transferência"
 
-#: src/Ext/Import/ImportFiles.vala:230
+#: src/Ext/Import/ImportFiles.vala:233
 #, c-format
 msgid "The operation requires %s of space, but only %s are available on “%s”."
 msgstr ""
 "A operação requer %s de espaço, porém apenas %s está disponível em “%s”."
 
-#: src/Ext/Import/ImportFiles.vala:244
+#: src/Ext/Import/ImportFiles.vala:247
 msgid "Not enough free space"
 msgstr "O espaço disponível é insuficiente"
 
-#: src/Ext/Import/ImportFiles.vala:247 src/Ext/Shortcuts/Shortcuts.vala:206
+#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:206
 msgid "Close"
 msgstr "Fechar"
 
@@ -2676,7 +2694,7 @@ msgstr "TIFF"
 msgid "WEBP"
 msgstr "WEBP"
 
-#: src/Ext/Scripts/Script.vala:262
+#: src/Ext/Scripts/Script.vala:266
 #, c-format
 msgid "Command exited abnormally with status %d"
 msgstr "Comando saiu anormalmente com o status %d"
@@ -2706,7 +2724,7 @@ msgid "Last Search"
 msgstr "Última pesquisa"
 
 #. Translators: %u is replaced with a number
-#: src/Ext/Selections/Selection.vala:167
+#: src/Ext/Selections/Selection.vala:169 src/Viewer.vala:844
 #, c-format
 msgid "Selection %u"
 msgstr "Seleção %u"
@@ -2782,6 +2800,10 @@ msgstr "Mover arquivos"
 #: src/Ext/Shortcuts/Shortcuts.vala:176
 msgid "Delete Files"
 msgstr "Excluir arquivos"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:179
+msgid "Open Clipboard"
+msgstr "Abrir área de transferência"
 
 #: src/Ext/Shortcuts/Shortcuts.vala:181
 msgid "Open with Gimp"
@@ -2948,10 +2970,6 @@ msgstr "Apresentar mais rápido"
 msgid "Play Slower"
 msgstr "Apresentar mais lento"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:276
-msgid "Normal Speed"
-msgstr "Velocidade normal"
-
 #: src/Ext/Shortcuts/Shortcuts.vala:278
 msgid "Go Forward 1 Second"
 msgstr "Avançar 1 segundo"
@@ -2996,8 +3014,8 @@ msgstr "Voltar 5 minutos"
 msgid "Select None"
 msgstr "Selecionar nenhum"
 
-#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:123
-#: src/FolderTree.vala:254 src/Viewer.vala:56 src/Viewer.vala:126
+#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:127
+#: src/FolderTree.vala:258 src/Viewer.vala:56 src/Viewer.vala:126
 #, c-format
 msgid "Loading %s"
 msgstr "Carregando %s"
@@ -3041,6 +3059,11 @@ msgstr "Tipo de arquivo desconhecido"
 #: src/ImageLoader.vala:167
 msgid "No suitable loader available for this file type"
 msgstr "Nenhum carregador adequado para esse tipo de arquivo"
+
+#: src/Ext/Tools/Internal/ImageRotation.vala:112 src/ImageSaver.vala:66
+#: src/ImageSaver.vala:71 src/Misc.vala:525
+msgid "Cannot save this kind of files"
+msgstr "Não foi possível salvar este tipo de arquivo"
 
 #: src/Ext/Tools/Internal/ResizeImages.vala:47
 msgid "Original"
@@ -3129,23 +3152,31 @@ msgstr "Lendo área de transferência"
 msgid "Clipboard"
 msgstr "Área de transferência"
 
-#: src/MainWindow.vala:553 src/MainWindow.vala:568 src/MainWindow.vala:583
+#: src/MainWindow.vala:572 src/MainWindow.vala:850
+msgid "Cannot move files here"
+msgstr "Não foi possível mover arquivos para cá"
+
+#: src/MainWindow.vala:584 src/MainWindow.vala:599 src/MainWindow.vala:614
 msgid "Deleting Files"
 msgstr "Excluindo arquivos"
 
-#: src/MainWindow.vala:598
+#: src/MainWindow.vala:629
 msgid "Copying Files"
 msgstr "Copiando arquivos"
 
-#: src/MainWindow.vala:853
+#: src/MainWindow.vala:857
+msgid "Duplicating Files"
+msgstr "Duplicando arquivos"
+
+#: src/MainWindow.vala:963
 msgid "Clear EXIF Rotation"
 msgstr "Limpar rotação EXIF"
 
-#: src/MainWindow.vala:989
+#: src/MainWindow.vala:1123
 msgid "No images selected"
 msgstr "Nenhuma imagem selecionada"
 
-#: src/MainWindow.vala:1035
+#: src/MainWindow.vala:1211
 #, c-format
 msgid "Application '%s' not found"
 msgstr "Aplicação '%s' não encontrada"
@@ -3153,6 +3184,10 @@ msgstr "Aplicação '%s' não encontrada"
 #: src/Misc.vala:196
 msgid "Unknown"
 msgstr "Desconhecido"
+
+#: src/Misc.vala:522
+msgid "Enter a file extension"
+msgstr "Digite uma extensão de arquivo"
 
 #: src/TimeRow.vala:25
 msgid "Now"
@@ -3170,12 +3205,12 @@ msgstr "Se você não salvar, as alterações serão permanentemente perdidas."
 msgid "_Discard"
 msgstr "_Descartar"
 
-#: src/Viewer.vala:456
+#: src/Viewer.vala:459
 msgid "Exit Fullscreen"
 msgstr "Sair da tela cheia"
 
 #. Translators: text added to the window title when the image is modified and unsaved.
-#: src/Viewer.vala:527
+#: src/Viewer.vala:539
 msgid "modified"
 msgstr "modificado"
 
@@ -3183,8 +3218,8 @@ msgstr "modificado"
 msgid "(invalid value)"
 msgstr "(valor inválido)"
 
-#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1421
-#: src/lib/exiv2-utils.cpp:1444 src/lib/io/load-gif.c:138
+#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1429
+#: src/lib/exiv2-utils.cpp:1452 src/lib/io/load-gif.c:138
 msgid "Invalid file format"
 msgstr "Formato de arquivo inválido"
 
@@ -3495,9 +3530,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Current folder and its s_ub-folders"
 #~ msgstr "Pasta atual e suas s_ubpastas"
-
-#~ msgid "_Selected files"
-#~ msgstr "Arquivos _selecionados"
 
 #~ msgid "Write to Disc"
 #~ msgstr "Gravar em disco"
