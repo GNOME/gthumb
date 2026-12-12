@@ -233,19 +233,37 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 				default_value = default_value_no_ext + "." + last_extension;
 			}
 
+			var initial_folder = window.viewer.current_file.file.get_parent ();
+
+			// var chooser = new Gtk.FileDialog ();
+			// chooser.title = _("Save File");
+			// chooser.accept_label = _("_Save");
+			// chooser.initial_folder = initial_folder;
+			// chooser.filters = get_file_filters_for_saving ();
+			// chooser.initial_name = default_value;
+			// new_file = yield chooser.save (window, local_job.cancellable);
+
+			// var basename = new_file.get_basename ();
+			// var ext = Util.check_extension_for_saving (basename);
+			// app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
+
 			var read_filename = new ReadFilename (_("Save File"), _("_Save"));
 			read_filename.default_value = default_value;
 			read_filename.check_extension = true;
-			var basename = yield read_filename.read_value (window, local_job);
+			read_filename.check_exists = true;
+			read_filename.folder = initial_folder;
+			read_filename.select_folder = true;
+			new_file = yield read_filename.read_file (window, local_job);
 
+			var basename = new_file.get_basename ();
 			var ext = Util.get_extension (basename);
 			app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 
-			var folder = window.viewer.current_file.file.get_parent ();
-			new_file = folder.get_child_for_display_name (basename);
+			new_file = initial_folder.get_child_for_display_name (basename);
 		}
 		catch (Error error) {
 			window.show_error (error);
+			new_file = null;
 		}
 		finally {
 			local_job.done ();
@@ -292,7 +310,7 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 				var read_filename = new ReadFilename (_("Save File"), _("_Save"));
 				read_filename.default_value = file_data.info.get_edit_name ();
 				read_filename.check_extension = true;
-				var basename = yield read_filename.read_value (window, local_job);
+				var basename = yield read_filename.read_basename (window, local_job);
 				file_data.rename_from_display_name (basename);
 				file_data.info.set_attribute_boolean (PrivateAttribute.ASK_FILENAME_WHEN_SAVING, false);
 				new_filename = true;

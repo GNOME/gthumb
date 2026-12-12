@@ -323,3 +323,7 @@ label.test-options {
 .test-options > dropdown {
 	padding: 0;
 }
+
+.action-area {
+	padding: 24px;
+}

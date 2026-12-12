@@ -2059,7 +2059,7 @@ public class Gth.Browser : Gtk.Box {
 		try {
 			var read_filename = new ReadFilename (_("New Folder"), _("_Create"));
 			read_filename.check_exists = true;
-			var basename = yield read_filename.read_value (window, local_job);
+			var basename = yield read_filename.read_basename (window, local_job);
 			var folder = folder_tree.context_file.file.get_child_for_display_name (basename);
 			yield Files.make_directory_async (folder, local_job.cancellable);
 			yield open_location_async (folder, LoadAction.OPEN_NEW_FOLDER);
@@ -2081,7 +2081,7 @@ public class Gth.Browser : Gtk.Box {
 			read_filename.folder = parent;
 			read_filename.check_exists = true;
 			read_filename.default_value = folder_tree.context_file.info.get_edit_name ();
-			var basename = yield read_filename.read_value (window, local_job);
+			var basename = yield read_filename.read_basename (window, local_job);
 			var new_folder = parent.get_child_for_display_name (basename);
 			yield old_folder.move_async (new_folder, FileCopyFlags.NONE, Priority.DEFAULT, local_job.cancellable, null);
 			app.events.file_renamed (old_folder, new_folder);
@@ -2144,7 +2144,7 @@ public class Gth.Browser : Gtk.Box {
 			read_filename.folder = old_gio_file.get_parent ();
 			read_filename.check_exists = true;
 			read_filename.default_value = folder_tree.context_file.info.get_edit_name ();
-			var basename = yield read_filename.read_value (window, local_job);
+			var basename = yield read_filename.read_basename (window, local_job);
 			File new_file;
 			if (folder_tree.context_file.get_content_type () == "gthumb/library") {
 				new_file = old_file.get_parent ().get_child_for_display_name (basename);

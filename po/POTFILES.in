@@ -33,11 +33,11 @@ data/ui/editor-menu.ui
 data/ui/editor-palette.ui
 data/ui/editor-sidebar.ui
 data/ui/editor.ui
-data/ui/entry-dialog.ui
 data/ui/file-action-row.ui
 data/ui/file-grid.ui
 data/ui/file-property-item.ui
 data/ui/file-property-view.ui
+data/ui/filename-dialog.ui
 data/ui/filter-bar.ui
 data/ui/filter-editor-page.ui
 data/ui/filter-row.ui
@@ -104,6 +104,7 @@ data/ui/viewer-menu.ui
 data/ui/viewer-status.ui
 data/ui/viewer.ui
 data/ui/webp-preferences.ui
+src/ActionArea.vala
 src/ActionList.vala
 src/ActionPopover.vala
 src/Application.vala
@@ -116,7 +117,6 @@ src/DestinationRow.vala
 src/Dialogs/AppSelector.vala
 src/Dialogs/FolderSelector.vala
 src/Dialogs/ReadFilename.vala
-src/Dialogs/ReadText.vala
 src/Dialogs/SortFilesDialog.vala
 src/Dialogs/SortFoldersDialog.vala
 src/Dialogs/TextViewer.vala

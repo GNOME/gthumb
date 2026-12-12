@@ -821,6 +821,7 @@ public class Gth.Application : Adw.Application {
 		typeof (Gth.FolderRow).ensure ();
 		typeof (Gth.SwipeableView).ensure ();
 		typeof (Gth.GeneralFilterRow).ensure ();
+		typeof (Gth.ActionArea).ensure ();
 	}
 
 	const int MAX_IO_WORKERS = 4;

@@ -106,9 +106,9 @@
     <file preprocess="xml-stripblanks">avif-preferences.ui</file>
     <file preprocess="xml-stripblanks">bookmark-row.ui</file>
     <file preprocess="xml-stripblanks">bookmarks-dialog.ui</file>
+    <file preprocess="xml-stripblanks">browser.ui</file>
     <file preprocess="xml-stripblanks">browser-menu.ui</file>
     <file preprocess="xml-stripblanks">browser-preferences.ui</file>
-    <file preprocess="xml-stripblanks">browser.ui</file>
     <file preprocess="xml-stripblanks">catalog-dialog.ui</file>
     <file preprocess="xml-stripblanks">censor-image.ui</file>
     <file preprocess="xml-stripblanks">color-picker.ui</file>
@@ -116,13 +116,13 @@
     <file preprocess="xml-stripblanks">crop.ui</file>
     <file preprocess="xml-stripblanks">destination-row.ui</file>
     <file preprocess="xml-stripblanks">device-dialog.ui</file>
+    <file preprocess="xml-stripblanks">editor.ui</file>
     <file preprocess="xml-stripblanks">editor-menu.ui</file>
     <file preprocess="xml-stripblanks">editor-palette.ui</file>
     <file preprocess="xml-stripblanks">editor-sidebar.ui</file>
-    <file preprocess="xml-stripblanks">editor.ui</file>
-    <file preprocess="xml-stripblanks">entry-dialog.ui</file>
     <file preprocess="xml-stripblanks">file-action-row.ui</file>
     <file preprocess="xml-stripblanks">file-grid.ui</file>
+    <file preprocess="xml-stripblanks">filename-dialog.ui</file>
     <file preprocess="xml-stripblanks">file-property-item.ui</file>
     <file preprocess="xml-stripblanks">file-property-view.ui</file>
     <file preprocess="xml-stripblanks">filter-bar.ui</file>
@@ -186,9 +186,9 @@
     <file preprocess="xml-stripblanks">unknown-viewer.ui</file>
     <file preprocess="xml-stripblanks">videos-preferences.ui</file>
     <file preprocess="xml-stripblanks">video-viewer.ui</file>
+    <file preprocess="xml-stripblanks">viewer.ui</file>
     <file preprocess="xml-stripblanks">viewer-menu.ui</file>
     <file preprocess="xml-stripblanks">viewer-status.ui</file>
-    <file preprocess="xml-stripblanks">viewer.ui</file>
     <file preprocess="xml-stripblanks">webp-preferences.ui</file>
   </gresource>
 </gresources>

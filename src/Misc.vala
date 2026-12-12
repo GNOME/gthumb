@@ -515,4 +515,15 @@ namespace Gth.Util {
 		}
 		return value;
 	}
+
+	public static string check_extension_for_saving (string basename) throws Error {
+		var ext = Util.get_extension (basename);
+		if (ext == null) {
+			throw new IOError.FAILED (_("Enter a file extension"));
+		}
+		if (!app.can_save_extension (ext)) {
+			throw new IOError.FAILED (_("Cannot save this kind of files"));
+		}
+		return ext;
+	}
 }

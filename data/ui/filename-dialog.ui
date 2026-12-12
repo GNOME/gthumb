@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <template class="GthFilenameDialog">
+    <property name="content-width">700</property>
+    <property name="default-widget">save_button</property>
+    <child>
+      <object class="GtkShortcutController">
+        <property name="scope">managed</property>
+        <child>
+          <object class="GtkShortcut">
+            <property name="trigger">Escape|&lt;Ctrl&gt;w</property>
+            <property name="action">action(window.close)</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkShortcut">
+            <property name="trigger">&lt;Ctrl&gt;o</property>
+            <property name="action">action(dialog.select-folder)</property>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="AdwToastOverlay" id="toast_overlay">
+        <child>
+          <object class="AdwToolbarView">
+            <child type="top">
+              <object class="AdwHeaderBar"/>
+            </child>
+            <child type="bottom">
+              <object class="GthActionArea">
+                <child>
+                  <object class="GtkButton" id="save_button">
+                    <property name="label" translatable="yes">_Save</property>
+                    <property name="use_underline">true</property>
+                    <style>
+                      <class name="suggested-action"/>
+                      <class name="pill"/>
+                    </style>
+                    <signal name="clicked" handler="on_save_clicked"/>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <property name="content">
+              <object class="AdwPreferencesPage">
+                <child>
+                  <object class="AdwPreferencesGroup">
+                    <child>
+                      <object class="AdwEntryRow" id="entry">
+                        <property name="title" translatable="yes">Name</property>
+                        <property name="activates-default">true</property>
+                        <child type="suffix">
+                          <object class="GtkBox">
+                            <property name="spacing">6</property>
+                            <child>
+                              <object class="GtkButton" id="generator_button">
+                                <property name="icon-name">gth-script-symbolic</property>
+                                <property name="valign">center</property>
+                                <property name="visible">false</property>
+                                <property name="tooltip-text" translatable="yes">Automatic Filename</property>
+                                <style>
+                                  <class name="flat"/>
+                                </style>
+                                <signal name="clicked" handler="on_generator_clicked"/>
+                              </object>
+                            </child>
+                          </object>
+                        </child>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkBox">
+                        <property name="halign">end</property>
+                        <property name="margin-top">12</property>
+                        <child>
+                          <object class="GtkButton" id="select_file_button">
+                            <property name="label" translatable="yes">Select _File…</property>
+                            <property name="use_underline">true</property>
+                            <property name="action-name">dialog.select-folder</property>
+                            <property name="visible">false</property>
+                          </object>
+                        </child>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </property>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>
