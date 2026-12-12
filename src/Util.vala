@@ -1,9 +1,14 @@
 namespace Gth.Util {
-	// 'video/mp4' -> 'video/*'
 	public static string get_generic_type (string content_type) {
+		// All the camera raw formats are subtypes of 'image/x-dcraw'.
+		if (ContentType.is_a (content_type, "image/x-dcraw")) {
+			return "image/x-dcraw";
+		}
+		// 'video/mp4' -> 'video/*'
 		var end = content_type.index_of_char ('/');
-		if (end < 0)
+		if (end < 0) {
 			return content_type;
+		}
 		return content_type.substring (0, end + 1) + "*";
 	}
 

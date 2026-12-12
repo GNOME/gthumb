@@ -213,10 +213,6 @@ public class Gth.Application : Adw.Application {
 #endif
 #if HAVE_LIBRAW
 		register_image_loader ("image/x-dcraw", load_raw);
-		register_image_loader ("image/x-canon-cr2", load_raw);
-		register_image_loader ("image/x-canon-crw", load_raw);
-		register_image_loader ("image/x-fuji-raf", load_raw);
-		register_image_loader ("image/x-olympus-orf", load_raw);
 #endif
 
 		external_loaders = new HashTable<string, Gth.LoadFileFunc>(str_hash, str_equal);
@@ -467,7 +463,16 @@ public class Gth.Application : Adw.Application {
 	}
 
 	public LoadFunc? get_load_func (string content_type) {
-		return loaders.get (content_type);
+		var load_func = loaders.get (content_type);
+		if (load_func == null) {
+			// Raw Formats -> 'image/x-dcraw'
+			var generic_type = Util.get_generic_type (content_type);
+			load_func = loaders.get (generic_type);
+			if (load_func != null) {
+				loaders.set (content_type, load_func);
+			}
+		}
+		return load_func;
 	}
 
 	public void register_external_loader (string content_type, LoadFileFunc func, GLib.Type viewer_type) {

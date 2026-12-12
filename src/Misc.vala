@@ -118,13 +118,13 @@ namespace Gth.Util {
 			if (result_uncertain) {
 				content_type = null;
 			}
-			if ((content_type == null)
-				|| (content_type == "application/xml")
-				|| (content_type == "image/tiff"))
-			{
-				if (file != null) {
-					content_type = Util.guess_content_type_from_name (file.get_basename ());
-				}
+		}
+		if ((content_type == null)
+			|| (content_type == "application/xml")
+			|| (content_type == "image/tiff"))
+		{
+			if (file != null) {
+				content_type = Util.guess_content_type_from_name (file.get_basename ());
 			}
 		}
 		return content_type;
