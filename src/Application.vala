@@ -483,16 +483,16 @@ public class Gth.Application : Adw.Application {
 	}
 
 	public LoadFileFunc? get_load_file_func (string content_type) {
-		LoadFileFunc func = null;
-		if (!external_loaders.contains (content_type)) {
+		var load_func = external_loaders.get (content_type);
+		if (load_func == null) {
 			// 'video/mp4' -> 'video/*'
 			var generic_type = Util.get_generic_type (content_type);
-			func = external_loaders.get (generic_type);
-			if (func != null) {
-				external_loaders.set (content_type, func);
+			load_func = external_loaders.get (generic_type);
+			if (load_func != null) {
+				external_loaders.set (content_type, load_func);
 			}
 		}
-		return external_loaders.get (content_type);
+		return load_func;
 	}
 
 	public void register_image_saver (string content_type, SaveFunc func, GLib.Type options_type) {
