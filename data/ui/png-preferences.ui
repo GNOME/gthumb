@@ -10,8 +10,8 @@
               <object class="GtkScale">
                 <property name="adjustment">compression_adjustment</property>
                 <property name="digits">0</property>
-                <property name="draw-value">false</property>
                 <property name="round-digits">1</property>
+                <property name="draw-value">true</property>
                 <property name="value-pos">left</property>
                 <property name="width-request">300</property>
                 <marks>
