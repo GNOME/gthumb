@@ -222,7 +222,7 @@ public class Gth.Application : Adw.Application {
 		external_loaders = new HashTable<string, Gth.LoadFileFunc>(str_hash, str_equal);
 		register_external_loader ("video/*", load_video_thumbnail, typeof (VideoViewer));
 		register_external_loader ("audio/*", load_video_thumbnail, typeof (VideoViewer));
-		foreach (unowned var video_type in Other_Video_Types) {
+		foreach (unowned var video_type in OTHER_VIDEO_TYPES) {
 			register_external_loader (video_type, load_video_thumbnail, typeof (VideoViewer));
 		}
 

@@ -59,7 +59,7 @@ namespace Gth.Util {
 		if (ContentType.is_a (content_type, "video/*")) {
 			return true;
 		}
-		foreach (unowned var video_type in Other_Video_Types) {
+		foreach (unowned var video_type in OTHER_VIDEO_TYPES) {
 			if (content_type == video_type) {
 				return true;
 			}

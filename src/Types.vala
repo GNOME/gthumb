@@ -55,7 +55,7 @@ const Graphene.Size[] OTHER_RATIOS = {
 };
 
 // Video types not matching 'video/*'
-const string[] Other_Video_Types = {
+const string[] OTHER_VIDEO_TYPES = {
 	"application/ogg",
 	"application/x-matroska",
 	"application/vnd.ms-asf",
