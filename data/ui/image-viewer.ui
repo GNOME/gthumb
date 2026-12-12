@@ -101,6 +101,10 @@
   <menu id="options_menu">
     <section>
       <item>
+        <attribute name="label" translatable="yes">Keep Previous Zoom</attribute>
+        <attribute name="action">viewer.keep-previous-zoom</attribute>
+      </item>
+      <item>
         <attribute name="label" translatable="yes">Apply Color Profile</attribute>
         <attribute name="action">viewer.apply-icc-profile</attribute>
       </item>

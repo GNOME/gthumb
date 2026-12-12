@@ -8,7 +8,10 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 
 		builder = new Gtk.Builder.from_resource ("/org/gnome/gthumb/ui/image-viewer.ui");
 		image_view = builder.get_object ("image_view") as Gth.ImageView;
-		image_view.zoom_type = (ZoomType) settings.get_enum (PREF_IMAGE_ZOOM_TYPE);
+		image_view.default_zoom_type = (ZoomType) settings.get_enum (PREF_IMAGE_DEFAULT_ZOOM_TYPE);
+		if (image_view.default_zoom_type == ZoomType.KEEP_PREVIOUS) {
+			image_view.zoom_type = (ZoomType) settings.get_enum (PREF_IMAGE_LAST_ZOOM_TYPE);
+		}
 		image_view.transparency = (TransparencyStyle) settings.get_enum (PREF_IMAGE_TRANSPARENCY);
 		animation_actions = builder.get_object ("animation_actions") as Gtk.Box;
 		scroll_action = (ScrollAction) settings.get_enum (PREF_IMAGE_SCROLL_ACTION);
@@ -64,8 +67,6 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 	}
 
 	void view_image (Gth.Image image) {
-		// Keep the previous zoom type.
-		image_view.default_zoom_type = image_view.zoom_type;
 		image_view.image = image;
 	}
 
@@ -176,7 +177,7 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 	}
 
 	public void save_preferences () {
-		settings.set_enum (PREF_IMAGE_ZOOM_TYPE, image_view.zoom_type);
+		settings.set_enum (PREF_IMAGE_LAST_ZOOM_TYPE, image_view.zoom_type);
 		settings.set_enum (PREF_IMAGE_TRANSPARENCY, image_view.transparency);
 		settings.set_boolean (PREF_IMAGE_APPLY_ICC_PROFILE, apply_icc_profile);
 	}
@@ -524,6 +525,19 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 		});
 		action_group.add_action (action);
 
+		action = new SimpleAction.stateful ("keep-previous-zoom", null, new Variant.boolean (image_view.default_zoom_type == ZoomType.KEEP_PREVIOUS));
+		action.activate.connect ((action, param) => {
+			var keep_previous = Util.toggle_state (action);
+			if (keep_previous) {
+				image_view.default_zoom_type = ZoomType.KEEP_PREVIOUS;
+			}
+			else {
+				image_view.default_zoom_type = ZoomType.MAXIMIZE_IF_LARGER;
+			}
+			settings.set_enum (PREF_IMAGE_DEFAULT_ZOOM_TYPE, image_view.default_zoom_type);
+		});
+		action_group.add_action (action);
+
 		action = new SimpleAction ("undo", null);
 		action.activate.connect ((action, param) => {
 			bool is_modified;
@@ -773,7 +787,7 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 	}
 
 	void set_other_version (Image image, bool is_modified) {
-		// Set a new version without changing the zoom type.
+		// Set a new version without changing zoom.
 		var default_zoom_type = image_view.default_zoom_type;
 		image_view.default_zoom_type = ZoomType.KEEP_PREVIOUS;
 		image_view.image = image;
@@ -796,6 +810,14 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 			switch (key) {
 			case PREF_IMAGE_SCROLL_ACTION:
 				scroll_action = (ScrollAction) settings.get_enum (PREF_IMAGE_SCROLL_ACTION);
+				break;
+
+			case PREF_IMAGE_DEFAULT_ZOOM_TYPE:
+				image_view.default_zoom_type = (ZoomType) settings.get_enum (PREF_IMAGE_DEFAULT_ZOOM_TYPE);
+				if (action_group != null) {
+					var action = action_group.lookup_action ("keep-previous-zoom") as SimpleAction;
+					action.set_state (new Variant.boolean (image_view.default_zoom_type == ZoomType.KEEP_PREVIOUS));
+				}
 				break;
 			}
 		});

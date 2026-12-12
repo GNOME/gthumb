@@ -12,6 +12,28 @@
           <object class="AdwPreferencesPage">
             <child>
               <object class="AdwPreferencesGroup">
+                <property name="separate-rows">true</property>
+                <child>
+                  <object class="AdwComboRow" id="default_zoom">
+                    <property name="title" translatable="yes">Default Zoom</property>
+                    <property name="subtitle" translatable="yes">Zoom to use after changing image.</property>
+                    <signal name="notify::selected" handler="on_zoom_selected"/>
+                    <property name="model">
+                      <object class="GtkStringList">
+                        <items>
+                          <item translatable="yes" context="Zoom">Keep Previous</item>
+                          <item translatable="yes">Automatic</item>
+                          <item translatable="yes">Full Image</item>
+                          <item translatable="yes">Maximize Size</item>
+                          <item translatable="yes">Fill Space</item>
+                          <item translatable="yes">Maximize Width</item>
+                          <item translatable="yes">Maximize Height</item>
+                          <item translatable="yes">100%</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
                 <child>
                   <object class="AdwComboRow" id="scroll_action">
                     <property name="title" translatable="yes">Scroll Action</property>

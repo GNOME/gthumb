@@ -47,6 +47,9 @@
     <key name="zoom-type" enum="org.gnome.gthumb.ZoomType">
       <default>'best-fit'</default>
     </key>
+    <key name="last-zoom-type" enum="org.gnome.gthumb.ZoomType">
+      <default>'best-fit'</default>
+    </key>
     <key name="scroll-action" enum="org.gnome.gthumb.ScrollAction">
       <default>'change-zoom'</default>
     </key>

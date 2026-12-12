@@ -53,7 +53,8 @@ const string PREF_VIEWER_SIDEBAR_VISIBLE = "sidebar-visible";
 const string PREF_VIEWER_FILE_LIST_VISIBLE = "file-list-visible";
 const string PREF_VIEWER_FILE_LIST_SIZE = "file-list-size";
 
-const string PREF_IMAGE_ZOOM_TYPE = "zoom-type";
+const string PREF_IMAGE_DEFAULT_ZOOM_TYPE = "zoom-type";
+const string PREF_IMAGE_LAST_ZOOM_TYPE = "last-zoom-type";
 const string PREF_IMAGE_SCROLL_ACTION = "scroll-action";
 const string PREF_IMAGE_TRANSPARENCY = "transparency";
 const string PREF_IMAGE_APPLY_ICC_PROFILE = "apply-icc-profile";
