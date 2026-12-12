@@ -72,6 +72,7 @@ public class Gth.Shortcuts {
 		// Remove flags not related to the window context.
 		context = context & SHORTCUT_CONTEXT_ANY;
 		keyval = Gdk.keyval_to_lower (keyval);
+		modifiers &= Gtk.accelerator_get_default_mod_mask ();
 
 		foreach (unowned var shortcut in entries) {
 			if (((shortcut.context & context) != 0)
