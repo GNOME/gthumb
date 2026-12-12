@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gthumb master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
-"POT-Creation-Date: 2026-12-12 08:37+0000\n"
-"PO-Revision-Date: 2026-12-12 10:10+0100\n"
+"POT-Creation-Date: 2026-12-12 18:59+0000\n"
+"PO-Revision-Date: 2026-12-12 23:56+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -95,7 +95,7 @@ msgstr ""
 "kataloge v knjižnice; poiščite slike in shranite rezultate kot katalog."
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:60 data/ui/browser-preferences.ui:4
-#: src/Ext/Preferences/PreferencesDialog.vala:6 src/Ext/Shortcuts/Shortcuts.vala:163
+#: src/Ext/Preferences/PreferencesDialog.vala:6 src/Ext/Shortcuts/Shortcuts.vala:164
 msgid "Browser"
 msgstr "Brskalnik"
 
@@ -114,7 +114,7 @@ msgid "Image;Viewer;"
 msgstr "Image;Viewer;slike;pregledovanje;pregledovalnik;fotografije;urejanje;album;"
 
 #: data/org.gnome.gthumb-devel.desktop.in:17 data/org.gnome.gthumb.desktop.in:17
-#: src/Ext/Shortcuts/Shortcuts.vala:133
+#: src/Ext/Shortcuts/Shortcuts.vala:134
 msgid "New Window"
 msgstr "Novo okno"
 
@@ -156,7 +156,7 @@ msgstr "Modra"
 
 #: data/ui/adjust-colors.ui:119 data/ui/adjust-saturation.ui:69
 #: data/ui/editor-palette.ui:104 src/Ext/Editor/AdjustBrightness.vala:133
-#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:248
+#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:250
 msgid "Brightness"
 msgstr "Svetlost"
 
@@ -244,17 +244,17 @@ msgid "High"
 msgstr "Visoka"
 
 #: data/ui/bookmarks-dialog.ui:4 data/ui/browser.ui:101 data/ui/device-dialog.ui:38
-#: src/Ext/Bookmarks/Bookmarks.vala:11 src/Ext/Shortcuts/Shortcuts.vala:157
+#: src/Ext/Bookmarks/Bookmarks.vala:11 src/Ext/Shortcuts/Shortcuts.vala:158
 msgid "Bookmarks"
 msgstr "Zaznamki"
 
 #: data/ui/bookmarks-dialog.ui:25 data/ui/bookmarks-dialog.ui:56
-#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:162
+#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:163
 msgid "Location"
 msgstr "Mesto"
 
 #: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24 data/ui/viewer.ui:242
-#: src/Ext/Shortcuts/Shortcuts.vala:241
+#: src/Ext/Shortcuts/Shortcuts.vala:243
 msgid "Save"
 msgstr "Shrani"
 
@@ -297,12 +297,12 @@ msgstr "_Skrite datoteke"
 
 #: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20
 #: data/ui/preferences-dialog.ui:4 data/ui/preferences-dialog.ui:19
-#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:136
+#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:137
 msgid "Preferences"
 msgstr "Možnosti"
 
 #: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24 data/ui/viewer-menu.ui:38
-#: src/Ext/Shortcuts/Shortcuts.vala:137
+#: src/Ext/Shortcuts/Shortcuts.vala:138
 msgid "Keyboard Shortcuts"
 msgstr "Tipkovne bližnjice"
 
@@ -334,17 +334,17 @@ msgstr "Tretja vrstica"
 msgid "Behavior"
 msgstr "Obnašanje"
 
-#: data/ui/browser-preferences.ui:75 src/Application.vala:654
+#: data/ui/browser-preferences.ui:75 src/Application.vala:659
 msgid "Open files in fullscreen mode"
 msgstr "Odpri datoteke v celozaslonskem načinu"
 
 #: data/ui/browser.ui:53 data/ui/search-source-editor-group.ui:4
-#: src/Ext/Shortcuts/Shortcuts.vala:160
+#: src/Ext/Shortcuts/Shortcuts.vala:161
 msgid "Folders"
 msgstr "Mape"
 
 #: data/ui/browser.ui:64 src/Ext/Catalogs/Catalog.vala:130
-#: src/Ext/Shortcuts/Shortcuts.vala:159
+#: src/Ext/Shortcuts/Shortcuts.vala:160
 msgid "Catalogs"
 msgstr "Katalogi"
 
@@ -357,7 +357,7 @@ msgstr "Izbori"
 msgid "Home Folder"
 msgstr "Osebna mapa"
 
-#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:158 src/History.vala:14
+#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:159 src/History.vala:14
 msgid "History"
 msgstr "Zgodovina"
 
@@ -365,7 +365,7 @@ msgstr "Zgodovina"
 msgid "Search Again"
 msgstr "Poišči znova"
 
-#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:143
+#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:144
 msgid "Reload"
 msgstr "Ponovno naloži"
 
@@ -380,21 +380,21 @@ msgstr "Prerazvrsti datoteke"
 #. pages.model.append (new PageInfo ("print", _("Print")));
 #: data/ui/browser.ui:271 data/ui/slideshow-preferences.ui:4
 #: src/Ext/Preferences/PreferencesDialog.vala:12 src/Ext/Shortcuts/Shortcut.vala:261
-#: src/Ext/Shortcuts/Shortcuts.vala:265
+#: src/Ext/Shortcuts/Shortcuts.vala:267
 msgid "Presentation"
 msgstr "Predstavitev"
 
-#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:154
+#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:155
 msgid "File Properties"
 msgstr "Lastnosti datoteke"
 
-#: data/ui/browser.ui:285 data/ui/viewer.ui:97 src/Ext/Shortcuts/Shortcuts.vala:156
-#: src/Ext/Shortcuts/Shortcuts.vala:213
+#: data/ui/browser.ui:285 data/ui/viewer.ui:97 src/Ext/Shortcuts/Shortcuts.vala:157
+#: src/Ext/Shortcuts/Shortcuts.vala:214
 msgid "Edit Image"
 msgstr "Uredi sliko"
 
 #: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:104
-#: src/Ext/Shortcuts/Shortcuts.vala:177 src/MainWindow.vala:349
+#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:349
 msgid "Edit Comment"
 msgstr "Uredi komentar"
 
@@ -403,8 +403,8 @@ msgstr "Uredi komentar"
 msgid "Tools"
 msgstr "Orodja"
 
-#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:155
-#: src/Ext/Shortcuts/Shortcuts.vala:212
+#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:156
+#: src/Ext/Shortcuts/Shortcuts.vala:213
 msgid "View Properties"
 msgstr "Pokaži lastnosti"
 
@@ -428,38 +428,38 @@ msgstr "Odpri mapo"
 #: data/ui/browser.ui:440 data/ui/print-layout-dialog.ui:4
 #: data/ui/print-layout-dialog.ui:339 data/ui/print-layout-dialog.ui:393
 #: data/ui/viewer.ui:254 src/Ext/Print/PrintImages.vala:61
-#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:428
+#: src/Ext/Shortcuts/Shortcuts.vala:179 src/MainWindow.vala:428
 msgid "Print"
 msgstr "Natisni"
 
-#: data/ui/browser.ui:444 data/ui/viewer.ui:259 src/Ext/Shortcuts/Shortcuts.vala:183
+#: data/ui/browser.ui:444 data/ui/viewer.ui:259 src/Ext/Shortcuts/Shortcuts.vala:184
 #: src/MainWindow.vala:333
 msgid "Set as Desktop Background"
 msgstr "Nastavi kot ozadje namizja"
 
 #. Translators: it's a verb, as in "Cut Files"
 #: data/ui/browser.ui:451 data/ui/browser.ui:596
-#: src/Ext/Shortcuts/Shortcuts.vala:165
+#: src/Ext/Shortcuts/Shortcuts.vala:166
 msgid "Cut"
 msgstr "Izreži"
 
 #. Translators: it's a verb, as in "Copy Files"
 #: data/ui/browser.ui:457 data/ui/browser.ui:602 data/ui/file-property-view.ui:32
 #: data/ui/viewer.ui:267 src/Ext/FileManager/FileManager.vala:65
-#: src/Ext/Shortcuts/Shortcuts.vala:166
+#: src/Ext/Shortcuts/Shortcuts.vala:167
 msgid "Copy"
 msgstr "Kopiraj"
 
 #. Translators: it's a verb, as in "Paste Files"
 #: data/ui/browser.ui:463 data/ui/browser.ui:563 data/ui/browser.ui:607
 #: data/ui/browser.ui:656 data/ui/browser.ui:686
-#: src/Ext/Shortcuts/Shortcuts.vala:167
+#: src/Ext/Shortcuts/Shortcuts.vala:168
 msgid "Paste"
 msgstr "Prilepi"
 
 #. Not real actions, used for documentation only.
 #: data/ui/browser.ui:468 data/ui/browser.ui:567
-#: src/Ext/Shortcuts/Shortcuts.vala:292
+#: src/Ext/Shortcuts/Shortcuts.vala:294
 msgid "Select All"
 msgstr "Izberi vse"
 
@@ -475,18 +475,18 @@ msgstr "Premakni v …"
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
 #: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
-#: src/Browser.vala:2080 src/Browser.vala:2143 src/Ext/Shortcuts/Shortcuts.vala:170
+#: src/Browser.vala:2080 src/Browser.vala:2143 src/Ext/Shortcuts/Shortcuts.vala:171
 #: src/MainWindow.vala:383
 msgid "Rename"
 msgstr "Preimenuj"
 
 #. Translators: it's a verb, as in "Duplicate Files"
-#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:173
+#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:174
 msgid "Duplicate"
 msgstr "Podvoji"
 
 #: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:297
-#: src/Ext/Shortcuts/Shortcuts.vala:175
+#: src/Ext/Shortcuts/Shortcuts.vala:176
 msgid "Move to Trash"
 msgstr "Premakni v smeti"
 
@@ -525,12 +525,12 @@ msgid "Remove from Catalog"
 msgstr "Odstrani iz kataloga"
 
 #: data/ui/browser.ui:550 data/ui/browser.ui:583
-#: src/Ext/Shortcuts/Shortcuts.vala:148
+#: src/Ext/Shortcuts/Shortcuts.vala:149
 msgid "Open with File Manager"
 msgstr "Odpri z upravljalnikom datotek"
 
 #: data/ui/browser.ui:555 data/ui/browser.ui:579
-#: src/Ext/Shortcuts/Shortcuts.vala:149
+#: src/Ext/Shortcuts/Shortcuts.vala:150
 msgid "Open in Terminal"
 msgstr "Odpri v terminalu"
 
@@ -554,8 +554,8 @@ msgstr "Katalog"
 
 #: data/ui/catalog-dialog.ui:23 data/ui/filename-dialog.ui:34
 #: data/ui/filter-editor-page.ui:14 data/ui/script-command-page.ui:14
-#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:250
-#: src/Ext/Image/ImageViewer.vala:310 src/Viewer.vala:161
+#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:251
+#: src/Ext/Image/ImageViewer.vala:311 src/Viewer.vala:161
 msgid "_Save"
 msgstr "_Shrani"
 
@@ -585,7 +585,7 @@ msgctxt "Position"
 msgid "Top"
 msgstr "Na vrhu"
 
-#: data/ui/convert-dialog.ui:4 src/Application.vala:249 src/MainWindow.vala:413
+#: data/ui/convert-dialog.ui:4 src/Application.vala:245 src/MainWindow.vala:413
 msgid "Convert Format"
 msgstr "Zapisa slike"
 
@@ -666,41 +666,41 @@ msgstr "Izbriši uvožene slike z vira"
 msgid "Save As…"
 msgstr "Shrani kot s…"
 
-#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:244
+#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:246
 msgid "Undo"
 msgstr "Razveljavi"
 
-#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:245
+#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:247
 msgid "Redo"
 msgstr "Uveljavi"
 
 #: data/ui/editor-palette.ui:83 data/ui/editor-palette.ui:126
-#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:250
+#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:252
 msgid "Colors"
 msgstr "Barve"
 
 #: data/ui/editor-palette.ui:93 src/Ext/Editor/AdjustContrast.vala:163
-#: src/Ext/Shortcuts/Shortcuts.vala:247
+#: src/Ext/Shortcuts/Shortcuts.vala:249
 msgid "Contrast"
 msgstr "Kontrast"
 
 #: data/ui/editor-palette.ui:115 src/Ext/Editor/AdjustSaturation.vala:116
-#: src/Ext/Shortcuts/Shortcuts.vala:249
+#: src/Ext/Shortcuts/Shortcuts.vala:251
 msgid "Saturation"
 msgstr "Nasičenost"
 
 #: data/ui/editor-palette.ui:137 src/Ext/Editor/Grayscale.vala:94
-#: src/Ext/Shortcuts/Shortcuts.vala:252
+#: src/Ext/Shortcuts/Shortcuts.vala:254
 msgid "Grayscale"
 msgstr "Sivine"
 
 #: data/ui/editor-palette.ui:148 src/Ext/Editor/SharpenImage.vala:84
-#: src/Ext/Shortcuts/Shortcuts.vala:254
+#: src/Ext/Shortcuts/Shortcuts.vala:256
 msgid "Focus"
 msgstr "Ostrina"
 
 #: data/ui/editor-palette.ui:159 src/Ext/Editor/SpecialEffects.vala:135
-#: src/Ext/Shortcuts/Shortcuts.vala:253
+#: src/Ext/Shortcuts/Shortcuts.vala:255
 msgid "Special Effects"
 msgstr "Posebni učinki"
 
@@ -709,7 +709,7 @@ msgid "Censor"
 msgstr "Cenzor"
 
 #: data/ui/editor-palette.ui:181 src/Ext/Editor/ColorPicker.vala:191
-#: src/Ext/Shortcuts/Shortcuts.vala:255
+#: src/Ext/Shortcuts/Shortcuts.vala:257
 msgid "Color Picker"
 msgstr "Izbirnik barv"
 
@@ -718,21 +718,21 @@ msgid "Transform"
 msgstr "Preoblikuj"
 
 #: data/ui/editor-palette.ui:273 data/ui/resize-dialog.ui:4
-#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:262
 msgid "Resize"
 msgstr "Spremeni velikost"
 
 #: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:153
-#: src/Ext/Shortcuts/Shortcuts.vala:251
+#: src/Ext/Shortcuts/Shortcuts.vala:253
 msgid "Crop"
 msgstr "Obreži"
 
 #: data/ui/editor-palette.ui:295 src/Ext/Editor/RotateImage.vala:123
-#: src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/Ext/Shortcuts/Shortcuts.vala:263
 msgid "Rotate"
 msgstr "Zavrti"
 
-#: data/ui/editor.ui:37 data/ui/viewer.ui:69 src/Ext/Shortcuts/Shortcuts.vala:186
+#: data/ui/editor.ui:37 data/ui/viewer.ui:69 src/Ext/Shortcuts/Shortcuts.vala:187
 #: src/Viewer.vala:473
 msgid "Fullscreen"
 msgstr "Celozaslonski način"
@@ -792,7 +792,7 @@ msgid "Descending"
 msgstr "Padajoče"
 
 #: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:23
-#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:161
+#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:162
 msgid "Filters"
 msgstr "Filtri"
 
@@ -860,84 +860,94 @@ msgstr "Histogram"
 msgid "Logarithmic"
 msgstr "Logaritemsko"
 
-#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:218
+#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:219
 msgid "Zoom Out"
 msgstr "Oddalji"
 
-#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:217
+#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:218
 msgid "Zoom In"
 msgstr "Približaj"
 
-#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:229
+#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:233
+#: data/ui/images-preferences.ui:31
 msgid "100%"
 msgstr "100 %"
 
-#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:197
+#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:201
+#: data/ui/images-preferences.ui:26
 msgid "Full Image"
 msgstr "Celotna slika"
 
 #: data/ui/image-viewer.ui:104
+#, fuzzy
+msgid "Keep Previous Zoom"
+msgstr "Ohrani predhodno povečavo"
+
+#: data/ui/image-viewer.ui:108
 msgid "Apply Color Profile"
 msgstr "Uveljavi barvni profil"
 
-#: data/ui/image-viewer.ui:109
+#: data/ui/image-viewer.ui:113
 msgid "Transparency"
 msgstr "Prozornost"
 
-#: data/ui/image-viewer.ui:111 data/ui/rotate-image.ui:136
+#: data/ui/image-viewer.ui:115 data/ui/rotate-image.ui:136
 msgid "Background"
 msgstr "Ozadje"
 
-#: data/ui/image-viewer.ui:116
+#: data/ui/image-viewer.ui:120
 msgid "Checkered"
 msgstr "Karirasto"
 
-#: data/ui/image-viewer.ui:121
+#: data/ui/image-viewer.ui:125
 msgid "White"
 msgstr "Bela"
 
-#: data/ui/image-viewer.ui:126
+#: data/ui/image-viewer.ui:130
 msgid "Black"
 msgstr "Črna"
 
-#: data/ui/image-viewer.ui:167 src/Ext/Video/VideoViewer.vala:342
+#: data/ui/image-viewer.ui:171 src/Ext/Video/VideoViewer.vala:342
 msgid "Pause"
 msgstr "Premor"
 
-#: data/ui/image-viewer.ui:174 data/ui/video-viewer.ui:294
-#: src/Ext/Shortcuts/Shortcuts.vala:277
+#: data/ui/image-viewer.ui:178 data/ui/video-viewer.ui:294
+#: src/Ext/Shortcuts/Shortcuts.vala:279
 msgid "Next Frame"
 msgstr "Naslednja sličica"
 
-#: data/ui/image-viewer.ui:192 data/ui/slideshow-preferences.ui:33
+#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:25
+#: data/ui/slideshow-preferences.ui:33
 msgid "Automatic"
 msgstr "Samodejno"
 
-#: data/ui/image-viewer.ui:202 data/ui/video-viewer.ui:435
+#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:27
+#: data/ui/video-viewer.ui:435
 msgid "Maximize Size"
 msgstr "Razpni velikost"
 
-#: data/ui/image-viewer.ui:207 src/Ext/Shortcuts/Shortcuts.vala:229
+#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:28
+#: src/Ext/Shortcuts/Shortcuts.vala:230
 msgid "Fill Space"
 msgstr "Zapolni prostor"
 
-#: data/ui/image-viewer.ui:212
+#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:29
 msgid "Maximize Width"
 msgstr "Razpni po širini"
 
-#: data/ui/image-viewer.ui:217
+#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:30
 msgid "Maximize Height"
 msgstr "Razpni po višini"
 
-#: data/ui/image-viewer.ui:224
+#: data/ui/image-viewer.ui:228
 msgid "50%"
 msgstr "50 %"
 
-#: data/ui/image-viewer.ui:234
+#: data/ui/image-viewer.ui:238
 msgid "200%"
 msgstr "200 %"
 
-#: data/ui/image-viewer.ui:239
+#: data/ui/image-viewer.ui:243
 msgid "300%"
 msgstr "300 %"
 
@@ -948,20 +958,36 @@ msgstr "300 %"
 msgid "Images"
 msgstr "Slike"
 
-#: data/ui/images-preferences.ui:17 data/ui/videos-preferences.ui:17
+#: data/ui/images-preferences.ui:18
+#, fuzzy
+msgid "Default Zoom"
+msgstr "Privzeta povečava/približanje"
+
+#: data/ui/images-preferences.ui:19
+#, fuzzy
+msgid "Zoom to use after changing image."
+msgstr "Povečava, ki jo želite uporabljati po spremembi slike."
+
+#: data/ui/images-preferences.ui:24
+#, fuzzy
+msgctxt "Zoom"
+msgid "Keep Previous"
+msgstr "Ohrani predhodno"
+
+#: data/ui/images-preferences.ui:39 data/ui/videos-preferences.ui:17
 msgid "Scroll Action"
 msgstr "Dejanje drsenja"
 
-#: data/ui/images-preferences.ui:22
+#: data/ui/images-preferences.ui:44
 msgid "Change Zoom"
 msgstr "Spremeni povečavo"
 
-#: data/ui/images-preferences.ui:23 data/ui/videos-preferences.ui:24
+#: data/ui/images-preferences.ui:45 data/ui/videos-preferences.ui:24
 msgid "Change File"
 msgstr "Spremeni sliko"
 
 #: data/ui/importer-dialog.ui:4 data/ui/importer-dialog.ui:24
-#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:452
+#: src/Ext/Shortcuts/Shortcuts.vala:185 src/MainWindow.vala:452
 msgid "Import Files"
 msgstr "Uvozi datoteke"
 
@@ -1374,7 +1400,7 @@ msgid "_Run"
 msgstr "_Zaženi"
 
 #: data/ui/scripts-dialog.ui:24 src/Ext/Shortcuts/Shortcut.vala:264
-#: src/Ext/Shortcuts/Shortcuts.vala:180 src/Ext/Tools/FileActions.vala:20
+#: src/Ext/Shortcuts/Shortcuts.vala:181 src/Ext/Tools/FileActions.vala:20
 msgid "Scripts"
 msgstr "Skripti"
 
@@ -1393,7 +1419,7 @@ msgstr "_Poišči"
 msgid "Include Sub-Folders"
 msgstr "Vključi podmape"
 
-#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:174
+#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:175
 msgid "Remove"
 msgstr "Odstrani"
 
@@ -1443,7 +1469,7 @@ msgstr "Ponovi"
 msgid "Delay in seconds"
 msgstr "Zamik v sekundah"
 
-#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:151
+#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
 msgid "Sort Files"
 msgstr "Razvrsti datoteke"
 
@@ -1451,7 +1477,7 @@ msgstr "Razvrsti datoteke"
 msgid "Reverse Order"
 msgstr "Preobrni zaporedje"
 
-#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
+#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:153
 msgid "Sort Folders"
 msgstr "Razvrsti mape"
 
@@ -1650,7 +1676,7 @@ msgstr "Zajemi zaslonsko sliko"
 msgid "Playback Speed"
 msgstr "Hitrost predvajanja"
 
-#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:276
+#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:278
 msgid "Normal Speed"
 msgstr "Navadna hitrost"
 
@@ -1675,21 +1701,21 @@ msgstr "Spoštuj usmerjenost"
 msgid "Screenshots"
 msgstr "Zajete slike"
 
-#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:208
-#: src/Ext/Shortcuts/Shortcuts.vala:269
+#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:271
 msgid "Previous File"
 msgstr "Predhodna datoteka"
 
-#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:207
-#: src/Ext/Shortcuts/Shortcuts.vala:268
+#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:208
+#: src/Ext/Shortcuts/Shortcuts.vala:270
 msgid "Next File"
 msgstr "Naslednja datoteka"
 
-#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:214
+#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:215
 msgid "View Thumbnails"
 msgstr "Pokaži sličice"
 
-#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:215
+#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:216
 msgid "Adapt Window to Content"
 msgstr "Prilagodi okno vsebini"
 
@@ -1701,7 +1727,7 @@ msgstr "Lastnosti"
 msgid "Copy Image"
 msgstr "Kopiraj sliko"
 
-#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:288
+#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:290
 msgid "Copy Frame"
 msgstr "Kopiraj sličico"
 
@@ -1803,60 +1829,60 @@ msgstr "Goriščna razdalja"
 msgid "Flash"
 msgstr "Bliskavica"
 
-#: src/Application.vala:247 src/Ext/Image/ImageViewer.vala:502
-#: src/Ext/Image/ImageViewer.vala:515 src/Ext/Shortcuts/Shortcuts.vala:258
+#: src/Application.vala:243 src/Ext/Image/ImageViewer.vala:503
+#: src/Ext/Image/ImageViewer.vala:516 src/Ext/Shortcuts/Shortcuts.vala:260
 #: src/MainWindow.vala:939
 msgid "Rotate Right"
 msgstr "Zavrti desno"
 
-#: src/Application.vala:248 src/Ext/Shortcuts/Shortcuts.vala:259
+#: src/Application.vala:244 src/Ext/Shortcuts/Shortcuts.vala:261
 #: src/MainWindow.vala:927
 msgid "Rotate Left"
 msgstr "Zavrti levo"
 
-#: src/Application.vala:250 src/MainWindow.vala:398
+#: src/Application.vala:246 src/MainWindow.vala:398
 msgid "Resize Images"
 msgstr "Spremeni velikost slik"
 
-#: src/Application.vala:251 src/MainWindow.vala:975
+#: src/Application.vala:247 src/MainWindow.vala:975
 msgid "Clear Metadata"
 msgstr "Počisti metapodatke"
 
-#: src/Application.vala:252 src/MainWindow.vala:951
+#: src/Application.vala:248 src/MainWindow.vala:951
 msgid "Rotate Physically"
 msgstr "Fizično zavrti"
 
-#: src/Application.vala:254
+#: src/Application.vala:250
 msgid "Reset EXIF Orientation"
 msgstr "Ponastavi usmerjenost EXIF"
 
-#: src/Application.vala:256 src/MainWindow.vala:987
+#: src/Application.vala:252 src/MainWindow.vala:987
 msgid "Update Thumbnail"
 msgstr "Posodobi sličico"
 
 #. All Files
-#: src/Application.vala:419 src/DefaultTests.vala:23
+#: src/Application.vala:415 src/DefaultTests.vala:23
 #: src/Dialogs/ReadFilename.vala:246
 msgid "All Files"
 msgstr "Vse datoteke"
 
-#: src/Application.vala:636
+#: src/Application.vala:641
 msgid "Show the application version"
 msgstr "Pokaži različico programa"
 
-#: src/Application.vala:645
+#: src/Application.vala:650
 msgid "Open a new window"
 msgstr "Odpri novo okno"
 
-#: src/Application.vala:664
+#: src/Application.vala:669
 msgid "[FILE…] [DIRECTORY…]"
 msgstr "[DATOTEKA...] [MAPA...]"
 
-#: src/Application.vala:668
+#: src/Application.vala:673
 msgid "— Image Browser and Viewer"
 msgstr "- Brskalnik in pregledovalnik slik"
 
-#: src/Application.vala:731
+#: src/Application.vala:736
 msgid "translator-credits"
 msgstr "Matej Urbančič <mateju@svn.gnome.org>"
 
@@ -1980,7 +2006,7 @@ msgstr "Dejanja ni moč povrniti. Ali želite izbrisati <i>%s</i>?"
 msgid "Source and destination are the same"
 msgstr "Vir in cilj sta ista"
 
-#: src/Browser.vala:2244 src/Ext/Image/ImageViewer.vala:663
+#: src/Browser.vala:2244 src/Ext/Image/ImageViewer.vala:684
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2462,33 +2488,33 @@ msgstr "Ne vključuje"
 #. var ext = Util.check_extension_for_saving (basename);
 #. app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 #. Ask the filename
-#: src/Ext/Image/ImageViewer.vala:250 src/Ext/Image/ImageViewer.vala:310
+#: src/Ext/Image/ImageViewer.vala:251 src/Ext/Image/ImageViewer.vala:311
 msgid "Save File"
 msgstr "Shrani sliko"
 
-#: src/Ext/Image/ImageViewer.vala:289
+#: src/Ext/Image/ImageViewer.vala:290
 #, c-format
 msgid "Saving %s"
 msgstr "Shranjevanje %s"
 
-#: src/Ext/Image/ImageViewer.vala:321 src/FolderTree.vala:85
+#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:85
 #: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "Vrsta datoteke ni podprta"
 
-#: src/Ext/Image/ImageViewer.vala:476 src/Ext/Shortcuts/Shortcuts.vala:257
+#: src/Ext/Image/ImageViewer.vala:477 src/Ext/Shortcuts/Shortcuts.vala:259
 msgid "Horizontal Flip"
 msgstr "Vodoravno prezrcali"
 
-#: src/Ext/Image/ImageViewer.vala:489 src/Ext/Shortcuts/Shortcuts.vala:256
+#: src/Ext/Image/ImageViewer.vala:490 src/Ext/Shortcuts/Shortcuts.vala:258
 msgid "Vertical Flip"
 msgstr "Navpično prezrcali"
 
-#: src/Ext/Image/ImageViewer.vala:654 src/Ext/Video/VideoViewer.vala:658
+#: src/Ext/Image/ImageViewer.vala:675 src/Ext/Video/VideoViewer.vala:658
 msgid "Copying to the Clipboard"
 msgstr "Kopiranje v odložišče"
 
-#: src/Ext/Image/ImageViewer.vala:662 src/Ext/Video/VideoViewer.vala:675
+#: src/Ext/Image/ImageViewer.vala:683 src/Ext/Video/VideoViewer.vala:675
 msgid "Copied to the Clipboard"
 msgstr "Kopirano v odložišče"
 
@@ -2501,7 +2527,7 @@ msgstr "Zahtevano je %s prostora za operacijo, na voljo pa ga je le %s v »%s«.
 msgid "Not enough free space"
 msgstr "Ni dovolj prostora"
 
-#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:206
+#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:207
 msgid "Close"
 msgstr "Zapri"
 
@@ -2662,279 +2688,283 @@ msgstr "Upravljalnik datotek"
 msgid "Audio/Video"
 msgstr "Zvok/video"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:134
+#: src/Ext/Shortcuts/Shortcuts.vala:135
 msgid "Close Window"
 msgstr "Zapri okno"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:135 src/Ext/Shortcuts/Shortcuts.vala:266
+#: src/Ext/Shortcuts/Shortcuts.vala:136 src/Ext/Shortcuts/Shortcuts.vala:268
 msgid "Quit"
 msgstr "Končaj"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:138
+#: src/Ext/Shortcuts/Shortcuts.vala:139
 msgid "Main Menu"
 msgstr "Glavni meni"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:140
+#: src/Ext/Shortcuts/Shortcuts.vala:141
 msgid "Open Location"
 msgstr "Odpri mesto"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:141
+#: src/Ext/Shortcuts/Shortcuts.vala:142
 msgid "Home"
 msgstr "Domov"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:142
+#: src/Ext/Shortcuts/Shortcuts.vala:143
 msgid "Parent Folder"
 msgstr "Nadrejena mapa"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:144
+#: src/Ext/Shortcuts/Shortcuts.vala:145
 msgid "Previous Visited"
 msgstr "Predhodno obiskano"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:145
+#: src/Ext/Shortcuts/Shortcuts.vala:146
 msgid "Next Visited"
 msgstr "Naslednje obiskano"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:146
+#: src/Ext/Shortcuts/Shortcuts.vala:147
 msgid "Next Folder"
 msgstr "Naslednja mapa"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:147
+#: src/Ext/Shortcuts/Shortcuts.vala:148
 msgid "Previous Folder"
 msgstr "Predhodna mapa"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:150
+#: src/Ext/Shortcuts/Shortcuts.vala:151
 msgid "Hidden Files"
 msgstr "Skrite datoteke"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:154
 msgid "Sidebar"
 msgstr "Stranska vrstica"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:169
+#: src/Ext/Shortcuts/Shortcuts.vala:170
 msgid "Find Files"
 msgstr "Najdi datoteke"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:171
+#: src/Ext/Shortcuts/Shortcuts.vala:172
 msgid "Copy Files"
 msgstr "Kopiraj datoteke"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:172
+#: src/Ext/Shortcuts/Shortcuts.vala:173
 msgid "Move Files"
 msgstr "Premakni datoteke"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:176
+#: src/Ext/Shortcuts/Shortcuts.vala:177
 msgid "Delete Files"
 msgstr "Izbriši datoteke"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:179
+#: src/Ext/Shortcuts/Shortcuts.vala:180
 msgid "Open Clipboard"
 msgstr "Odpri odložišče"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:181
+#: src/Ext/Shortcuts/Shortcuts.vala:182
 msgid "Open with Gimp"
 msgstr "Odpri s programom Gimp"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:182
+#: src/Ext/Shortcuts/Shortcuts.vala:183
 msgid "Open with Inkscape"
 msgstr "Odpri s programom Inkscape"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:194
+#: src/Ext/Shortcuts/Shortcuts.vala:195
 msgid "Add to Selection 1"
 msgstr "Dodaj v izbor 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:195
+#: src/Ext/Shortcuts/Shortcuts.vala:196
 msgid "Add to Selection 2"
 msgstr "Dodaj v izbor 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:196
+#: src/Ext/Shortcuts/Shortcuts.vala:197
 msgid "Add to Selection 3"
 msgstr "Dodaj v izbor 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:197
+#: src/Ext/Shortcuts/Shortcuts.vala:198
 msgid "Remove from Selection 1"
 msgstr "Odstrani iz izbora 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:198
+#: src/Ext/Shortcuts/Shortcuts.vala:199
 msgid "Remove from Selection 2"
 msgstr "Odstrani iz izbora 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:199
+#: src/Ext/Shortcuts/Shortcuts.vala:200
 msgid "Remove from Selection 3"
 msgstr "Odstrani iz izbora 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:200
+#: src/Ext/Shortcuts/Shortcuts.vala:201
 msgid "Show Selection 1"
 msgstr "Pokaži izbor 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:201
+#: src/Ext/Shortcuts/Shortcuts.vala:202
 msgid "Show Selection 2"
 msgstr "Pokaži izbor 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:202
+#: src/Ext/Shortcuts/Shortcuts.vala:203
 msgid "Show Selection 3"
 msgstr "Pokaži izbor 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:204
+#: src/Ext/Shortcuts/Shortcuts.vala:205
 msgid "View All"
 msgstr "Pokaži vse"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:210
 msgid "First File"
 msgstr "Prva datoteka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:210
+#: src/Ext/Shortcuts/Shortcuts.vala:211
 msgid "Last File"
 msgstr "Zadnja datoteka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:211
+#: src/Ext/Shortcuts/Shortcuts.vala:212
 msgid "View Controls"
 msgstr "Pokaži kontrolnike"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:219
+#: src/Ext/Shortcuts/Shortcuts.vala:220
 msgid "Zoom In Fast"
 msgstr "Hitro pribložaj"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:220
+#: src/Ext/Shortcuts/Shortcuts.vala:221
 msgid "Zoom Out Fast"
 msgstr "Hitro oddalji"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:221
+#: src/Ext/Shortcuts/Shortcuts.vala:222
 msgid "Zoom 100%"
 msgstr "Približaj na 100 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:222
+#: src/Ext/Shortcuts/Shortcuts.vala:223
 msgid "Zoom 200%"
 msgstr "Približaj na 200 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:223
+#: src/Ext/Shortcuts/Shortcuts.vala:224
 msgid "Zoom 300%"
 msgstr "Približaj na 300 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:224
+#: src/Ext/Shortcuts/Shortcuts.vala:225
 msgid "Zoom to Fit"
 msgstr "Prilagodi pogledu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:225
+#: src/Ext/Shortcuts/Shortcuts.vala:226
 msgid "Zoom to Fit if Larger"
 msgstr "Prilagodi velikost pogledu, če je večja"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:226
+#: src/Ext/Shortcuts/Shortcuts.vala:227
 msgid "Zoom to Fit Width"
 msgstr "Prilagodi velikost širini"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:227
+#: src/Ext/Shortcuts/Shortcuts.vala:228
 msgid "Zoom to Fit Height"
 msgstr "Prilagodi velikost višini"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:228
+#: src/Ext/Shortcuts/Shortcuts.vala:229
 msgid "Automatic Zoom"
 msgstr "Samodejno približanje"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:231
+#: src/Ext/Shortcuts/Shortcuts.vala:232
 msgid "Scroll Left"
 msgstr "Drsenje v levo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:232
+#: src/Ext/Shortcuts/Shortcuts.vala:233
 msgid "Scroll Right"
 msgstr "Drsenje v desno"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:233
+#: src/Ext/Shortcuts/Shortcuts.vala:234
 msgid "Scroll Up"
 msgstr "Drsenje navzgor"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:234
+#: src/Ext/Shortcuts/Shortcuts.vala:235
 msgid "Scroll Down"
 msgstr "Drsenje navzdol"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:235
+#: src/Ext/Shortcuts/Shortcuts.vala:236
 msgid "Scroll Left Fast"
 msgstr "Drsenje hitro v levo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:236
+#: src/Ext/Shortcuts/Shortcuts.vala:237
 msgid "Scroll Right Fast"
 msgstr "Drsenje hitro v desno"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:237
+#: src/Ext/Shortcuts/Shortcuts.vala:238
 msgid "Scroll Up Fast"
 msgstr "Drsenje hitro navzgor"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:238
+#: src/Ext/Shortcuts/Shortcuts.vala:239
 msgid "Scroll Down Fast"
 msgstr "Drsenje hitro navzdol"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:239
+#: src/Ext/Shortcuts/Shortcuts.vala:240
 msgid "Scroll to Center"
 msgstr "Drsenje na sredino"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:242
+#: src/Ext/Shortcuts/Shortcuts.vala:241
+msgid "Overview"
+msgstr "Pregled"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:244
 msgid "Save As"
 msgstr "Shrani kot"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:243
+#: src/Ext/Shortcuts/Shortcuts.vala:245
 msgid "Revert to Saved"
 msgstr "Povrni v shranjeno"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:267 src/Ext/Shortcuts/Shortcuts.vala:271
+#: src/Ext/Shortcuts/Shortcuts.vala:269 src/Ext/Shortcuts/Shortcuts.vala:273
 msgid "Play/Pause"
 msgstr "Predvajaj / premor"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:272
+#: src/Ext/Shortcuts/Shortcuts.vala:274
 msgid "Screenshot"
 msgstr "Zaslonska slika"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:273
+#: src/Ext/Shortcuts/Shortcuts.vala:275
 msgid "Mute"
 msgstr "Utišaj"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:274
+#: src/Ext/Shortcuts/Shortcuts.vala:276
 msgid "Play Faster"
 msgstr "Predvajaj hitreje"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:275
+#: src/Ext/Shortcuts/Shortcuts.vala:277
 msgid "Play Slower"
 msgstr "Predvajaj počasneje"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:278
+#: src/Ext/Shortcuts/Shortcuts.vala:280
 msgid "Go Forward 1 Second"
 msgstr "Pojdi naprej za 1 sekundo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:279
+#: src/Ext/Shortcuts/Shortcuts.vala:281
 msgid "Go Forward 5 Seconds"
 msgstr "Pojdi naprej za 5 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:280
+#: src/Ext/Shortcuts/Shortcuts.vala:282
 msgid "Go Forward 10 Seconds"
 msgstr "Pojdi naprej za 10 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:281
+#: src/Ext/Shortcuts/Shortcuts.vala:283
 msgid "Go Forward 1 Minute"
 msgstr "Pojdi naprej za 1 minuto"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:282
+#: src/Ext/Shortcuts/Shortcuts.vala:284
 msgid "Go Forward 5 Minutes"
 msgstr "Pojdi naprej za 5 minut"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:283
+#: src/Ext/Shortcuts/Shortcuts.vala:285
 msgid "Go Backward 1 Second"
 msgstr "Pojdi nazaj za 1 sekundo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:284
+#: src/Ext/Shortcuts/Shortcuts.vala:286
 msgid "Go Backward 5 Seconds"
 msgstr "Pojdi nazaj za 5 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:285
+#: src/Ext/Shortcuts/Shortcuts.vala:287
 msgid "Go Backward 10 Seconds"
 msgstr "Pojdi nazaj za 10 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:286
+#: src/Ext/Shortcuts/Shortcuts.vala:288
 msgid "Go Backward 1 Minute"
 msgstr "Pojdi nazaj za 1 minuto"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:287
+#: src/Ext/Shortcuts/Shortcuts.vala:289
 msgid "Go Backward 5 Minutes"
 msgstr "Pojdi nazaj za 5 minut"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:293
+#: src/Ext/Shortcuts/Shortcuts.vala:295
 msgid "Select None"
 msgstr "Brez izbora"
 
