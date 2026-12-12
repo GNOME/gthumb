@@ -51,7 +51,9 @@ public class Gth.RenameDialog : Adw.Window {
 			var info = file.query_info (FileAttribute.STANDARD_EDIT_NAME, FileQueryInfoFlags.NONE, null);
 			name_entry.text = info.get_edit_name ();
 			strategy_group.active_name = "simple";
+
 		}
+		preferences_page.height_request = single_file ? 400 : 550;
 		name_group.visible = single_file;
 		template_group.visible = !single_file;
 		name_list_group.visible = !single_file;
@@ -393,6 +395,7 @@ public class Gth.RenameDialog : Adw.Window {
 	[GtkChild] unowned Adw.PreferencesGroup name_list_group;
 	[GtkChild] unowned Gtk.Button reset_name;
 	[GtkChild] unowned Adw.ToastOverlay toast_overlay;
+	[GtkChild] unowned Adw.PreferencesPage preferences_page;
 
 	const string REQUIRED_ATTRIBUTES =
 		FileAttribute.STANDARD_TYPE + "," +
