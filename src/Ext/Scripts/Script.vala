@@ -107,7 +107,7 @@ public class Gth.Script : Object {
 				toast.action_name = "win.view-script-output";
 				toast.priority = Adw.ToastPriority.HIGH;
 				toast.timeout = 0;
-				window.script_output = process.read_output ();
+				window.script_output = process.get_output_and_error ();
 				window.add_toast (toast);
 			}
 		}
@@ -168,31 +168,26 @@ public class Gth.Script : Object {
 	const int ID_LENGTH = 8;
 }
 
-
 errordomain Gth.ScriptError {
 	SKIPPED
 }
 
-
 class Gth.ScriptProcess {
 	public void spawn (string[] argv, bool _wait_command) throws Error {
+		reset ();
 		wait_command = _wait_command;
-		output_memory = new MemoryOutputStream (null, GLib.realloc, GLib.free);
-		error_memory = new MemoryOutputStream (null, GLib.realloc, GLib.free);
-		merged_output = new ByteArray ();
 
 		// Add the command to execute to the output stream.
-		var output_stream = new DataOutputStream (output_memory);
-		output_stream.set_close_base_stream (false);
-		output_stream.put_string ("$");
+		var prompt = new StringBuilder ();
+		prompt.append ("$");
 		foreach (unowned var arg in argv) {
 			if (arg != null) {
-				output_stream.put_string (" ");
-				output_stream.put_string (arg);
+				prompt.append (" ");
+				prompt.append (arg);
 			}
 		}
-		output_stream.put_string ("\n\n");
-		output_stream.close ();
+		prompt.append ("\n");
+		output_text.add (prompt.str);
 
 		var flags = SpawnFlags.SEARCH_PATH;
 		if (wait_command) {
@@ -202,32 +197,26 @@ class Gth.ScriptProcess {
 		int standard_input;
 		int standard_output;
 		int standard_error;
-		Process.spawn_async_with_pipes (null, argv, env, flags, child_setup,
+		Process.spawn_async_with_pipes (
+			null, argv, env, flags, child_setup,
 			out child_pid,
 			out standard_input,
 			out standard_output,
-			out standard_error);
+			out standard_error
+		);
 
-		output = new IOChannel.unix_new (standard_output);
-		output.set_encoding (null);
-		output.set_buffered (false);
-		output.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
-			if (condition == IOCondition.HUP) {
-				return false;
-			}
-			read_channel (channel, ref output_memory);
-			return true;
+		output_channel = new IOChannel.unix_new (standard_output);
+		output_channel.set_buffer_size (BUFFER_SIZE);
+		output_channel.set_flags (IOFlags.NONBLOCK);
+		output_channel.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
+			return watch_channel (output_channel, condition, output_text);
 		});
 
-		error = new IOChannel.unix_new (standard_error);
-		error.set_encoding (null);
-		error.set_buffered (false);
-		error.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
-			if (condition == IOCondition.HUP) {
-				return false;
-			}
-			read_channel (channel, ref error_memory);
-			return true;
+		error_channel = new IOChannel.unix_new (standard_error);
+		error_channel.set_buffer_size (BUFFER_SIZE);
+		error_channel.set_flags (IOFlags.NONBLOCK);
+		error_channel.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
+			return watch_channel (error_channel, condition, error_text);
 		});
 	}
 
@@ -235,7 +224,7 @@ class Gth.ScriptProcess {
 		cancellable = job.cancellable;
 		cancellable.cancelled.connect (() => {
 			if (child_pid != 0) {
-				wait_error = new IOError.CANCELLED ("Cancelled");
+				exit_error = new IOError.CANCELLED ("Cancelled");
 				Posix.killpg (child_pid, Posix.Signal.TERM);
 				if (wait_timeout == 0) {
 					wait_timeout = Util.after_seconds (MAX_WAIT, () => stop_waiting ());
@@ -243,12 +232,27 @@ class Gth.ScriptProcess {
 			}
 		});
 		wait_callback = wait_process.callback;
-		wait_error = null;
+		exit_error = null;
 		watch_id = ChildWatch.add (child_pid, (pid, status) => on_process_exit (pid, status));
 		yield;
-		if (wait_error != null) {
-			throw wait_error;
+		if (exit_error != null) {
+			throw exit_error;
 		}
+	}
+
+	const string NEWLINE = "\n";
+
+	public Bytes get_output_and_error () {
+		var bytes = new ByteArray();
+		foreach (unowned var line in output_text) {
+			bytes.append (line.data);
+			bytes.append (NEWLINE.data);
+		}
+		foreach (unowned var line in error_text) {
+			bytes.append (line.data);
+			bytes.append (NEWLINE.data);
+		}
+		return ByteArray.free_to_bytes (bytes);
 	}
 
 	void on_process_exit (Pid pid, int status) {
@@ -262,8 +266,9 @@ class Gth.ScriptProcess {
 		}
 		Process.close_pid (child_pid);
 		child_pid = 0;
-		if ((status != 0) && (wait_error == null)) {
-			wait_error = new IOError.FAILED (_("Command exited abnormally with status %d").printf (status));
+		exit_status = status;
+		if ((exit_status != 0) && (exit_error == null)) {
+			exit_error = new IOError.FAILED (_("Command exited abnormally with status %d").printf (status));
 		}
 		wait_callback ();
 	}
@@ -282,63 +287,35 @@ class Gth.ScriptProcess {
 		wait_callback ();
 	}
 
-	public Bytes? read_output () {
-		try {
-			read_channel_to_end (output, ref output_memory);
-			read_channel_to_end (error, ref error_memory);
-		}
-		catch (Error error) {
-			// ignored.
-		}
-		var bytes = ByteArray.free_to_bytes ((owned) merged_output);
-		merged_output = null;
-		return bytes;
-	}
-
-	char buffer[1];
-
-	bool read_channel (IOChannel channel, ref MemoryOutputStream memory) {
-		if (channel == null) {
+	bool watch_channel (IOChannel channel, IOCondition condition, GenericArray<string> text) {
+		if (condition == IOCondition.HUP) {
 			return false;
 		}
 		try {
-			size_t bytes;
-			channel.read_chars (buffer, out bytes);
-			if (bytes == 0) {
-				return false;
-			}
-			memory.write ((uint8[]) buffer[0:bytes]);
-			if (buffer[0] == '\n') {
-				memory.close ();
-
-				// Append line to output.
-				var line = memory.steal_as_bytes ();
-				merged_output.append (line.get_data ());
-
-				memory = new MemoryOutputStream (null, GLib.realloc, GLib.free);
-			}
+			read_channel (channel, text);
 			return true;
 		}
 		catch (Error error) {
+			if (error is IOChannelError) {
+				stdout.printf ("> IOChannelError: %d\n", error.code);
+			}
+			if (error is ConvertError) {
+				stdout.printf ("> ConvertError: %d\n", error.code);
+			}
+			if (exit_error == null) {
+				exit_error = error;
+			}
 			return false;
 		}
 	}
 
-	inline void read_channel_to_end (IOChannel channel, ref MemoryOutputStream memory) {
-		while (read_channel (channel, ref memory)) { /* void */ }
-
-		// Read last line.
-		try {
-			if (memory.size > 0) {
-				memory.close ();
-
-				var last_line = memory.steal_as_bytes ();
-				merged_output.append (last_line.get_data ());
-
-				memory = null;
-			}
-		}
-		catch (Error error) {
+	void read_channel (IOChannel channel, GenericArray<string> text) throws Error {
+		var buffer = new StringBuilder ();
+		size_t terminator_pos = 0;
+		while (channel.read_line_string (buffer, out terminator_pos) == IOStatus.NORMAL) {
+			// Line without the newline character.
+			var line = buffer.str.substring (0, (long) terminator_pos);
+			text.add ((owned) line);
 		}
 	}
 
@@ -353,18 +330,25 @@ class Gth.ScriptProcess {
 		}
 	}
 
+	void reset () {
+		output_text = new GenericArray<string>();
+		error_text = new GenericArray<string>();
+		exit_status = 0;
+	}
+
 	bool wait_command;
 	Pid child_pid;
 	SourceFunc wait_callback;
-	Error wait_error;
 	uint wait_timeout = 0;
 	uint watch_id;
-	IOChannel output;
-	IOChannel error;
-	MemoryOutputStream output_memory;
-	MemoryOutputStream error_memory;
-	ByteArray merged_output;
+	IOChannel output_channel;
+	IOChannel error_channel;
 	Cancellable cancellable;
+	GenericArray<string> output_text;
+	GenericArray<string> error_text;
+	Error exit_error;
+	int exit_status;
 
 	const uint MAX_WAIT = 5; // seconds
+	const size_t BUFFER_SIZE = 16384;
 }
