@@ -30,8 +30,7 @@
         </child>
         <child>
           <object class="GtkToggleButton">
-            <property name="action-name">overview.set-zoom</property>
-            <property name="action-target">1.0</property>
+            <property name="action-name">overview.zoom-100</property>
             <property name="icon-name">gth-view-zoom-original-symbolic</property>
             <style>
               <class name="flat"/>

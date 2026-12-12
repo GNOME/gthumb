@@ -526,4 +526,10 @@ namespace Gth.Util {
 		}
 		return ext;
 	}
+
+	public static Gtk.Shortcut new_action_shortcut (string action, string trigger) {
+		var shortcut_action = Gtk.ShortcutAction.parse_string ("action(%s)".printf (action));
+		var shortcut_trigger = Gtk.ShortcutTrigger.parse_string (trigger);
+		return new Gtk.Shortcut (shortcut_trigger, shortcut_action);
+	}
 }

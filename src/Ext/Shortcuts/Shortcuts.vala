@@ -237,6 +237,7 @@ public class Gth.Shortcuts {
 		register ("image.scroll-page-up", N_("Scroll Up Fast"), SHORTCUT_CONTEXT_IMAGE, ShortcutCategory.VIEWER, "<Alt><Shift>Up");
 		register ("image.scroll-page-down", N_("Scroll Down Fast"), SHORTCUT_CONTEXT_IMAGE, ShortcutCategory.VIEWER, "<Alt><Shift>Down");
 		register ("image.recenter", N_("Scroll to Center"), SHORTCUT_CONTEXT_IMAGE, ShortcutCategory.VIEWER, "<Alt>0");
+		register ("viewer.overview", N_("Overview"), SHORTCUT_CONTEXT_IMAGE, ShortcutCategory.VIEWER, "<Alt>x");
 
 		register ("viewer.save", N_("Save"), ShortcutContext.IMAGE_VIEWER, ShortcutCategory.VIEWER, "<Primary>s");
 		register ("viewer.save-as", N_("Save As"), ShortcutContext.IMAGE_VIEWER, ShortcutCategory.VIEWER, "<Primary><Shift>s");

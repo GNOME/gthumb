@@ -8,8 +8,8 @@ public class Gth.ImageOverview : Gtk.Box {
 			hadj_changed = _main_view.hadjustment.value_changed.connect ((adj) => update_selection ());
 			vadj_changed = _main_view.vadjustment.value_changed.connect ((adj) => update_selection ());
 			preview.image = _main_view.image;
-			Util.enable_action (action_group, "set-zoom", _main_view != null);
 			Util.enable_action (action_group, "view-all", _main_view != null);
+			Util.enable_action (action_group, "zoom-100", _main_view != null);
 		}
 	}
 
@@ -80,9 +80,22 @@ public class Gth.ImageOverview : Gtk.Box {
 		action.activate.connect (() => _main_view.zoom_type = ZoomType.MAXIMIZE_IF_LARGER);
 		action_group.add_action (action);
 
-		action = new SimpleAction ("set-zoom", VariantType.DOUBLE);
-		action.activate.connect ((obj, param) => _main_view.zoom = (float) param.get_double ());
+		action = new SimpleAction ("zoom-100", null);
+		action.activate.connect (() => _main_view.zoom = 1);
 		action_group.add_action (action);
+
+		// Shortcuts
+
+		var controller = new Gtk.ShortcutController ();
+		controller.add_shortcut (Util.new_action_shortcut ("overview.zoom-100", "1"));
+		controller.add_shortcut (Util.new_action_shortcut ("overview.view-all", "x"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.zoom-in", "plus"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.zoom-out", "minus"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.scroll-left", "Left"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.scroll-right", "Right"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.scroll-up", "Up"));
+		controller.add_shortcut (Util.new_action_shortcut ("image.scroll-down", "Down"));
+		add_controller (controller);
 	}
 
 	void move_to (double x, double y) {

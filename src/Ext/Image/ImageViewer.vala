@@ -615,6 +615,13 @@ public class Gth.ImageViewer : Object, Gth.FileViewer {
 			window.editor.activate_tool (new Censor ());
 		});
 		action_group.add_action (action);
+
+		action = new SimpleAction ("overview", null);
+		action.activate.connect ((action, param) => {
+			var button = builder.get_object ("overview_button") as Gtk.MenuButton;
+			button.activate ();
+		});
+		action_group.add_action (action);
 	}
 
 	public Image get_image_for_editing () {
