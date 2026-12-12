@@ -9,9 +9,9 @@
             <property name="model">
               <object class="GtkStringList">
                 <items>
-                  <item>Disabled</item>
-                  <item>Lossless</item>
-                  <item>JPEG</item>
+                  <item translatable="yes" context="Compression">Disabled</item>
+                  <item translatable="yes" context="Compression">Lossless</item>
+                  <item translatable="yes" context="Compression">JPEG</item>
                 </items>
               </object>
             </property>
