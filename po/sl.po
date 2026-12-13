@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gthumb master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
-"POT-Creation-Date: 2026-12-12 18:59+0000\n"
-"PO-Revision-Date: 2026-12-12 23:56+0100\n"
+"POT-Creation-Date: 2026-12-13 10:36+0000\n"
+"PO-Revision-Date: 2026-12-13 12:51+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -161,7 +161,7 @@ msgid "Brightness"
 msgstr "Svetlost"
 
 #: data/ui/adjust-colors.ui:157 data/ui/adjust-saturation.ui:112
-#: data/ui/rename-dialog.ui:132 data/ui/sharpen-image.ui:100
+#: data/ui/rename-dialog.ui:146 data/ui/sharpen-image.ui:100
 msgid "Preview"
 msgstr "Predogled"
 
@@ -191,7 +191,7 @@ msgstr "Odpri z"
 #: data/ui/app-selector-dialog.ui:14 data/ui/catalog-dialog.ui:16
 #: data/ui/convert-dialog.ui:14 data/ui/folder-selector-dialog.ui:28
 #: data/ui/format-dialog.ui:15 data/ui/importer-dialog.ui:33
-#: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14 src/Browser.vala:2179
+#: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14 src/Browser.vala:2235
 #: src/Ext/Color/ColorSelector.vala:64 src/Ext/FileManager/FileManager.vala:23
 #: src/Ext/FileManager/OverwriteDialog.vala:125
 #: src/Ext/FileManager/OverwriteDialog.vala:132
@@ -260,7 +260,7 @@ msgstr "Shrani"
 
 #: data/ui/bookmarks-dialog.ui:51 data/ui/catalog-dialog.ui:40
 #: data/ui/filename-dialog.ui:51 data/ui/filter-editor-page.ui:33
-#: data/ui/rename-dialog.ui:44 data/ui/rename-dialog.ui:180
+#: data/ui/rename-dialog.ui:56 data/ui/rename-dialog.ui:185
 #: data/ui/script-editor-page.ui:30 src/Application.vala:105
 #: src/Application.vala:128 src/DefaultTests.vala:100
 #: src/Ext/Filters/FilterEditorPage.vala:125
@@ -475,7 +475,7 @@ msgstr "Premakni v …"
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
 #: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
-#: src/Browser.vala:2080 src/Browser.vala:2143 src/Ext/Shortcuts/Shortcuts.vala:171
+#: src/Browser.vala:2136 src/Browser.vala:2199 src/Ext/Shortcuts/Shortcuts.vala:171
 #: src/MainWindow.vala:383
 msgid "Rename"
 msgstr "Preimenuj"
@@ -713,7 +713,7 @@ msgstr "Cenzor"
 msgid "Color Picker"
 msgstr "Izbirnik barv"
 
-#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:94
+#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:108
 msgid "Transform"
 msgstr "Preoblikuj"
 
@@ -779,15 +779,15 @@ msgstr "Skupna velikost"
 msgid "Selected By"
 msgstr "Izbrano po"
 
-#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:117
+#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:131
 msgid "Direction"
 msgstr "Smer"
 
-#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:121
+#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:135
 msgid "Ascending"
 msgstr "Naraščajoče"
 
-#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:122
+#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:136
 msgid "Descending"
 msgstr "Padajoče"
 
@@ -836,7 +836,7 @@ msgstr "Odpri osebno mapo"
 msgid "Reuse the active window to open files"
 msgstr "Ponovno uporabi dejavno okno za odpiranje datotek"
 
-#: data/ui/general-preferences.ui:64 src/Browser.vala:2376
+#: data/ui/general-preferences.ui:64 src/Browser.vala:2435
 msgid "Terminal"
 msgstr "Terminal"
 
@@ -869,17 +869,16 @@ msgid "Zoom In"
 msgstr "Približaj"
 
 #: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:233
-#: data/ui/images-preferences.ui:31
+#: data/ui/images-preferences.ui:30
 msgid "100%"
 msgstr "100 %"
 
 #: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:201
-#: data/ui/images-preferences.ui:26
+#: data/ui/images-preferences.ui:25
 msgid "Full Image"
 msgstr "Celotna slika"
 
 #: data/ui/image-viewer.ui:104
-#, fuzzy
 msgid "Keep Previous Zoom"
 msgstr "Ohrani predhodno povečavo"
 
@@ -916,26 +915,26 @@ msgstr "Premor"
 msgid "Next Frame"
 msgstr "Naslednja sličica"
 
-#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:25
+#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:24
 #: data/ui/slideshow-preferences.ui:33
 msgid "Automatic"
 msgstr "Samodejno"
 
-#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:27
+#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:26
 #: data/ui/video-viewer.ui:435
 msgid "Maximize Size"
 msgstr "Razpni velikost"
 
-#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:28
+#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:27
 #: src/Ext/Shortcuts/Shortcuts.vala:230
 msgid "Fill Space"
 msgstr "Zapolni prostor"
 
-#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:29
+#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:28
 msgid "Maximize Width"
 msgstr "Razpni po širini"
 
-#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:30
+#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:29
 msgid "Maximize Height"
 msgstr "Razpni po višini"
 
@@ -958,31 +957,28 @@ msgstr "300 %"
 msgid "Images"
 msgstr "Slike"
 
-#: data/ui/images-preferences.ui:18
-#, fuzzy
+#: data/ui/images-preferences.ui:17
 msgid "Default Zoom"
-msgstr "Privzeta povečava/približanje"
+msgstr "Privzeta povečava"
 
-#: data/ui/images-preferences.ui:19
-#, fuzzy
+#: data/ui/images-preferences.ui:18
 msgid "Zoom to use after changing image."
 msgstr "Povečava, ki jo želite uporabljati po spremembi slike."
 
-#: data/ui/images-preferences.ui:24
-#, fuzzy
+#: data/ui/images-preferences.ui:23
 msgctxt "Zoom"
 msgid "Keep Previous"
 msgstr "Ohrani predhodno"
 
-#: data/ui/images-preferences.ui:39 data/ui/videos-preferences.ui:17
+#: data/ui/images-preferences.ui:38 data/ui/videos-preferences.ui:17
 msgid "Scroll Action"
 msgstr "Dejanje drsenja"
 
-#: data/ui/images-preferences.ui:44
+#: data/ui/images-preferences.ui:43
 msgid "Change Zoom"
 msgstr "Spremeni povečavo"
 
-#: data/ui/images-preferences.ui:45 data/ui/videos-preferences.ui:24
+#: data/ui/images-preferences.ui:44 data/ui/videos-preferences.ui:24
 msgid "Change File"
 msgstr "Spremeni sliko"
 
@@ -1233,47 +1229,47 @@ msgstr "Prekliči vse"
 msgid "search property"
 msgstr "iskanje lastnosti"
 
-#: data/ui/rename-dialog.ui:50 data/ui/rename-dialog.ui:60
+#: data/ui/rename-dialog.ui:34
+msgctxt "Verb"
+msgid "_Rename"
+msgstr "_Preimenuj"
+
+#: data/ui/rename-dialog.ui:62 data/ui/rename-dialog.ui:74
 #: src/Ext/Rename/RenameTemplatePage.vala:3
 msgid "Template"
 msgstr "Predloga"
 
-#: data/ui/rename-dialog.ui:80
+#: data/ui/rename-dialog.ui:94
 msgid "First Index"
 msgstr "Prvi indeks"
 
-#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:36
+#: data/ui/rename-dialog.ui:112 src/Ext/Editor/GridGroup.vala:36
 msgid "None"
 msgstr "Brez"
 
-#: data/ui/rename-dialog.ui:99
+#: data/ui/rename-dialog.ui:113
 msgid "Lowercase"
 msgstr "Male črke"
 
-#: data/ui/rename-dialog.ui:100
+#: data/ui/rename-dialog.ui:114
 msgid "Uppercase"
 msgstr "Velike črke"
 
-#: data/ui/rename-dialog.ui:112
+#: data/ui/rename-dialog.ui:126
 msgid "Sort"
 msgstr "Razvrsti"
 
-#: data/ui/rename-dialog.ui:152 src/Ext/Filters/TestDate.vala:109
+#: data/ui/rename-dialog.ui:159 src/Ext/Filters/TestDate.vala:109
 msgid "Before"
 msgstr "Pred"
 
-#: data/ui/rename-dialog.ui:162 src/Ext/Filters/TestDate.vala:110
+#: data/ui/rename-dialog.ui:169 src/Ext/Filters/TestDate.vala:110
 msgid "After"
 msgstr "Po"
 
-#: data/ui/rename-dialog.ui:196
+#: data/ui/rename-dialog.ui:201
 msgid "Edit Template"
 msgstr "Uredi predlogo"
-
-#: data/ui/rename-dialog.ui:212
-msgctxt "Verb"
-msgid "_Rename"
-msgstr "_Preimenuj"
 
 #. Translators: pixels as length unit
 #: data/ui/resize-dialog.ui:69 data/ui/resize-image.ui:43
@@ -1349,7 +1345,7 @@ msgstr "Nariši črto na sliki za določanje poravnave."
 
 #. stdout.printf ("> %s (pos: %u)\n", file_data.get_display_name (), file_data.get_position ());
 #. Translators: section for the file saving options in the preferences dialog.
-#: data/ui/savers-preferences.ui:4 src/Browser.vala:2336
+#: data/ui/savers-preferences.ui:4 src/Browser.vala:2395
 #: src/Ext/Preferences/PreferencesDialog.vala:10
 msgid "Saving"
 msgstr "Shranjevanje"
@@ -1389,13 +1385,13 @@ msgstr "Izvedi ukaz za vsako datoteko"
 msgid "Wait for the command to finish"
 msgstr "Počakaj na dokončanje ukaza"
 
-#: data/ui/script-parameters-dialog.ui:85
+#: data/ui/script-parameters-dialog.ui:28
 #: src/Ext/FileManager/OverwriteDialog.vala:133
 #: src/Ext/FileManager/OverwriteDialog.vala:169
 msgid "_Skip"
 msgstr "Pre_skoči"
 
-#: data/ui/script-parameters-dialog.ui:92
+#: data/ui/script-parameters-dialog.ui:38
 msgid "_Run"
 msgstr "_Zaženi"
 
@@ -1410,7 +1406,7 @@ msgctxt "Noun"
 msgid "Search"
 msgstr "Iskanje"
 
-#: data/ui/search-dialog.ui:38
+#: data/ui/search-dialog.ui:17
 msgctxt "Verb"
 msgid "_Search"
 msgstr "_Poišči"
@@ -1448,7 +1444,7 @@ msgstr "Pritisnite kombinacijo tipk, ki jih želite uporabiti kot bližnjico."
 msgid "Press Esc to cancel"
 msgstr "Pritisnite ubežnico (Esc) za preklic"
 
-#: data/ui/shortcut-row.ui:52 src/Browser.vala:2180
+#: data/ui/shortcut-row.ui:52 src/Browser.vala:2236
 #: src/Ext/FileManager/FileManager.vala:24
 msgid "_Delete"
 msgstr "_Izbriši"
@@ -1940,8 +1936,8 @@ msgstr "_Uredi zaznamke …"
 msgid "Searching Files"
 msgstr "Iskanje datotek"
 
-#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1687
-#: src/Browser.vala:1924
+#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1738
+#: src/Browser.vala:1975
 #, c-format
 msgid "Updating %s"
 msgstr "Posodabljanje %s"
@@ -1950,7 +1946,7 @@ msgstr "Posodabljanje %s"
 msgid "Pasting Files"
 msgstr "Lepljenje datotek"
 
-#: src/Browser.vala:1515 src/Browser.vala:1519 src/MainWindow.vala:257
+#: src/Browser.vala:1566 src/Browser.vala:1570 src/MainWindow.vala:257
 #: src/MainWindow.vala:329 src/MainWindow.vala:695 src/MainWindow.vala:705
 #: src/MainWindow.vala:777 src/MainWindow.vala:790 src/MainWindow.vala:923
 #: src/MainWindow.vala:935 src/MainWindow.vala:947 src/MainWindow.vala:959
@@ -1962,28 +1958,28 @@ msgstr "Izbrana ni nobena datoteka"
 
 #. Note: changed_files are in folder_tree.current_children as well.
 #. Get the etag as well to avoid to reload an image saved by the editor.
-#: src/Browser.vala:1725
+#: src/Browser.vala:1776
 msgid "Updating Files"
 msgstr "Posodabljanje datotek"
 
-#: src/Browser.vala:1990
+#: src/Browser.vala:2045
 msgid "Adding Files"
 msgstr "Dodajanje datotek"
 
-#: src/Browser.vala:1990 src/MainWindow.vala:644
+#: src/Browser.vala:2045 src/MainWindow.vala:644
 msgid "Moving Files"
 msgstr "Premikanje datotek"
 
-#: src/Browser.vala:2060
+#: src/Browser.vala:2116
 msgid "New Folder"
 msgstr "Nova mapa"
 
-#: src/Browser.vala:2060 src/Ext/Catalogs/NewCatalogDialog.vala:3
+#: src/Browser.vala:2116 src/Ext/Catalogs/NewCatalogDialog.vala:3
 #: src/Ext/Catalogs/NewCatalogDialog.vala:13
 msgid "_Create"
 msgstr "_Ustvari"
 
-#: src/Browser.vala:2143 src/Ext/FileManager/OverwriteDialog.vala:94
+#: src/Browser.vala:2199 src/Ext/FileManager/OverwriteDialog.vala:94
 #: src/Ext/FileManager/OverwriteDialog.vala:127
 #: src/Ext/FileManager/OverwriteDialog.vala:135
 #: src/Ext/FileManager/OverwriteDialog.vala:149
@@ -1993,20 +1989,20 @@ msgid "_Rename"
 msgstr "_Preimenuj"
 
 #. Ask confirmation
-#: src/Browser.vala:2174 src/Ext/FileManager/FileManager.vala:8
+#: src/Browser.vala:2230 src/Ext/FileManager/FileManager.vala:8
 msgid "Delete Permanently?"
 msgstr "Ali želite trajno izbrisati?"
 
-#: src/Browser.vala:2176 src/Ext/FileManager/FileManager.vala:12
+#: src/Browser.vala:2232 src/Ext/FileManager/FileManager.vala:12
 #, c-format
 msgid "This action is not reversable. Do you want to delete <i>%s</i>?"
 msgstr "Dejanja ni moč povrniti. Ali želite izbrisati <i>%s</i>?"
 
-#: src/Browser.vala:2211
+#: src/Browser.vala:2267
 msgid "Source and destination are the same"
 msgstr "Vir in cilj sta ista"
 
-#: src/Browser.vala:2244 src/Ext/Image/ImageViewer.vala:684
+#: src/Browser.vala:2300 src/Ext/Image/ImageViewer.vala:684
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2497,7 +2493,7 @@ msgstr "Shrani sliko"
 msgid "Saving %s"
 msgstr "Shranjevanje %s"
 
-#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:85
+#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:88
 #: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "Vrsta datoteke ni podprta"
@@ -2645,7 +2641,7 @@ msgstr "TIFF"
 msgid "WEBP"
 msgstr "WEBP"
 
-#: src/Ext/Scripts/Script.vala:266
+#: src/Ext/Scripts/Script.vala:271
 #, c-format
 msgid "Command exited abnormally with status %d"
 msgstr "Ukaz je končal nepravilno s stanjem %d"
@@ -2968,8 +2964,8 @@ msgstr "Pojdi nazaj za 5 minut"
 msgid "Select None"
 msgstr "Brez izbora"
 
-#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:127
-#: src/FolderTree.vala:258 src/Viewer.vala:56 src/Viewer.vala:126
+#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:130
+#: src/FolderTree.vala:261 src/Viewer.vala:56 src/Viewer.vala:126
 #, c-format
 msgid "Loading %s"
 msgstr "Nalaganje %s"
