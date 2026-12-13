@@ -1348,7 +1348,26 @@ public class Gth.Browser : Gtk.Box {
 			}
 			return new Gdk.ContentProvider.union (providers);
 		});
+		drag_source.drag_end.connect (() => {
+			deactivate_one_time_reordering ();
+		});
 		file_grid.view.add_controller (drag_source);
+
+		// Activate drag_source when dragging with Control pressed.
+		var drag_gesture = new Gtk.GestureDrag ();
+		drag_gesture.exclusive = false;
+		drag_gesture.drag_begin.connect ((controller, start_x, start_y) => {
+			var state = controller.get_current_event_state ();
+			if (!(Gdk.ModifierType.CONTROL_MASK in state)) {
+				return;
+			}
+			deactivate_reordering_on_cancel = true;
+			activate_reordering (true);
+		});
+		drag_gesture.drag_end.connect ((offset_x, offset_y) => {
+			deactivate_one_time_reordering ();
+		});
+		file_grid.view.add_controller (drag_gesture);
 
 		// Context menu for empty folders.
 		click_events = new Gtk.GestureClick ();
@@ -1431,6 +1450,16 @@ public class Gth.Browser : Gtk.Box {
 			return Gdk.DragAction.COPY;
 		}
 		return Gdk.DragAction.NONE;
+	}
+
+	bool deactivate_reordering_on_cancel = false;
+
+	void deactivate_one_time_reordering () {
+		if (deactivate_reordering_on_cancel) {
+			activate_reordering (false);
+		}
+	}
+
 	Gtk.Widget last_drop_target = null;
 
 	Job search_job = null;
@@ -2286,6 +2315,9 @@ public class Gth.Browser : Gtk.Box {
 	void activate_reordering (bool active) {
 		file_grid.reordering = active;
 		file_grid.view.enable_rubberband = !active;
+		if (!active) {
+			deactivate_reordering_on_cancel = false;
+		}
 		Util.set_active (window.action_group, "reorder-files", active);
 	}
 
