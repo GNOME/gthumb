@@ -1046,9 +1046,9 @@ public class Gth.MainWindow : Gth.Window {
 			if (script_output != null) {
 				var job = new_job ("Script Output");
 				var viewer = new TextViewer ();
-				viewer.view_buffer.begin (this, script_output, job, (_obj, res) => {
+				viewer.view_text.begin (this, script_output, job, (_obj, res) => {
 					try {
-						viewer.view_buffer.end (res);
+						viewer.view_text.end (res);
 					}
 					catch (Error error) {
 						show_error (error);
@@ -1409,6 +1409,6 @@ public class Gth.MainWindow : Gth.Window {
 	// 	stdout.printf ("~MainWindow\n");
 	// }
 
-	public Bytes script_output = null;
+	public string script_output = null;
 	[GtkChild] unowned Adw.ToastOverlay toast_overlay;
 }

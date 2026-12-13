@@ -107,7 +107,7 @@ public class Gth.Script : Object {
 				toast.action_name = "win.view-script-output";
 				toast.priority = Adw.ToastPriority.HIGH;
 				toast.timeout = 0;
-				window.script_output = process.get_output_and_error ();
+				window.script_output = process.get_output ();
 				window.add_toast (toast);
 			}
 		}
@@ -242,17 +242,17 @@ class Gth.ScriptProcess {
 
 	const string NEWLINE = "\n";
 
-	public Bytes get_output_and_error () {
-		var bytes = new ByteArray();
+	public string get_output () {
+		var text = new StringBuilder();
 		foreach (unowned var line in output_text) {
-			bytes.append (line.data);
-			bytes.append (NEWLINE.data);
+			text.append (line);
+			text.append (NEWLINE);
 		}
 		foreach (unowned var line in error_text) {
-			bytes.append (line.data);
-			bytes.append (NEWLINE.data);
+			text.append (line);
+			text.append (NEWLINE);
 		}
-		return ByteArray.free_to_bytes (bytes);
+		return text.str;
 	}
 
 	void on_process_exit (Pid pid, int status) {

@@ -1,7 +1,7 @@
 public class Gth.TextViewer : Object {
-	public async void view_buffer (Gtk.Window parent, Bytes buffer, Job job) throws Error {
-		callback = view_buffer.callback;
-		dialog = new TextViewerDialog (buffer);
+	public async void view_text (Gtk.Window parent, string text, Job job) throws Error {
+		callback = view_text.callback;
+		dialog = new TextViewerDialog (text);
 		dialog.closed.connect (() => {
 			if (callback != null) {
 				Idle.add ((owned) callback);
@@ -30,8 +30,7 @@ public class Gth.TextViewer : Object {
 
 [GtkTemplate (ui = "/org/gnome/gthumb/ui/text-viewer-dialog.ui")]
 class Gth.TextViewerDialog : Adw.Dialog {
-	public TextViewerDialog (Bytes buffer) {
-		unowned var text = (string) buffer.get_data ();
+	public TextViewerDialog (string text) {
 		var valid_text = text.make_valid ();
 		text_view.buffer.set_text (valid_text);
 	}
