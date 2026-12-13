@@ -23,6 +23,7 @@
     <file preprocess="xml-stripblanks">gth-delete-item-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-delete-metadata-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-document-properties-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">gth-drag-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-edit-item-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-empty.svg</file>
     <file preprocess="xml-stripblanks">gth-eyedropper-symbolic.svg</file>
@@ -60,7 +61,6 @@
     <file preprocess="xml-stripblanks">gth-play-large-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-plus-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-presentation-symbolic.svg</file>
-    <file preprocess="xml-stripblanks">gth-reorder-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-resize-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-rotate-left-symbolic.svg</file>
     <file preprocess="xml-stripblanks">gth-rotate-right-symbolic.svg</file>
