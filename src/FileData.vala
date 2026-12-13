@@ -262,6 +262,10 @@ public class Gth.FileData : Object {
 		return info.get_attribute_boolean (FileAttribute.ACCESS_CAN_READ);
 	}
 
+	public bool is_writable () {
+		return info.get_attribute_boolean (FileAttribute.ACCESS_CAN_WRITE);
+	}
+
 	public void set_content_type (string type) {
 		info.set_attribute_string (FileAttribute.STANDARD_CONTENT_TYPE, type);
 		info.set_attribute_string ("Private::File::ContentType", Util.format_content_type (type));

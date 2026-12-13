@@ -46,6 +46,19 @@ public class Gth.FolderTreeItem : Gtk.Box {
 			folder_tree.open_context_menu (this, (int) x, (int) y);
 		});
 		add_controller (secondary_button);
+
+		var drop_target = new Gtk.DropTarget (typeof (Gdk.FileList), Gdk.DragAction.MOVE | Gdk.DragAction.COPY);
+		drop_target.drop.connect ((_local_drop_target, value, x, y) => {
+			unowned var drop = _local_drop_target.get_current_drop ();
+			if (drop != null) {
+				var file_list = value as Gdk.FileList;
+				folder_tree.on_drop (file_data.file, file_list, drop.actions);
+			}
+			return true;
+		});
+		drop_target.enter.connect ((x, y) => get_drag_action ());
+		drop_target.motion.connect ((x, y) => get_drag_action ());
+		add_controller (drop_target);
 	}
 
 	public void bind (Gtk.TreeListRow row, FileData _file_data) {
@@ -68,6 +81,9 @@ public class Gth.FolderTreeItem : Gtk.Box {
 		children_changed_id = file_data.children_changed.connect (() => {
 			update_expander_visibility ();
 		});
+		var is_writable = file_data.is_writable ();
+		can_copy = is_writable && !Util.cannot_copy_into_content (file_data.get_content_type ());
+		can_move = is_writable && !Util.cannot_move_into_content (file_data.get_content_type ());
 	}
 
 	public void unbind () {
@@ -77,6 +93,8 @@ public class Gth.FolderTreeItem : Gtk.Box {
 		file_data.disconnect (children_changed_id);
 		expander.list_row = null;
 		file_data = null;
+		can_move = false;
+		can_copy = false;
 	}
 
 	void update_expander_visibility () {
@@ -84,6 +102,18 @@ public class Gth.FolderTreeItem : Gtk.Box {
 			|| ((file_data.children_state == ChildrenState.LOADED)
 				&& (file_data.visible_children != null)
 				&& (file_data.visible_children.model.get_n_items () == 0));
+	}
+
+	Gdk.DragAction get_drag_action () {
+		if (file_data != null) {
+			if (can_move) {
+				return Gdk.DragAction.MOVE;
+			}
+			if (can_copy) {
+				return Gdk.DragAction.COPY;
+			}
+		}
+		return Gdk.DragAction.NONE;
 	}
 
 	weak Gth.FolderTree folder_tree;
@@ -95,4 +125,6 @@ public class Gth.FolderTreeItem : Gtk.Box {
 	ulong file_renamed_id;
 	ulong children_state_changed_id;
 	ulong children_changed_id;
+	bool can_copy;
+	bool can_move;
 }

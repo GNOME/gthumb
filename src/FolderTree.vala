@@ -44,6 +44,9 @@ public class Gth.FolderTree : Gtk.Box {
 
 	public signal void before_context_menu_popup (FileData file_data);
 
+	[Signal (action=true)]
+	public signal void on_drop (File destination, Gdk.FileList file_list, Gdk.DragAction actions);
+
 	Gth.Job load_job;
 	Queue<File> expand_parents;
 	FileData last_expanded;

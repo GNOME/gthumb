@@ -1279,6 +1279,9 @@ public class Gth.Browser : Gtk.Box {
 				file_grid.start_thumbnailer ();
 			}
 		});
+		folder_tree.on_drop.connect ((destination, file_list, actions) => {
+			drop_files.begin (destination, file_list, actions);
+		});
 	}
 
 	Gtk.SortListModel file_sort_model;
@@ -1302,6 +1305,7 @@ public class Gth.Browser : Gtk.Box {
 			view_position (position, flags);
 		});
 
+		// Context menu for non-empty folders.
 		var click_events = new Gtk.GestureClick ();
 		click_events.set_button (Gdk.BUTTON_SECONDARY);
 		click_events.pressed.connect ((n_press, x, y) => {
@@ -1315,6 +1319,7 @@ public class Gth.Browser : Gtk.Box {
 		});
 		file_grid.view.add_controller (click_events);
 
+		// Drag files from folders.
 		var drag_source = new Gtk.DragSource ();
 		drag_source.set_actions (Gdk.DragAction.COPY | Gdk.DragAction.MOVE);
 		drag_source.prepare.connect ((controller, x, y) => {
@@ -1345,6 +1350,7 @@ public class Gth.Browser : Gtk.Box {
 		});
 		file_grid.view.add_controller (drag_source);
 
+		// Context menu for empty folders.
 		click_events = new Gtk.GestureClick ();
 		click_events.set_button (Gdk.BUTTON_SECONDARY);
 		click_events.pressed.connect ((n_press, x, y) => {
@@ -1352,24 +1358,11 @@ public class Gth.Browser : Gtk.Box {
 		});
 		empty_folder.add_controller (click_events);
 
-		void add_copy_on_drop (Gtk.Widget folder) {
-			var copy_on_drop = new Gtk.DropTarget (typeof (Gdk.FileList), Gdk.DragAction.MOVE | Gdk.DragAction.COPY);
-			copy_on_drop.drop.connect ((value, x, y) => {
-				var file_list = value as Gdk.FileList;
-				drop_files.begin (file_list);
-				return true;
-			});
-			copy_on_drop.enter.connect ((x, y) => {
-				return folder_tree.current_source.is_reorderable () ? Gdk.DragAction.COPY : Gdk.DragAction.MOVE;
-			});
-			copy_on_drop.motion.connect ((x, y) => {
-				return folder_tree.current_source.is_reorderable () ? Gdk.DragAction.COPY : Gdk.DragAction.MOVE;
-			});
-			folder.add_controller (copy_on_drop);
-		}
+		// Copy or move files on drop for empty and non-empty folders.
 		add_copy_on_drop (empty_folder);
 		add_copy_on_drop (file_grid.view);
 
+		// Reorder files on drop for reorderable sources (catalogs and selections)
 		var reorder_on_drop = new Gtk.DropTarget (typeof (FileGrid), Gdk.DragAction.MOVE);
 		reorder_on_drop.drop.connect ((value, x, y) => {
 			var source_grid = value.get_object () as FileGrid;
@@ -1409,6 +1402,35 @@ public class Gth.Browser : Gtk.Box {
 		file_grid.view.add_controller (reorder_on_drop);
 	}
 
+	void add_copy_on_drop (Gtk.Widget folder) {
+		var copy_on_drop = new Gtk.DropTarget (typeof (Gdk.FileList), Gdk.DragAction.MOVE | Gdk.DragAction.COPY);
+		copy_on_drop.drop.connect ((_local_drop_target, value, x, y) => {
+			unowned var drop = _local_drop_target.get_current_drop ();
+			if (drop != null) {
+				var file_list = value as Gdk.FileList;
+				drop_files.begin (folder_tree.current_folder.file, file_list, drop.actions);
+			}
+			return true;
+		});
+		copy_on_drop.enter.connect ((x, y) => get_drag_action_for_current_folder ());
+		copy_on_drop.motion.connect ((x, y) => get_drag_action_for_current_folder ());
+		folder.add_controller (copy_on_drop);
+	}
+
+	Gdk.DragAction get_drag_action_for_current_folder () {
+		if (!folder_tree.current_folder.is_writable ()) {
+			return Gdk.DragAction.NONE;
+		}
+		unowned var content_type = folder_tree.current_folder.get_content_type ();
+		var can_copy = !Util.cannot_copy_into_content (content_type);
+		var can_move = !Util.cannot_move_into_content (content_type);
+		if (can_move) {
+			return Gdk.DragAction.MOVE;
+		}
+		if (can_copy) {
+			return Gdk.DragAction.COPY;
+		}
+		return Gdk.DragAction.NONE;
 	Gtk.Widget last_drop_target = null;
 
 	Job search_job = null;
@@ -1985,8 +2007,12 @@ public class Gth.Browser : Gtk.Box {
 		}
 	}
 
-	async void drop_files (Gdk.FileList file_list) {
-		var copy = folder_tree.current_source.is_reorderable ();
+	async void drop_files (File destination, Gdk.FileList file_list, Gdk.DragAction actions) {
+		var move = Gdk.DragAction.MOVE in actions;
+		var copy = Gdk.DragAction.COPY in actions;
+		if (!move && !copy) {
+			return;
+		}
 		var job = window.new_job (copy ? _("Adding Files") : _("Moving Files"), JobFlags.FOREGROUND);
 		var files = file_list.get_files ();
 		var local_files = new GenericList<File> ();
@@ -1994,11 +2020,12 @@ public class Gth.Browser : Gtk.Box {
 			local_files.model.append (file);
 		}
 		try {
+			var source = app.get_source_for_file (destination);
 			if (copy) {
-				yield folder_tree.current_source.add_files (window, folder_tree.current_folder.file, local_files, job);
+				yield source.add_files (window, destination, local_files, job);
 			}
 			else {
-				yield window.file_manager.move_files (local_files, folder_tree.current_folder.file, job);
+				yield window.file_manager.move_files (local_files, destination, job);
 			}
 		}
 		catch (Error error) {

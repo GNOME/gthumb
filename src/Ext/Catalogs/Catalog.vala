@@ -312,6 +312,11 @@ public class Gth.Catalog : Object {
 		info.set_symbolic_icon (new ThemedIcon ("gth-catalog-symbolic"));
 		info.set_sort_order (1);
 		info.set_attribute_boolean ("gthumb::no-child", true);
+		info.set_attribute_boolean (FileAttribute.ACCESS_CAN_READ, true);
+		info.set_attribute_boolean (FileAttribute.ACCESS_CAN_WRITE, true);
+		info.set_attribute_boolean (FileAttribute.ACCESS_CAN_DELETE, true);
+		info.set_attribute_boolean (FileAttribute.ACCESS_CAN_RENAME, true);
+		info.set_attribute_boolean (FileAttribute.STANDARD_IS_HIDDEN, false);
 
 		// Display name
 		var display_name = new StringBuilder ();

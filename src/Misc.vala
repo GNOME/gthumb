@@ -532,4 +532,17 @@ namespace Gth.Util {
 		var shortcut_trigger = Gtk.ShortcutTrigger.parse_string (trigger);
 		return new Gtk.Shortcut (shortcut_trigger, shortcut_action);
 	}
+
+	public static bool cannot_copy_into_content (string content_type) {
+		return (content_type == "gthumb/library")
+			|| (content_type == "gthumb/selections");
+	}
+
+	public static bool cannot_move_into_content (string content_type) {
+		return (content_type == "gthumb/catalog")
+			|| (content_type == "gthumb/search")
+			|| (content_type == "gthumb/library")
+			|| (content_type == "gthumb/selection")
+			|| (content_type == "gthumb/selections");
+	}
 }
