@@ -21,8 +21,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gthumb\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
-"POT-Creation-Date: 2026-12-12 08:37+0000\n"
-"PO-Revision-Date: 2026-12-12 06:26-0300\n"
+"POT-Creation-Date: 2026-12-13 10:36+0000\n"
+"PO-Revision-Date: 2026-12-13 07:51-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -115,7 +115,7 @@ msgstr ""
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:60
 #: data/ui/browser-preferences.ui:4
 #: src/Ext/Preferences/PreferencesDialog.vala:6
-#: src/Ext/Shortcuts/Shortcuts.vala:163
+#: src/Ext/Shortcuts/Shortcuts.vala:164
 msgid "Browser"
 msgstr "Navegador"
 
@@ -135,7 +135,7 @@ msgid "Image;Viewer;"
 msgstr "Imagens;Visualizador;"
 
 #: data/org.gnome.gthumb-devel.desktop.in:17
-#: data/org.gnome.gthumb.desktop.in:17 src/Ext/Shortcuts/Shortcuts.vala:133
+#: data/org.gnome.gthumb.desktop.in:17 src/Ext/Shortcuts/Shortcuts.vala:134
 msgid "New Window"
 msgstr "Nova janela"
 
@@ -177,12 +177,12 @@ msgstr "Azul"
 
 #: data/ui/adjust-colors.ui:119 data/ui/adjust-saturation.ui:69
 #: data/ui/editor-palette.ui:104 src/Ext/Editor/AdjustBrightness.vala:133
-#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:248
+#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:250
 msgid "Brightness"
 msgstr "Brilho"
 
 #: data/ui/adjust-colors.ui:157 data/ui/adjust-saturation.ui:112
-#: data/ui/rename-dialog.ui:132 data/ui/sharpen-image.ui:100
+#: data/ui/rename-dialog.ui:146 data/ui/sharpen-image.ui:100
 msgid "Preview"
 msgstr "Visualização"
 
@@ -213,7 +213,7 @@ msgstr "Abrir com"
 #: data/ui/convert-dialog.ui:14 data/ui/folder-selector-dialog.ui:28
 #: data/ui/format-dialog.ui:15 data/ui/importer-dialog.ui:33
 #: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14
-#: src/Browser.vala:2179 src/Ext/Color/ColorSelector.vala:64
+#: src/Browser.vala:2235 src/Ext/Color/ColorSelector.vala:64
 #: src/Ext/FileManager/FileManager.vala:23
 #: src/Ext/FileManager/OverwriteDialog.vala:125
 #: src/Ext/FileManager/OverwriteDialog.vala:132
@@ -267,23 +267,23 @@ msgstr "Alta"
 
 #: data/ui/bookmarks-dialog.ui:4 data/ui/browser.ui:101
 #: data/ui/device-dialog.ui:38 src/Ext/Bookmarks/Bookmarks.vala:11
-#: src/Ext/Shortcuts/Shortcuts.vala:157
+#: src/Ext/Shortcuts/Shortcuts.vala:158
 msgid "Bookmarks"
 msgstr "Marcadores"
 
 #: data/ui/bookmarks-dialog.ui:25 data/ui/bookmarks-dialog.ui:56
-#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:162
+#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:163
 msgid "Location"
 msgstr "Local"
 
 #: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24
-#: data/ui/viewer.ui:242 src/Ext/Shortcuts/Shortcuts.vala:241
+#: data/ui/viewer.ui:242 src/Ext/Shortcuts/Shortcuts.vala:243
 msgid "Save"
 msgstr "Salvar"
 
 #: data/ui/bookmarks-dialog.ui:51 data/ui/catalog-dialog.ui:40
 #: data/ui/filename-dialog.ui:51 data/ui/filter-editor-page.ui:33
-#: data/ui/rename-dialog.ui:44 data/ui/rename-dialog.ui:180
+#: data/ui/rename-dialog.ui:56 data/ui/rename-dialog.ui:185
 #: data/ui/script-editor-page.ui:30 src/Application.vala:105
 #: src/Application.vala:128 src/DefaultTests.vala:100
 #: src/Ext/Filters/FilterEditorPage.vala:125
@@ -323,12 +323,12 @@ msgstr "Arquivos _ocultos"
 
 #: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20
 #: data/ui/preferences-dialog.ui:4 data/ui/preferences-dialog.ui:19
-#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:136
+#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:137
 msgid "Preferences"
 msgstr "Preferências"
 
 #: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24
-#: data/ui/viewer-menu.ui:38 src/Ext/Shortcuts/Shortcuts.vala:137
+#: data/ui/viewer-menu.ui:38 src/Ext/Shortcuts/Shortcuts.vala:138
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de teclado"
 
@@ -361,17 +361,17 @@ msgstr "Terceira linha"
 msgid "Behavior"
 msgstr "Comportamento"
 
-#: data/ui/browser-preferences.ui:75 src/Application.vala:654
+#: data/ui/browser-preferences.ui:75 src/Application.vala:659
 msgid "Open files in fullscreen mode"
 msgstr "Abrir arquivos em modo tela cheia"
 
 #: data/ui/browser.ui:53 data/ui/search-source-editor-group.ui:4
-#: src/Ext/Shortcuts/Shortcuts.vala:160
+#: src/Ext/Shortcuts/Shortcuts.vala:161
 msgid "Folders"
 msgstr "Pastas"
 
 #: data/ui/browser.ui:64 src/Ext/Catalogs/Catalog.vala:130
-#: src/Ext/Shortcuts/Shortcuts.vala:159
+#: src/Ext/Shortcuts/Shortcuts.vala:160
 msgid "Catalogs"
 msgstr "Catálogos"
 
@@ -384,7 +384,7 @@ msgstr "Seleções"
 msgid "Home Folder"
 msgstr "Pasta pessoal"
 
-#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:158
+#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:159
 #: src/History.vala:14
 msgid "History"
 msgstr "Histórico"
@@ -393,7 +393,7 @@ msgstr "Histórico"
 msgid "Search Again"
 msgstr "Pesquisar novamente"
 
-#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:143
+#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:144
 msgid "Reload"
 msgstr "Recarregar"
 
@@ -408,21 +408,21 @@ msgstr "Reordenar arquivos"
 #. pages.model.append (new PageInfo ("print", _("Print")));
 #: data/ui/browser.ui:271 data/ui/slideshow-preferences.ui:4
 #: src/Ext/Preferences/PreferencesDialog.vala:12
-#: src/Ext/Shortcuts/Shortcut.vala:261 src/Ext/Shortcuts/Shortcuts.vala:265
+#: src/Ext/Shortcuts/Shortcut.vala:261 src/Ext/Shortcuts/Shortcuts.vala:267
 msgid "Presentation"
 msgstr "Apresentação"
 
-#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:154
+#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:155
 msgid "File Properties"
 msgstr "Propriedades do arquivo"
 
 #: data/ui/browser.ui:285 data/ui/viewer.ui:97
-#: src/Ext/Shortcuts/Shortcuts.vala:156 src/Ext/Shortcuts/Shortcuts.vala:213
+#: src/Ext/Shortcuts/Shortcuts.vala:157 src/Ext/Shortcuts/Shortcuts.vala:214
 msgid "Edit Image"
 msgstr "Editar imagem"
 
 #: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:104
-#: src/Ext/Shortcuts/Shortcuts.vala:177 src/MainWindow.vala:349
+#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:349
 msgid "Edit Comment"
 msgstr "Editar comentário"
 
@@ -432,8 +432,8 @@ msgstr "Editar comentário"
 msgid "Tools"
 msgstr "Ferramentas"
 
-#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:155
-#: src/Ext/Shortcuts/Shortcuts.vala:212
+#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:156
+#: src/Ext/Shortcuts/Shortcuts.vala:213
 msgid "View Properties"
 msgstr "Ver propriedades"
 
@@ -457,38 +457,38 @@ msgstr "Abrir pasta"
 #: data/ui/browser.ui:440 data/ui/print-layout-dialog.ui:4
 #: data/ui/print-layout-dialog.ui:339 data/ui/print-layout-dialog.ui:393
 #: data/ui/viewer.ui:254 src/Ext/Print/PrintImages.vala:61
-#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:428
+#: src/Ext/Shortcuts/Shortcuts.vala:179 src/MainWindow.vala:428
 msgid "Print"
 msgstr "Imprimir"
 
 #: data/ui/browser.ui:444 data/ui/viewer.ui:259
-#: src/Ext/Shortcuts/Shortcuts.vala:183 src/MainWindow.vala:333
+#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:333
 msgid "Set as Desktop Background"
 msgstr "Definir como plano de fundo"
 
 #. Translators: it's a verb, as in "Cut Files"
 #: data/ui/browser.ui:451 data/ui/browser.ui:596
-#: src/Ext/Shortcuts/Shortcuts.vala:165
+#: src/Ext/Shortcuts/Shortcuts.vala:166
 msgid "Cut"
 msgstr "Cortar"
 
 #. Translators: it's a verb, as in "Copy Files"
 #: data/ui/browser.ui:457 data/ui/browser.ui:602
 #: data/ui/file-property-view.ui:32 data/ui/viewer.ui:267
-#: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:166
+#: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:167
 msgid "Copy"
 msgstr "Copiar"
 
 #. Translators: it's a verb, as in "Paste Files"
 #: data/ui/browser.ui:463 data/ui/browser.ui:563 data/ui/browser.ui:607
 #: data/ui/browser.ui:656 data/ui/browser.ui:686
-#: src/Ext/Shortcuts/Shortcuts.vala:167
+#: src/Ext/Shortcuts/Shortcuts.vala:168
 msgid "Paste"
 msgstr "Colar"
 
 #. Not real actions, used for documentation only.
 #: data/ui/browser.ui:468 data/ui/browser.ui:567
-#: src/Ext/Shortcuts/Shortcuts.vala:292
+#: src/Ext/Shortcuts/Shortcuts.vala:294
 msgid "Select All"
 msgstr "Selecionar tudo"
 
@@ -504,18 +504,18 @@ msgstr "Mover para…"
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
 #: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
-#: src/Browser.vala:2080 src/Browser.vala:2143
-#: src/Ext/Shortcuts/Shortcuts.vala:170 src/MainWindow.vala:383
+#: src/Browser.vala:2136 src/Browser.vala:2199
+#: src/Ext/Shortcuts/Shortcuts.vala:171 src/MainWindow.vala:383
 msgid "Rename"
 msgstr "Renomear"
 
 #. Translators: it's a verb, as in "Duplicate Files"
-#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:173
+#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:174
 msgid "Duplicate"
 msgstr "Duplicar"
 
 #: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:297
-#: src/Ext/Shortcuts/Shortcuts.vala:175
+#: src/Ext/Shortcuts/Shortcuts.vala:176
 msgid "Move to Trash"
 msgstr "Mover para a lixeira"
 
@@ -554,12 +554,12 @@ msgid "Remove from Catalog"
 msgstr "Remover do catálogo"
 
 #: data/ui/browser.ui:550 data/ui/browser.ui:583
-#: src/Ext/Shortcuts/Shortcuts.vala:148
+#: src/Ext/Shortcuts/Shortcuts.vala:149
 msgid "Open with File Manager"
 msgstr "Abrir com o gerenciador de arquivos"
 
 #: data/ui/browser.ui:555 data/ui/browser.ui:579
-#: src/Ext/Shortcuts/Shortcuts.vala:149
+#: src/Ext/Shortcuts/Shortcuts.vala:150
 msgid "Open in Terminal"
 msgstr "Abre no terminal"
 
@@ -583,8 +583,8 @@ msgstr "Catálogo"
 
 #: data/ui/catalog-dialog.ui:23 data/ui/filename-dialog.ui:34
 #: data/ui/filter-editor-page.ui:14 data/ui/script-command-page.ui:14
-#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:250
-#: src/Ext/Image/ImageViewer.vala:310 src/Viewer.vala:161
+#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:251
+#: src/Ext/Image/ImageViewer.vala:311 src/Viewer.vala:161
 msgid "_Save"
 msgstr "_Salvar"
 
@@ -616,7 +616,7 @@ msgctxt "Position"
 msgid "Top"
 msgstr "Topo"
 
-#: data/ui/convert-dialog.ui:4 src/Application.vala:249 src/MainWindow.vala:413
+#: data/ui/convert-dialog.ui:4 src/Application.vala:245 src/MainWindow.vala:413
 msgid "Convert Format"
 msgstr "Converter formato"
 
@@ -698,41 +698,41 @@ msgstr "Excluir arquivos importados da fonte"
 msgid "Save As…"
 msgstr "Salvar como…"
 
-#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:244
+#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:246
 msgid "Undo"
 msgstr "Desfazer"
 
-#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:245
+#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:247
 msgid "Redo"
 msgstr "Refazer"
 
 #: data/ui/editor-palette.ui:83 data/ui/editor-palette.ui:126
-#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:250
+#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:252
 msgid "Colors"
 msgstr "Cores"
 
 #: data/ui/editor-palette.ui:93 src/Ext/Editor/AdjustContrast.vala:163
-#: src/Ext/Shortcuts/Shortcuts.vala:247
+#: src/Ext/Shortcuts/Shortcuts.vala:249
 msgid "Contrast"
 msgstr "Contraste"
 
 #: data/ui/editor-palette.ui:115 src/Ext/Editor/AdjustSaturation.vala:116
-#: src/Ext/Shortcuts/Shortcuts.vala:249
+#: src/Ext/Shortcuts/Shortcuts.vala:251
 msgid "Saturation"
 msgstr "Saturação"
 
 #: data/ui/editor-palette.ui:137 src/Ext/Editor/Grayscale.vala:94
-#: src/Ext/Shortcuts/Shortcuts.vala:252
+#: src/Ext/Shortcuts/Shortcuts.vala:254
 msgid "Grayscale"
 msgstr "Escala de cinza"
 
 #: data/ui/editor-palette.ui:148 src/Ext/Editor/SharpenImage.vala:84
-#: src/Ext/Shortcuts/Shortcuts.vala:254
+#: src/Ext/Shortcuts/Shortcuts.vala:256
 msgid "Focus"
 msgstr "Foco"
 
 #: data/ui/editor-palette.ui:159 src/Ext/Editor/SpecialEffects.vala:135
-#: src/Ext/Shortcuts/Shortcuts.vala:253
+#: src/Ext/Shortcuts/Shortcuts.vala:255
 msgid "Special Effects"
 msgstr "Efeitos especiais"
 
@@ -741,31 +741,31 @@ msgid "Censor"
 msgstr "Censor"
 
 #: data/ui/editor-palette.ui:181 src/Ext/Editor/ColorPicker.vala:191
-#: src/Ext/Shortcuts/Shortcuts.vala:255
+#: src/Ext/Shortcuts/Shortcuts.vala:257
 msgid "Color Picker"
 msgstr "Seletor de cor"
 
-#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:94
+#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:108
 msgid "Transform"
 msgstr "Transformar"
 
 #: data/ui/editor-palette.ui:273 data/ui/resize-dialog.ui:4
-#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:262
 msgid "Resize"
 msgstr "Redimensiona"
 
 #: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:153
-#: src/Ext/Shortcuts/Shortcuts.vala:251
+#: src/Ext/Shortcuts/Shortcuts.vala:253
 msgid "Crop"
 msgstr "Recortar"
 
 #: data/ui/editor-palette.ui:295 src/Ext/Editor/RotateImage.vala:123
-#: src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/Ext/Shortcuts/Shortcuts.vala:263
 msgid "Rotate"
 msgstr "Girar"
 
 #: data/ui/editor.ui:37 data/ui/viewer.ui:69
-#: src/Ext/Shortcuts/Shortcuts.vala:186 src/Viewer.vala:473
+#: src/Ext/Shortcuts/Shortcuts.vala:187 src/Viewer.vala:473
 msgid "Fullscreen"
 msgstr "Tela cheia"
 
@@ -811,20 +811,20 @@ msgstr "Tamanho total"
 msgid "Selected By"
 msgstr "Seleção por"
 
-#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:117
+#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:131
 msgid "Direction"
 msgstr "Direção"
 
-#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:121
+#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:135
 msgid "Ascending"
 msgstr "Ascendente"
 
-#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:122
+#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:136
 msgid "Descending"
 msgstr "Descendente"
 
 #: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:23
-#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:161
+#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:162
 msgid "Filters"
 msgstr "Filtros"
 
@@ -869,7 +869,7 @@ msgstr "Abrir a pasta pessoal"
 msgid "Reuse the active window to open files"
 msgstr "Reusar a janela ativa para abrir arquivos"
 
-#: data/ui/general-preferences.ui:64 src/Browser.vala:2376
+#: data/ui/general-preferences.ui:64 src/Browser.vala:2435
 msgid "Terminal"
 msgstr "Terminal"
 
@@ -893,84 +893,93 @@ msgstr "Histograma"
 msgid "Logarithmic"
 msgstr "Logarítmica"
 
-#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:218
+#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:219
 msgid "Zoom Out"
 msgstr "Reduzir ampliação"
 
-#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:217
+#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:218
 msgid "Zoom In"
 msgstr "Aumentar ampliação"
 
-#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:229
+#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:233
+#: data/ui/images-preferences.ui:30
 msgid "100%"
 msgstr "100%"
 
-#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:197
+#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:201
+#: data/ui/images-preferences.ui:25
 msgid "Full Image"
 msgstr "Toda a imagem"
 
 #: data/ui/image-viewer.ui:104
+msgid "Keep Previous Zoom"
+msgstr "Manter ampliação anterior"
+
+#: data/ui/image-viewer.ui:108
 msgid "Apply Color Profile"
 msgstr "Aplicar perfil de cor"
 
-#: data/ui/image-viewer.ui:109
+#: data/ui/image-viewer.ui:113
 msgid "Transparency"
 msgstr "Transparência"
 
-#: data/ui/image-viewer.ui:111 data/ui/rotate-image.ui:136
+#: data/ui/image-viewer.ui:115 data/ui/rotate-image.ui:136
 msgid "Background"
 msgstr "Fundo"
 
-#: data/ui/image-viewer.ui:116
+#: data/ui/image-viewer.ui:120
 msgid "Checkered"
 msgstr "Quadriculado"
 
-#: data/ui/image-viewer.ui:121
+#: data/ui/image-viewer.ui:125
 msgid "White"
 msgstr "Branco"
 
-#: data/ui/image-viewer.ui:126
+#: data/ui/image-viewer.ui:130
 msgid "Black"
 msgstr "Preto"
 
-#: data/ui/image-viewer.ui:167 src/Ext/Video/VideoViewer.vala:342
+#: data/ui/image-viewer.ui:171 src/Ext/Video/VideoViewer.vala:342
 msgid "Pause"
 msgstr "Pausar"
 
-#: data/ui/image-viewer.ui:174 data/ui/video-viewer.ui:294
-#: src/Ext/Shortcuts/Shortcuts.vala:277
+#: data/ui/image-viewer.ui:178 data/ui/video-viewer.ui:294
+#: src/Ext/Shortcuts/Shortcuts.vala:279
 msgid "Next Frame"
 msgstr "Próximo quadro"
 
-#: data/ui/image-viewer.ui:192 data/ui/slideshow-preferences.ui:33
+#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:24
+#: data/ui/slideshow-preferences.ui:33
 msgid "Automatic"
 msgstr "Automático"
 
-#: data/ui/image-viewer.ui:202 data/ui/video-viewer.ui:435
+#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:26
+#: data/ui/video-viewer.ui:435
 msgid "Maximize Size"
 msgstr "Maximizar tamanho"
 
-#: data/ui/image-viewer.ui:207 src/Ext/Shortcuts/Shortcuts.vala:229
+#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:27
+#: src/Ext/Shortcuts/Shortcuts.vala:230
 msgid "Fill Space"
 msgstr "Preencher espaço"
 
-#: data/ui/image-viewer.ui:212
+#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:28
 msgid "Maximize Width"
 msgstr "Maximizar largura"
 
-#: data/ui/image-viewer.ui:217
+#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:29
 msgid "Maximize Height"
 msgstr "Maximizar altura"
 
-#: data/ui/image-viewer.ui:224
+#: data/ui/image-viewer.ui:228
 msgid "50%"
 msgstr "50%"
 
-#: data/ui/image-viewer.ui:234
+#: data/ui/image-viewer.ui:238
 msgid "200%"
 msgstr "200%"
 
-#: data/ui/image-viewer.ui:239
+#: data/ui/image-viewer.ui:243
 msgid "300%"
 msgstr "300%"
 
@@ -982,20 +991,33 @@ msgstr "300%"
 msgid "Images"
 msgstr "Imagens"
 
-#: data/ui/images-preferences.ui:17 data/ui/videos-preferences.ui:17
+#: data/ui/images-preferences.ui:17
+msgid "Default Zoom"
+msgstr "Ampliação padrão"
+
+#: data/ui/images-preferences.ui:18
+msgid "Zoom to use after changing image."
+msgstr "Ampliação para usar após mudar a imagem."
+
+#: data/ui/images-preferences.ui:23
+msgctxt "Zoom"
+msgid "Keep Previous"
+msgstr "Manter a anterior"
+
+#: data/ui/images-preferences.ui:38 data/ui/videos-preferences.ui:17
 msgid "Scroll Action"
 msgstr "Ação de rolar"
 
-#: data/ui/images-preferences.ui:22
+#: data/ui/images-preferences.ui:43
 msgid "Change Zoom"
 msgstr "Alterar ampliação"
 
-#: data/ui/images-preferences.ui:23 data/ui/videos-preferences.ui:24
+#: data/ui/images-preferences.ui:44 data/ui/videos-preferences.ui:24
 msgid "Change File"
 msgstr "Alterar arquivo"
 
 #: data/ui/importer-dialog.ui:4 data/ui/importer-dialog.ui:24
-#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:452
+#: src/Ext/Shortcuts/Shortcuts.vala:185 src/MainWindow.vala:452
 msgid "Import Files"
 msgstr "Importar arquivos"
 
@@ -1247,47 +1269,47 @@ msgstr "Cancelar tudo"
 msgid "search property"
 msgstr "pesquisar propriedade"
 
-#: data/ui/rename-dialog.ui:50 data/ui/rename-dialog.ui:60
+#: data/ui/rename-dialog.ui:34
+msgctxt "Verb"
+msgid "_Rename"
+msgstr "_Renomear"
+
+#: data/ui/rename-dialog.ui:62 data/ui/rename-dialog.ui:74
 #: src/Ext/Rename/RenameTemplatePage.vala:3
 msgid "Template"
 msgstr "Modelo"
 
-#: data/ui/rename-dialog.ui:80
+#: data/ui/rename-dialog.ui:94
 msgid "First Index"
 msgstr "Primeiro índice"
 
-#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:36
+#: data/ui/rename-dialog.ui:112 src/Ext/Editor/GridGroup.vala:36
 msgid "None"
 msgstr "Nenhum"
 
-#: data/ui/rename-dialog.ui:99
+#: data/ui/rename-dialog.ui:113
 msgid "Lowercase"
 msgstr "Minúsculas"
 
-#: data/ui/rename-dialog.ui:100
+#: data/ui/rename-dialog.ui:114
 msgid "Uppercase"
 msgstr "Maiúsculas"
 
-#: data/ui/rename-dialog.ui:112
+#: data/ui/rename-dialog.ui:126
 msgid "Sort"
 msgstr "Ordenar"
 
-#: data/ui/rename-dialog.ui:152 src/Ext/Filters/TestDate.vala:109
+#: data/ui/rename-dialog.ui:159 src/Ext/Filters/TestDate.vala:109
 msgid "Before"
 msgstr "Antes"
 
-#: data/ui/rename-dialog.ui:162 src/Ext/Filters/TestDate.vala:110
+#: data/ui/rename-dialog.ui:169 src/Ext/Filters/TestDate.vala:110
 msgid "After"
 msgstr "Após"
 
-#: data/ui/rename-dialog.ui:196
+#: data/ui/rename-dialog.ui:201
 msgid "Edit Template"
 msgstr "Editar modelo"
-
-#: data/ui/rename-dialog.ui:212
-msgctxt "Verb"
-msgid "_Rename"
-msgstr "_Renomear"
 
 #. Translators: pixels as length unit
 #: data/ui/resize-dialog.ui:69 data/ui/resize-image.ui:43
@@ -1363,7 +1385,7 @@ msgstr "Desenhe uma linha na imagem para definir o alinhamento."
 
 #. stdout.printf ("> %s (pos: %u)\n", file_data.get_display_name (), file_data.get_position ());
 #. Translators: section for the file saving options in the preferences dialog.
-#: data/ui/savers-preferences.ui:4 src/Browser.vala:2336
+#: data/ui/savers-preferences.ui:4 src/Browser.vala:2395
 #: src/Ext/Preferences/PreferencesDialog.vala:10
 msgid "Saving"
 msgstr "Salvar"
@@ -1403,18 +1425,18 @@ msgstr "Executar para todo arquivo"
 msgid "Wait for the command to finish"
 msgstr "Esperar até o comando concluir"
 
-#: data/ui/script-parameters-dialog.ui:85
+#: data/ui/script-parameters-dialog.ui:28
 #: src/Ext/FileManager/OverwriteDialog.vala:133
 #: src/Ext/FileManager/OverwriteDialog.vala:169
 msgid "_Skip"
 msgstr "_Pular"
 
-#: data/ui/script-parameters-dialog.ui:92
+#: data/ui/script-parameters-dialog.ui:38
 msgid "_Run"
 msgstr "_Executar"
 
 #: data/ui/scripts-dialog.ui:24 src/Ext/Shortcuts/Shortcut.vala:264
-#: src/Ext/Shortcuts/Shortcuts.vala:180 src/Ext/Tools/FileActions.vala:20
+#: src/Ext/Shortcuts/Shortcuts.vala:181 src/Ext/Tools/FileActions.vala:20
 msgid "Scripts"
 msgstr "Scripts"
 
@@ -1424,7 +1446,7 @@ msgctxt "Noun"
 msgid "Search"
 msgstr "Pesquisar"
 
-#: data/ui/search-dialog.ui:38
+#: data/ui/search-dialog.ui:17
 msgctxt "Verb"
 msgid "_Search"
 msgstr "_Pesquisar"
@@ -1433,7 +1455,7 @@ msgstr "_Pesquisar"
 msgid "Include Sub-Folders"
 msgstr "Incluir subpastas"
 
-#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:174
+#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:175
 msgid "Remove"
 msgstr "Remove"
 
@@ -1464,7 +1486,7 @@ msgstr "Pressione uma combinação de teclas a usar como atalho."
 msgid "Press Esc to cancel"
 msgstr "Pressione Esc para cancelar"
 
-#: data/ui/shortcut-row.ui:52 src/Browser.vala:2180
+#: data/ui/shortcut-row.ui:52 src/Browser.vala:2236
 #: src/Ext/FileManager/FileManager.vala:24
 msgid "_Delete"
 msgstr "E_xcluir"
@@ -1486,7 +1508,7 @@ msgstr "Repetir"
 msgid "Delay in seconds"
 msgstr "Atraso em segundos"
 
-#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:151
+#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
 msgid "Sort Files"
 msgstr "Ordenar arquivos"
 
@@ -1494,7 +1516,7 @@ msgstr "Ordenar arquivos"
 msgid "Reverse Order"
 msgstr "Inverter ordem"
 
-#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
+#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:153
 msgid "Sort Folders"
 msgstr "Ordenar pastas"
 
@@ -1694,7 +1716,7 @@ msgstr "Obtém uma captura de tela"
 msgid "Playback Speed"
 msgstr "Velocidade da reprodução"
 
-#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:276
+#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:278
 msgid "Normal Speed"
 msgstr "Velocidade normal"
 
@@ -1719,21 +1741,21 @@ msgstr "Respeitar orientação"
 msgid "Screenshots"
 msgstr "Capturas de tela"
 
-#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:208
-#: src/Ext/Shortcuts/Shortcuts.vala:269
+#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:271
 msgid "Previous File"
 msgstr "Arquivo anterior"
 
-#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:207
-#: src/Ext/Shortcuts/Shortcuts.vala:268
+#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:208
+#: src/Ext/Shortcuts/Shortcuts.vala:270
 msgid "Next File"
 msgstr "Próximo arquivo"
 
-#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:214
+#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:215
 msgid "View Thumbnails"
 msgstr "Ver miniaturas"
 
-#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:215
+#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:216
 msgid "Adapt Window to Content"
 msgstr "Adaptar a janela ao conteúdo"
 
@@ -1745,7 +1767,7 @@ msgstr "Propriedades"
 msgid "Copy Image"
 msgstr "Copiar imagem"
 
-#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:288
+#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:290
 msgid "Copy Frame"
 msgstr "Copiar quadro"
 
@@ -1847,60 +1869,60 @@ msgstr "Distância focal"
 msgid "Flash"
 msgstr "Flash"
 
-#: src/Application.vala:247 src/Ext/Image/ImageViewer.vala:502
-#: src/Ext/Image/ImageViewer.vala:515 src/Ext/Shortcuts/Shortcuts.vala:258
+#: src/Application.vala:243 src/Ext/Image/ImageViewer.vala:503
+#: src/Ext/Image/ImageViewer.vala:516 src/Ext/Shortcuts/Shortcuts.vala:260
 #: src/MainWindow.vala:939
 msgid "Rotate Right"
 msgstr "Girar para direita"
 
-#: src/Application.vala:248 src/Ext/Shortcuts/Shortcuts.vala:259
+#: src/Application.vala:244 src/Ext/Shortcuts/Shortcuts.vala:261
 #: src/MainWindow.vala:927
 msgid "Rotate Left"
 msgstr "Girar para esquerda"
 
-#: src/Application.vala:250 src/MainWindow.vala:398
+#: src/Application.vala:246 src/MainWindow.vala:398
 msgid "Resize Images"
 msgstr "Redimensionar imagens"
 
-#: src/Application.vala:251 src/MainWindow.vala:975
+#: src/Application.vala:247 src/MainWindow.vala:975
 msgid "Clear Metadata"
 msgstr "Limpar metadados"
 
-#: src/Application.vala:252 src/MainWindow.vala:951
+#: src/Application.vala:248 src/MainWindow.vala:951
 msgid "Rotate Physically"
 msgstr "Girar fisicamente"
 
-#: src/Application.vala:254
+#: src/Application.vala:250
 msgid "Reset EXIF Orientation"
 msgstr "Restaurar a orientação EXIF"
 
-#: src/Application.vala:256 src/MainWindow.vala:987
+#: src/Application.vala:252 src/MainWindow.vala:987
 msgid "Update Thumbnail"
 msgstr "Atualizar miniatura"
 
 #. All Files
-#: src/Application.vala:419 src/DefaultTests.vala:23
+#: src/Application.vala:415 src/DefaultTests.vala:23
 #: src/Dialogs/ReadFilename.vala:246
 msgid "All Files"
 msgstr "Todos arquivos"
 
-#: src/Application.vala:636
+#: src/Application.vala:641
 msgid "Show the application version"
 msgstr "Mostrar versão da aplicação"
 
-#: src/Application.vala:645
+#: src/Application.vala:650
 msgid "Open a new window"
 msgstr "Abre uma nova janela"
 
-#: src/Application.vala:664
+#: src/Application.vala:669
 msgid "[FILE…] [DIRECTORY…]"
 msgstr "[ARQUIVO…] [DIRETÓRIO…]"
 
-#: src/Application.vala:668
+#: src/Application.vala:673
 msgid "— Image Browser and Viewer"
 msgstr "— Visualizador e navegador de imagens"
 
-#: src/Application.vala:731
+#: src/Application.vala:736
 msgid "translator-credits"
 msgstr ""
 "Enrico Nicoletto <hiko@duck.com>\n"
@@ -1969,8 +1991,8 @@ msgstr "_Editar marcadores…"
 msgid "Searching Files"
 msgstr "Buscando arquivos"
 
-#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1687
-#: src/Browser.vala:1924
+#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1738
+#: src/Browser.vala:1975
 #, c-format
 msgid "Updating %s"
 msgstr "Atualizando %s"
@@ -1979,7 +2001,7 @@ msgstr "Atualizando %s"
 msgid "Pasting Files"
 msgstr "Colando arquivos"
 
-#: src/Browser.vala:1515 src/Browser.vala:1519 src/MainWindow.vala:257
+#: src/Browser.vala:1566 src/Browser.vala:1570 src/MainWindow.vala:257
 #: src/MainWindow.vala:329 src/MainWindow.vala:695 src/MainWindow.vala:705
 #: src/MainWindow.vala:777 src/MainWindow.vala:790 src/MainWindow.vala:923
 #: src/MainWindow.vala:935 src/MainWindow.vala:947 src/MainWindow.vala:959
@@ -1991,28 +2013,28 @@ msgstr "Nenhum arquivo selecionado"
 
 #. Note: changed_files are in folder_tree.current_children as well.
 #. Get the etag as well to avoid to reload an image saved by the editor.
-#: src/Browser.vala:1725
+#: src/Browser.vala:1776
 msgid "Updating Files"
 msgstr "Atualizando arquivos"
 
-#: src/Browser.vala:1990
+#: src/Browser.vala:2045
 msgid "Adding Files"
 msgstr "Adicionando arquivos"
 
-#: src/Browser.vala:1990 src/MainWindow.vala:644
+#: src/Browser.vala:2045 src/MainWindow.vala:644
 msgid "Moving Files"
 msgstr "Movendo arquivos"
 
-#: src/Browser.vala:2060
+#: src/Browser.vala:2116
 msgid "New Folder"
 msgstr "Nova pasta"
 
-#: src/Browser.vala:2060 src/Ext/Catalogs/NewCatalogDialog.vala:3
+#: src/Browser.vala:2116 src/Ext/Catalogs/NewCatalogDialog.vala:3
 #: src/Ext/Catalogs/NewCatalogDialog.vala:13
 msgid "_Create"
 msgstr "_Criar"
 
-#: src/Browser.vala:2143 src/Ext/FileManager/OverwriteDialog.vala:94
+#: src/Browser.vala:2199 src/Ext/FileManager/OverwriteDialog.vala:94
 #: src/Ext/FileManager/OverwriteDialog.vala:127
 #: src/Ext/FileManager/OverwriteDialog.vala:135
 #: src/Ext/FileManager/OverwriteDialog.vala:149
@@ -2022,20 +2044,20 @@ msgid "_Rename"
 msgstr "_Renomear"
 
 #. Ask confirmation
-#: src/Browser.vala:2174 src/Ext/FileManager/FileManager.vala:8
+#: src/Browser.vala:2230 src/Ext/FileManager/FileManager.vala:8
 msgid "Delete Permanently?"
 msgstr "Excluir permanentemente?"
 
-#: src/Browser.vala:2176 src/Ext/FileManager/FileManager.vala:12
+#: src/Browser.vala:2232 src/Ext/FileManager/FileManager.vala:12
 #, c-format
 msgid "This action is not reversable. Do you want to delete <i>%s</i>?"
 msgstr "Esta ação não é reversível. Você quer apagar <i>%s</i>?"
 
-#: src/Browser.vala:2211
+#: src/Browser.vala:2267
 msgid "Source and destination are the same"
 msgstr "Fonte e destino são os mesmos"
 
-#: src/Browser.vala:2244 src/Ext/Image/ImageViewer.vala:663
+#: src/Browser.vala:2300 src/Ext/Image/ImageViewer.vala:684
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2534,33 +2556,33 @@ msgstr "não inclui"
 #. var ext = Util.check_extension_for_saving (basename);
 #. app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 #. Ask the filename
-#: src/Ext/Image/ImageViewer.vala:250 src/Ext/Image/ImageViewer.vala:310
+#: src/Ext/Image/ImageViewer.vala:251 src/Ext/Image/ImageViewer.vala:311
 msgid "Save File"
 msgstr "Salvar arquivo"
 
-#: src/Ext/Image/ImageViewer.vala:289
+#: src/Ext/Image/ImageViewer.vala:290
 #, c-format
 msgid "Saving %s"
 msgstr "Salvando %s"
 
-#: src/Ext/Image/ImageViewer.vala:321 src/FolderTree.vala:85
+#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:88
 #: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "Não há suporte ao tipo de arquivo"
 
-#: src/Ext/Image/ImageViewer.vala:476 src/Ext/Shortcuts/Shortcuts.vala:257
+#: src/Ext/Image/ImageViewer.vala:477 src/Ext/Shortcuts/Shortcuts.vala:259
 msgid "Horizontal Flip"
 msgstr "Espelhar horizontalmente"
 
-#: src/Ext/Image/ImageViewer.vala:489 src/Ext/Shortcuts/Shortcuts.vala:256
+#: src/Ext/Image/ImageViewer.vala:490 src/Ext/Shortcuts/Shortcuts.vala:258
 msgid "Vertical Flip"
 msgstr "Espelhar verticalmente"
 
-#: src/Ext/Image/ImageViewer.vala:654 src/Ext/Video/VideoViewer.vala:658
+#: src/Ext/Image/ImageViewer.vala:675 src/Ext/Video/VideoViewer.vala:658
 msgid "Copying to the Clipboard"
 msgstr "Copiando para a área de transferência"
 
-#: src/Ext/Image/ImageViewer.vala:662 src/Ext/Video/VideoViewer.vala:675
+#: src/Ext/Image/ImageViewer.vala:683 src/Ext/Video/VideoViewer.vala:675
 msgid "Copied to the Clipboard"
 msgstr "Copiado para a área de transferência"
 
@@ -2574,7 +2596,7 @@ msgstr ""
 msgid "Not enough free space"
 msgstr "O espaço disponível é insuficiente"
 
-#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:206
+#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:207
 msgid "Close"
 msgstr "Fechar"
 
@@ -2694,7 +2716,7 @@ msgstr "TIFF"
 msgid "WEBP"
 msgstr "WEBP"
 
-#: src/Ext/Scripts/Script.vala:266
+#: src/Ext/Scripts/Script.vala:271
 #, c-format
 msgid "Command exited abnormally with status %d"
 msgstr "Comando saiu anormalmente com o status %d"
@@ -2737,285 +2759,289 @@ msgstr "Gerenciador de arquivos"
 msgid "Audio/Video"
 msgstr "Áudio/Vídeo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:134
+#: src/Ext/Shortcuts/Shortcuts.vala:135
 msgid "Close Window"
 msgstr "Fechar janela"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:135 src/Ext/Shortcuts/Shortcuts.vala:266
+#: src/Ext/Shortcuts/Shortcuts.vala:136 src/Ext/Shortcuts/Shortcuts.vala:268
 msgid "Quit"
 msgstr "Sair"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:138
+#: src/Ext/Shortcuts/Shortcuts.vala:139
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:140
+#: src/Ext/Shortcuts/Shortcuts.vala:141
 msgid "Open Location"
 msgstr "Abrir local"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:141
+#: src/Ext/Shortcuts/Shortcuts.vala:142
 msgid "Home"
 msgstr "Pasta pessoal"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:142
+#: src/Ext/Shortcuts/Shortcuts.vala:143
 msgid "Parent Folder"
 msgstr "Voltar uma pasta"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:144
+#: src/Ext/Shortcuts/Shortcuts.vala:145
 msgid "Previous Visited"
 msgstr "Visitado anterior"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:145
+#: src/Ext/Shortcuts/Shortcuts.vala:146
 msgid "Next Visited"
 msgstr "Próximo visitado"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:146
+#: src/Ext/Shortcuts/Shortcuts.vala:147
 msgid "Next Folder"
 msgstr "Próxima pasta"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:147
+#: src/Ext/Shortcuts/Shortcuts.vala:148
 msgid "Previous Folder"
 msgstr "Pasta anterior"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:150
+#: src/Ext/Shortcuts/Shortcuts.vala:151
 msgid "Hidden Files"
 msgstr "Arquivos ocultos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:154
 msgid "Sidebar"
 msgstr "Barra lateral"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:169
+#: src/Ext/Shortcuts/Shortcuts.vala:170
 msgid "Find Files"
 msgstr "Localizar arquivos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:171
+#: src/Ext/Shortcuts/Shortcuts.vala:172
 msgid "Copy Files"
 msgstr "Copiar arquivos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:172
+#: src/Ext/Shortcuts/Shortcuts.vala:173
 msgid "Move Files"
 msgstr "Mover arquivos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:176
+#: src/Ext/Shortcuts/Shortcuts.vala:177
 msgid "Delete Files"
 msgstr "Excluir arquivos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:179
+#: src/Ext/Shortcuts/Shortcuts.vala:180
 msgid "Open Clipboard"
 msgstr "Abrir área de transferência"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:181
+#: src/Ext/Shortcuts/Shortcuts.vala:182
 msgid "Open with Gimp"
 msgstr "Abrir com Gimp"
 
 # Valor anterior: Abre com Gimp
-#: src/Ext/Shortcuts/Shortcuts.vala:182
+#: src/Ext/Shortcuts/Shortcuts.vala:183
 msgid "Open with Inkscape"
 msgstr "Abrir com Inkscape"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:194
+#: src/Ext/Shortcuts/Shortcuts.vala:195
 msgid "Add to Selection 1"
 msgstr "Adicionar à seleção 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:195
+#: src/Ext/Shortcuts/Shortcuts.vala:196
 msgid "Add to Selection 2"
 msgstr "Adicionar à seleção 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:196
+#: src/Ext/Shortcuts/Shortcuts.vala:197
 msgid "Add to Selection 3"
 msgstr "Adicionar à seleção 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:197
+#: src/Ext/Shortcuts/Shortcuts.vala:198
 msgid "Remove from Selection 1"
 msgstr "Remover da seleção 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:198
+#: src/Ext/Shortcuts/Shortcuts.vala:199
 msgid "Remove from Selection 2"
 msgstr "Remover da seleção 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:199
+#: src/Ext/Shortcuts/Shortcuts.vala:200
 msgid "Remove from Selection 3"
 msgstr "Remover da seleção 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:200
+#: src/Ext/Shortcuts/Shortcuts.vala:201
 msgid "Show Selection 1"
 msgstr "Mostrar a seleção 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:201
+#: src/Ext/Shortcuts/Shortcuts.vala:202
 msgid "Show Selection 2"
 msgstr "Mostrar a seleção 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:202
+#: src/Ext/Shortcuts/Shortcuts.vala:203
 msgid "Show Selection 3"
 msgstr "Mostrar a seleção 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:204
+#: src/Ext/Shortcuts/Shortcuts.vala:205
 msgid "View All"
 msgstr "Ver tudo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:210
 msgid "First File"
 msgstr "Primeiro arquivo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:210
+#: src/Ext/Shortcuts/Shortcuts.vala:211
 msgid "Last File"
 msgstr "Último arquivo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:211
+#: src/Ext/Shortcuts/Shortcuts.vala:212
 msgid "View Controls"
 msgstr "Ver controles"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:219
+#: src/Ext/Shortcuts/Shortcuts.vala:220
 msgid "Zoom In Fast"
 msgstr "Ampliar rapidamente"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:220
+#: src/Ext/Shortcuts/Shortcuts.vala:221
 msgid "Zoom Out Fast"
 msgstr "Reduzir rapidamente"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:221
+#: src/Ext/Shortcuts/Shortcuts.vala:222
 msgid "Zoom 100%"
 msgstr "Ampliação de 100%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:222
+#: src/Ext/Shortcuts/Shortcuts.vala:223
 msgid "Zoom 200%"
 msgstr "Ampliação de 200%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:223
+#: src/Ext/Shortcuts/Shortcuts.vala:224
 msgid "Zoom 300%"
 msgstr "Ampliação de 300%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:224
+#: src/Ext/Shortcuts/Shortcuts.vala:225
 msgid "Zoom to Fit"
 msgstr "Ampliar para caber"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:225
+#: src/Ext/Shortcuts/Shortcuts.vala:226
 msgid "Zoom to Fit if Larger"
 msgstr "Ampliar para ajustar se for maior"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:226
+#: src/Ext/Shortcuts/Shortcuts.vala:227
 msgid "Zoom to Fit Width"
 msgstr "Ampliar para ajustar à largura"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:227
+#: src/Ext/Shortcuts/Shortcuts.vala:228
 msgid "Zoom to Fit Height"
 msgstr "Ampliar para ajustar à altura"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:228
+#: src/Ext/Shortcuts/Shortcuts.vala:229
 msgid "Automatic Zoom"
 msgstr "Ampliar automaticamente"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:231
+#: src/Ext/Shortcuts/Shortcuts.vala:232
 msgid "Scroll Left"
 msgstr "Rolar para esquerda"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:232
+#: src/Ext/Shortcuts/Shortcuts.vala:233
 msgid "Scroll Right"
 msgstr "Rolar para direita"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:233
+#: src/Ext/Shortcuts/Shortcuts.vala:234
 msgid "Scroll Up"
 msgstr "Rolar para cima"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:234
+#: src/Ext/Shortcuts/Shortcuts.vala:235
 msgid "Scroll Down"
 msgstr "Rolar para baixo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:235
+#: src/Ext/Shortcuts/Shortcuts.vala:236
 msgid "Scroll Left Fast"
 msgstr "Rolar rápido para esquerda"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:236
+#: src/Ext/Shortcuts/Shortcuts.vala:237
 msgid "Scroll Right Fast"
 msgstr "Rolar rápido para direita"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:237
+#: src/Ext/Shortcuts/Shortcuts.vala:238
 msgid "Scroll Up Fast"
 msgstr "Rolar rápido para cima"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:238
+#: src/Ext/Shortcuts/Shortcuts.vala:239
 msgid "Scroll Down Fast"
 msgstr "Rolar rápido para baixo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:239
+#: src/Ext/Shortcuts/Shortcuts.vala:240
 msgid "Scroll to Center"
 msgstr "Rolar para centro"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:242
+#: src/Ext/Shortcuts/Shortcuts.vala:241
+msgid "Overview"
+msgstr "Visão geral"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:244
 msgid "Save As"
 msgstr "Salvar como"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:243
+#: src/Ext/Shortcuts/Shortcuts.vala:245
 msgid "Revert to Saved"
 msgstr "Reverter para o salvo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:267 src/Ext/Shortcuts/Shortcuts.vala:271
+#: src/Ext/Shortcuts/Shortcuts.vala:269 src/Ext/Shortcuts/Shortcuts.vala:273
 msgid "Play/Pause"
 msgstr "Reproduzir/Pausar"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:272
+#: src/Ext/Shortcuts/Shortcuts.vala:274
 msgid "Screenshot"
 msgstr "Captura de tela"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:273
+#: src/Ext/Shortcuts/Shortcuts.vala:275
 msgid "Mute"
 msgstr "Silenciar"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:274
+#: src/Ext/Shortcuts/Shortcuts.vala:276
 msgid "Play Faster"
 msgstr "Apresentar mais rápido"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:275
+#: src/Ext/Shortcuts/Shortcuts.vala:277
 msgid "Play Slower"
 msgstr "Apresentar mais lento"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:278
+#: src/Ext/Shortcuts/Shortcuts.vala:280
 msgid "Go Forward 1 Second"
 msgstr "Avançar 1 segundo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:279
+#: src/Ext/Shortcuts/Shortcuts.vala:281
 msgid "Go Forward 5 Seconds"
 msgstr "Avançar 5 segundos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:280
+#: src/Ext/Shortcuts/Shortcuts.vala:282
 msgid "Go Forward 10 Seconds"
 msgstr "Avançar 10 segundos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:281
+#: src/Ext/Shortcuts/Shortcuts.vala:283
 msgid "Go Forward 1 Minute"
 msgstr "Avançar 1 minuto"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:282
+#: src/Ext/Shortcuts/Shortcuts.vala:284
 msgid "Go Forward 5 Minutes"
 msgstr "Avançar 5 minutos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:283
+#: src/Ext/Shortcuts/Shortcuts.vala:285
 msgid "Go Backward 1 Second"
 msgstr "Voltar 1 segundo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:284
+#: src/Ext/Shortcuts/Shortcuts.vala:286
 msgid "Go Backward 5 Seconds"
 msgstr "Voltar 5 segundos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:285
+#: src/Ext/Shortcuts/Shortcuts.vala:287
 msgid "Go Backward 10 Seconds"
 msgstr "Voltar 10 segundos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:286
+#: src/Ext/Shortcuts/Shortcuts.vala:288
 msgid "Go Backward 1 Minute"
 msgstr "Voltar 1 minuto"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:287
+#: src/Ext/Shortcuts/Shortcuts.vala:289
 msgid "Go Backward 5 Minutes"
 msgstr "Voltar 5 minutos"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:293
+#: src/Ext/Shortcuts/Shortcuts.vala:295
 msgid "Select None"
 msgstr "Selecionar nenhum"
 
-#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:127
-#: src/FolderTree.vala:258 src/Viewer.vala:56 src/Viewer.vala:126
+#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:130
+#: src/FolderTree.vala:261 src/Viewer.vala:56 src/Viewer.vala:126
 #, c-format
 msgid "Loading %s"
 msgstr "Carregando %s"
@@ -3544,9 +3570,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Compression _level:"
 #~ msgstr "_Nível de compressão:"
-
-#~ msgid "Default options:"
-#~ msgstr "Opções padrão:"
 
 #~ msgid "_RLE compression"
 #~ msgstr "Compressão _RLE"
@@ -4527,9 +4550,6 @@ msgstr "%d∶%02d"
 #~ msgid "Zoom to fit width if larger"
 #~ msgstr "Amplia para ajustar à largura se for maior"
 
-#~ msgid "Zoom to fit height if larger"
-#~ msgstr "Amplia para ajustar à altura se for maior"
-
 #~ msgid "Undo edit"
 #~ msgstr "Desfaz a edição"
 
@@ -4541,9 +4561,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Set to actual size"
 #~ msgstr "Utilizar tamanho original"
-
-#~ msgid "Keep previous zoom"
-#~ msgstr "Manter zoom anterior"
 
 #~ msgid "Fit to window if larger"
 #~ msgstr "Ajustar à janela se for maior"
@@ -5338,9 +5355,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Navigation"
 #~ msgstr "Organização"
-
-#~ msgid "Overwrite"
-#~ msgstr "Sobrescrever"
 
 #~ msgid "Saving file information"
 #~ msgstr "Salvando informações do arquivo"
