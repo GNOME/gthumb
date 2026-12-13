@@ -12,7 +12,6 @@
           <object class="AdwPreferencesPage">
             <child>
               <object class="AdwPreferencesGroup">
-                <property name="separate-rows">true</property>
                 <child>
                   <object class="AdwComboRow" id="default_zoom">
                     <property name="title" translatable="yes">Default Zoom</property>
