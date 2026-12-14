@@ -11,9 +11,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gthumb master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/issues/\n"
-"POT-Creation-Date: 2026-08-22 15:54+0000\n"
-"PO-Revision-Date: 2026-08-23 07:52+0800\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
+"POT-Creation-Date: 2026-12-13 13:40+0000\n"
+"PO-Revision-Date: 2026-12-14 09:23+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:14
 #: data/org.gnome.gthumb-devel.desktop.in:2 data/org.gnome.gthumb.desktop.in:2
@@ -96,7 +96,7 @@ msgstr ""
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:60
 #: data/ui/browser-preferences.ui:4
 #: src/Ext/Preferences/PreferencesDialog.vala:6
-#: src/Ext/Shortcuts/Shortcuts.vala:163
+#: src/Ext/Shortcuts/Shortcuts.vala:164
 msgid "Browser"
 msgstr "浏览器"
 
@@ -115,7 +115,7 @@ msgid "Image;Viewer;"
 msgstr "Image;Viewer;图像;浏览器;查看;照片;"
 
 #: data/org.gnome.gthumb-devel.desktop.in:17
-#: data/org.gnome.gthumb.desktop.in:17 src/Ext/Shortcuts/Shortcuts.vala:133
+#: data/org.gnome.gthumb.desktop.in:17 src/Ext/Shortcuts/Shortcuts.vala:134
 msgid "New Window"
 msgstr "新建窗口"
 
@@ -157,12 +157,12 @@ msgstr "蓝"
 
 #: data/ui/adjust-colors.ui:119 data/ui/adjust-saturation.ui:69
 #: data/ui/editor-palette.ui:104 src/Ext/Editor/AdjustBrightness.vala:133
-#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:248
+#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:250
 msgid "Brightness"
 msgstr "亮度"
 
 #: data/ui/adjust-colors.ui:157 data/ui/adjust-saturation.ui:112
-#: data/ui/rename-dialog.ui:132 data/ui/sharpen-image.ui:100
+#: data/ui/rename-dialog.ui:146 data/ui/sharpen-image.ui:100
 msgid "Preview"
 msgstr "预览"
 
@@ -193,7 +193,7 @@ msgstr "打开方式"
 #: data/ui/convert-dialog.ui:14 data/ui/folder-selector-dialog.ui:28
 #: data/ui/format-dialog.ui:15 data/ui/importer-dialog.ui:33
 #: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14
-#: src/Browser.vala:2275 src/Ext/Color/ColorSelector.vala:64
+#: src/Browser.vala:2235 src/Ext/Color/ColorSelector.vala:64
 #: src/Ext/FileManager/FileManager.vala:23
 #: src/Ext/FileManager/OverwriteDialog.vala:125
 #: src/Ext/FileManager/OverwriteDialog.vala:132
@@ -247,23 +247,23 @@ msgstr "高"
 
 #: data/ui/bookmarks-dialog.ui:4 data/ui/browser.ui:101
 #: data/ui/device-dialog.ui:38 src/Ext/Bookmarks/Bookmarks.vala:11
-#: src/Ext/Shortcuts/Shortcuts.vala:157
+#: src/Ext/Shortcuts/Shortcuts.vala:158
 msgid "Bookmarks"
 msgstr "书签"
 
 #: data/ui/bookmarks-dialog.ui:25 data/ui/bookmarks-dialog.ui:56
-#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:162
+#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:163
 msgid "Location"
 msgstr "位置"
 
 #: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24
-#: data/ui/viewer.ui:233 src/Ext/Shortcuts/Shortcuts.vala:241
+#: data/ui/viewer.ui:242 src/Ext/Shortcuts/Shortcuts.vala:243
 msgid "Save"
 msgstr "保存"
 
 #: data/ui/bookmarks-dialog.ui:51 data/ui/catalog-dialog.ui:40
-#: data/ui/entry-dialog.ui:22 data/ui/filter-editor-page.ui:33
-#: data/ui/rename-dialog.ui:44 data/ui/rename-dialog.ui:180
+#: data/ui/filename-dialog.ui:51 data/ui/filter-editor-page.ui:33
+#: data/ui/rename-dialog.ui:56 data/ui/rename-dialog.ui:185
 #: data/ui/script-editor-page.ui:30 src/Application.vala:105
 #: src/Application.vala:128 src/DefaultTests.vala:100
 #: src/Ext/Filters/FilterEditorPage.vala:125
@@ -280,6 +280,7 @@ msgid "_Open…"
 msgstr "打开(_O)…"
 
 #: data/ui/browser-menu.ui:14 data/ui/editor-menu.ui:14
+#: data/ui/viewer-menu.ui:14
 msgid "Open _Clipboard"
 msgstr "打开剪贴板(_C)"
 
@@ -287,7 +288,7 @@ msgstr "打开剪贴板(_C)"
 msgid "_Import Files…"
 msgstr "导入文件(_I)…"
 
-#: data/ui/browser-menu.ui:24
+#: data/ui/browser-menu.ui:24 data/ui/viewer-menu.ui:24
 msgid "_Sort Files"
 msgstr "文件排序(_S)"
 
@@ -295,65 +296,65 @@ msgstr "文件排序(_S)"
 msgid "_Sort Folders"
 msgstr "文件夹排序(_S)"
 
-#: data/ui/browser-menu.ui:32
+#: data/ui/browser-menu.ui:32 data/ui/viewer-menu.ui:28
 msgid "_Hidden Files"
 msgstr "隐藏的文件(_H)"
 
 #: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20
 #: data/ui/preferences-dialog.ui:4 data/ui/preferences-dialog.ui:19
-#: data/ui/viewer-menu.ui:24 src/Ext/Shortcuts/Shortcuts.vala:136
+#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:137
 msgid "Preferences"
 msgstr "首选项"
 
 #: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24
-#: data/ui/viewer-menu.ui:28 src/Ext/Shortcuts/Shortcuts.vala:137
+#: data/ui/viewer-menu.ui:38 src/Ext/Shortcuts/Shortcuts.vala:138
 msgid "Keyboard Shortcuts"
 msgstr "键盘快捷键"
 
 #: data/ui/browser-menu.ui:46 data/ui/editor-menu.ui:28
-#: data/ui/viewer-menu.ui:32
+#: data/ui/viewer-menu.ui:42
 msgid "About Thumbnails"
 msgstr "关于缩略图"
 
-#: data/ui/browser-preferences.ui:17
+#: data/ui/browser-preferences.ui:21
 msgid "Thumbnail Size"
 msgstr "缩略图大小"
 
-#: data/ui/browser-preferences.ui:42
+#: data/ui/browser-preferences.ui:46
 msgid "Caption"
 msgstr "图片说明"
 
-#: data/ui/browser-preferences.ui:45
+#: data/ui/browser-preferences.ui:49
 msgid "First Row"
 msgstr "第一行"
 
-#: data/ui/browser-preferences.ui:52
+#: data/ui/browser-preferences.ui:56
 msgid "Second Row"
 msgstr "第二行"
 
-#: data/ui/browser-preferences.ui:59
+#: data/ui/browser-preferences.ui:63
 msgid "Third Row"
 msgstr "第三行"
 
-#: data/ui/browser-preferences.ui:68
+#: data/ui/browser-preferences.ui:72
 msgid "Behavior"
 msgstr "行为"
 
-#: data/ui/browser-preferences.ui:71 src/Application.vala:652
+#: data/ui/browser-preferences.ui:75 src/Application.vala:659
 msgid "Open files in fullscreen mode"
 msgstr "以全屏方式打开文件"
 
 #: data/ui/browser.ui:53 data/ui/search-source-editor-group.ui:4
-#: src/Ext/Shortcuts/Shortcuts.vala:160
+#: src/Ext/Shortcuts/Shortcuts.vala:161
 msgid "Folders"
 msgstr "文件夹"
 
 #: data/ui/browser.ui:64 src/Ext/Catalogs/Catalog.vala:130
-#: src/Ext/Shortcuts/Shortcuts.vala:159
+#: src/Ext/Shortcuts/Shortcuts.vala:160
 msgid "Catalogs"
 msgstr "类目"
 
-#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:177
+#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:179
 #: src/Ext/Shortcuts/Shortcut.vala:265
 msgid "Selections"
 msgstr "选区"
@@ -362,7 +363,7 @@ msgstr "选区"
 msgid "Home Folder"
 msgstr "主文件夹"
 
-#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:158
+#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:159
 #: src/History.vala:14
 msgid "History"
 msgstr "历史"
@@ -371,7 +372,7 @@ msgstr "历史"
 msgid "Search Again"
 msgstr "再次搜索"
 
-#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:143
+#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:144
 msgid "Reload"
 msgstr "重新加载"
 
@@ -379,39 +380,39 @@ msgstr "重新加载"
 msgid "Catalog Properties"
 msgstr "类目属性"
 
-#: data/ui/browser.ui:255 src/Browser.vala:353
+#: data/ui/browser.ui:255 src/Browser.vala:361
 msgid "Reorder Files"
 msgstr "重新排序文件"
 
 #. pages.model.append (new PageInfo ("print", _("Print")));
 #: data/ui/browser.ui:271 data/ui/slideshow-preferences.ui:4
 #: src/Ext/Preferences/PreferencesDialog.vala:12
-#: src/Ext/Shortcuts/Shortcut.vala:261 src/Ext/Shortcuts/Shortcuts.vala:265
+#: src/Ext/Shortcuts/Shortcut.vala:261 src/Ext/Shortcuts/Shortcuts.vala:267
 msgid "Presentation"
 msgstr "演示"
 
-#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:154
+#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:155
 msgid "File Properties"
 msgstr "文件属性"
 
-#: data/ui/browser.ui:285 data/ui/viewer.ui:88
-#: src/Ext/Shortcuts/Shortcuts.vala:156 src/Ext/Shortcuts/Shortcuts.vala:213
+#: data/ui/browser.ui:285 data/ui/viewer.ui:97
+#: src/Ext/Shortcuts/Shortcuts.vala:157 src/Ext/Shortcuts/Shortcuts.vala:214
 msgid "Edit Image"
 msgstr "编辑图像"
 
-#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:95
-#: src/Ext/Shortcuts/Shortcuts.vala:177 src/MainWindow.vala:349
+#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:104
+#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:349
 msgid "Edit Comment"
 msgstr "编辑备注"
 
 #: data/ui/browser.ui:298 data/ui/scripts-dialog.ui:4
-#: data/ui/scripts-dialog.ui:11 data/ui/viewer.ui:101
+#: data/ui/scripts-dialog.ui:11 data/ui/viewer.ui:110
 #: src/Ext/Tools/FileActions.vala:19
 msgid "Tools"
 msgstr "工具"
 
-#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:155
-#: src/Ext/Shortcuts/Shortcuts.vala:212
+#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:156
+#: src/Ext/Shortcuts/Shortcuts.vala:213
 msgid "View Properties"
 msgstr "查看属性"
 
@@ -420,11 +421,11 @@ msgid "Open Fullscreen"
 msgstr "打开全屏"
 
 #: data/ui/browser.ui:425 data/ui/browser.ui:575 data/ui/browser.ui:640
-#: data/ui/browser.ui:680 data/ui/viewer.ui:225
+#: data/ui/browser.ui:680 data/ui/viewer.ui:234
 msgid "Open in New Window"
 msgstr "在新窗口打开"
 
-#: data/ui/browser.ui:429 data/ui/viewer.ui:229
+#: data/ui/browser.ui:429 data/ui/viewer.ui:238
 msgid "Open _With…"
 msgstr "打开方式(_W)…"
 
@@ -434,110 +435,110 @@ msgstr "打开文件夹"
 
 #: data/ui/browser.ui:440 data/ui/print-layout-dialog.ui:4
 #: data/ui/print-layout-dialog.ui:339 data/ui/print-layout-dialog.ui:393
-#: data/ui/viewer.ui:245 src/Ext/Print/PrintImages.vala:61
-#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:428
+#: data/ui/viewer.ui:254 src/Ext/Print/PrintImages.vala:61
+#: src/Ext/Shortcuts/Shortcuts.vala:179 src/MainWindow.vala:428
 msgid "Print"
 msgstr "打印"
 
-#: data/ui/browser.ui:444 data/ui/viewer.ui:250
-#: src/Ext/Shortcuts/Shortcuts.vala:183 src/MainWindow.vala:333
+#: data/ui/browser.ui:444 data/ui/viewer.ui:259
+#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:333
 msgid "Set as Desktop Background"
 msgstr "设为桌面背景"
 
 #. Translators: it's a verb, as in "Cut Files"
 #: data/ui/browser.ui:451 data/ui/browser.ui:596
-#: src/Ext/Shortcuts/Shortcuts.vala:165
+#: src/Ext/Shortcuts/Shortcuts.vala:166
 msgid "Cut"
 msgstr "剪切"
 
 #. Translators: it's a verb, as in "Copy Files"
 #: data/ui/browser.ui:457 data/ui/browser.ui:602
-#: data/ui/file-property-view.ui:32 data/ui/viewer.ui:258
-#: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:166
+#: data/ui/file-property-view.ui:32 data/ui/viewer.ui:267
+#: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:167
 msgid "Copy"
 msgstr "复制"
 
 #. Translators: it's a verb, as in "Paste Files"
 #: data/ui/browser.ui:463 data/ui/browser.ui:563 data/ui/browser.ui:607
 #: data/ui/browser.ui:656 data/ui/browser.ui:686
-#: src/Ext/Shortcuts/Shortcuts.vala:167
+#: src/Ext/Shortcuts/Shortcuts.vala:168
 msgid "Paste"
 msgstr "粘贴"
 
 #. Not real actions, used for documentation only.
 #: data/ui/browser.ui:468 data/ui/browser.ui:567
-#: src/Ext/Shortcuts/Shortcuts.vala:292
+#: src/Ext/Shortcuts/Shortcuts.vala:294
 msgid "Select All"
 msgstr "全选"
 
-#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:274
+#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:283
 msgid "Copy To…"
 msgstr "复制到…"
 
 #: data/ui/browser.ui:478 data/ui/browser.ui:617 data/ui/browser.ui:666
-#: data/ui/viewer.ui:278
+#: data/ui/viewer.ui:287
 msgid "Move To…"
 msgstr "移动到…"
 
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
-#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:283
-#: src/Browser.vala:2176 src/Browser.vala:2239
-#: src/Ext/Shortcuts/Shortcuts.vala:170 src/MainWindow.vala:383
+#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
+#: src/Browser.vala:2136 src/Browser.vala:2199
+#: src/Ext/Shortcuts/Shortcuts.vala:171 src/MainWindow.vala:383
 msgid "Rename"
 msgstr "重命名"
 
 #. Translators: it's a verb, as in "Duplicate Files"
-#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:173
+#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:174
 msgid "Duplicate"
 msgstr "制作副本"
 
-#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:288
-#: src/Ext/Shortcuts/Shortcuts.vala:175
+#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:297
+#: src/Ext/Shortcuts/Shortcuts.vala:176
 msgid "Move to Trash"
 msgstr "移至回收站"
 
 #: data/ui/browser.ui:500 data/ui/browser.ui:632 data/ui/browser.ui:672
 #: data/ui/filter-row.ui:63 data/ui/script-row.ui:40
-#: data/ui/template-token-row.ui:219 data/ui/viewer.ui:292
+#: data/ui/template-token-row.ui:219 data/ui/viewer.ui:301
 msgid "Delete"
 msgstr "删除"
 
-#: data/ui/browser.ui:507 data/ui/viewer.ui:299
+#: data/ui/browser.ui:507 data/ui/viewer.ui:308
 msgid "Add to Selection"
 msgstr "添加到选区"
 
-#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:302
+#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:311
 msgid "Selection 1"
 msgstr "选区 1"
 
-#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:308
+#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:317
 msgid "Selection 2"
 msgstr "选区 2"
 
-#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:314
+#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:323
 msgid "Selection 3"
 msgstr "选区 3"
 
-#: data/ui/browser.ui:529 data/ui/viewer.ui:321
+#: data/ui/browser.ui:529 data/ui/viewer.ui:330
 msgid "Add to Catalog…"
 msgstr "添加到类目…"
 
-#: data/ui/browser.ui:536 data/ui/viewer.ui:328
+#: data/ui/browser.ui:536 data/ui/viewer.ui:337
 msgid "Remove from Selection"
 msgstr "从选区中移除"
 
-#: data/ui/browser.ui:541 data/ui/viewer.ui:333
+#: data/ui/browser.ui:541 data/ui/viewer.ui:342
 msgid "Remove from Catalog"
 msgstr "从类目中移除"
 
 #: data/ui/browser.ui:550 data/ui/browser.ui:583
-#: src/Ext/Shortcuts/Shortcuts.vala:148
+#: src/Ext/Shortcuts/Shortcuts.vala:149
 msgid "Open with File Manager"
 msgstr "使用文件管理器打开"
 
 #: data/ui/browser.ui:555 data/ui/browser.ui:579
-#: src/Ext/Shortcuts/Shortcuts.vala:149
+#: src/Ext/Shortcuts/Shortcuts.vala:150
 msgid "Open in Terminal"
 msgstr "在终端打开"
 
@@ -559,15 +560,15 @@ msgstr "新建图库"
 msgid "Catalog"
 msgstr "类目"
 
-#: data/ui/catalog-dialog.ui:23 data/ui/entry-dialog.ui:60
+#: data/ui/catalog-dialog.ui:23 data/ui/filename-dialog.ui:34
 #: data/ui/filter-editor-page.ui:14 data/ui/script-command-page.ui:14
-#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:233
-#: src/Ext/Image/ImageViewer.vala:289 src/Viewer.vala:161
+#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:251
+#: src/Ext/Image/ImageViewer.vala:311 src/Viewer.vala:161
 msgid "_Save"
 msgstr "保存(_S)"
 
 #: data/ui/catalog-dialog.ui:45 data/ui/importer-dialog.ui:91
-#: data/ui/metadata-dialog.ui:89 src/Application.vala:149
+#: data/ui/metadata-dialog.ui:89 src/Application.vala:150
 msgid "Date"
 msgstr "日期"
 
@@ -594,7 +595,7 @@ msgctxt "Position"
 msgid "Top"
 msgstr "顶部"
 
-#: data/ui/convert-dialog.ui:4 src/Application.vala:247 src/MainWindow.vala:413
+#: data/ui/convert-dialog.ui:4 src/Application.vala:245 src/MainWindow.vala:413
 msgid "Convert Format"
 msgstr "转换格式"
 
@@ -643,8 +644,8 @@ msgid "Center"
 msgstr "居中"
 
 #: data/ui/crop.ui:78 data/ui/crop.ui:104 data/ui/print-layout-dialog.ui:23
-#: data/ui/print-layout-dialog.ui:36 data/ui/resize-image.ui:101
-#: data/ui/resize-image.ui:146
+#: data/ui/print-layout-dialog.ui:36 data/ui/resize-image.ui:102
+#: data/ui/resize-image.ui:147
 msgid "Options"
 msgstr "选项"
 
@@ -671,45 +672,45 @@ msgstr "文件"
 msgid "Delete imported files from source"
 msgstr "从来源中删除导入的文件"
 
-#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:238
+#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:247
 msgid "Save As…"
 msgstr "另存为…"
 
-#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:244
+#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:246
 msgid "Undo"
 msgstr "撤消"
 
-#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:245
+#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:247
 msgid "Redo"
 msgstr "重做"
 
 #: data/ui/editor-palette.ui:83 data/ui/editor-palette.ui:126
-#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:250
+#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:252
 msgid "Colors"
 msgstr "颜色"
 
 #: data/ui/editor-palette.ui:93 src/Ext/Editor/AdjustContrast.vala:163
-#: src/Ext/Shortcuts/Shortcuts.vala:247
+#: src/Ext/Shortcuts/Shortcuts.vala:249
 msgid "Contrast"
 msgstr "对比度"
 
 #: data/ui/editor-palette.ui:115 src/Ext/Editor/AdjustSaturation.vala:116
-#: src/Ext/Shortcuts/Shortcuts.vala:249
+#: src/Ext/Shortcuts/Shortcuts.vala:251
 msgid "Saturation"
 msgstr "饱和度"
 
 #: data/ui/editor-palette.ui:137 src/Ext/Editor/Grayscale.vala:94
-#: src/Ext/Shortcuts/Shortcuts.vala:252
+#: src/Ext/Shortcuts/Shortcuts.vala:254
 msgid "Grayscale"
 msgstr "灰度"
 
 #: data/ui/editor-palette.ui:148 src/Ext/Editor/SharpenImage.vala:84
-#: src/Ext/Shortcuts/Shortcuts.vala:254
+#: src/Ext/Shortcuts/Shortcuts.vala:256
 msgid "Focus"
 msgstr "焦点"
 
 #: data/ui/editor-palette.ui:159 src/Ext/Editor/SpecialEffects.vala:135
-#: src/Ext/Shortcuts/Shortcuts.vala:253
+#: src/Ext/Shortcuts/Shortcuts.vala:255
 msgid "Special Effects"
 msgstr "特殊效果"
 
@@ -718,31 +719,31 @@ msgid "Censor"
 msgstr "打码"
 
 #: data/ui/editor-palette.ui:181 src/Ext/Editor/ColorPicker.vala:191
-#: src/Ext/Shortcuts/Shortcuts.vala:255
+#: src/Ext/Shortcuts/Shortcuts.vala:257
 msgid "Color Picker"
 msgstr "颜色拾取器"
 
-#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:94
+#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:108
 msgid "Transform"
 msgstr "变换"
 
 #: data/ui/editor-palette.ui:273 data/ui/resize-dialog.ui:4
-#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:262
 msgid "Resize"
 msgstr "调整大小"
 
-#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:146
-#: src/Ext/Shortcuts/Shortcuts.vala:251
+#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:253
 msgid "Crop"
 msgstr "裁剪"
 
 #: data/ui/editor-palette.ui:295 src/Ext/Editor/RotateImage.vala:123
-#: src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/Ext/Shortcuts/Shortcuts.vala:263
 msgid "Rotate"
 msgstr "旋转"
 
-#: data/ui/editor.ui:37 data/ui/viewer.ui:60
-#: src/Ext/Shortcuts/Shortcuts.vala:186 src/Viewer.vala:471
+#: data/ui/editor.ui:37 data/ui/viewer.ui:69
+#: src/Ext/Shortcuts/Shortcuts.vala:187 src/Viewer.vala:473
 msgid "Fullscreen"
 msgstr "全屏"
 
@@ -759,6 +760,14 @@ msgstr "移至底部"
 #: data/ui/file-property-view.ui:36
 msgid "Copy Raw Value"
 msgstr "复制原始值"
+
+#: data/ui/filename-dialog.ui:61
+msgid "Automatic Filename"
+msgstr "自动设置文件名"
+
+#: data/ui/filename-dialog.ui:78
+msgid "Select _File…"
+msgstr "选择文件(_F)…"
 
 #: data/ui/filter-editor-page.ui:4
 msgid "Filter"
@@ -780,28 +789,24 @@ msgstr "总计大小"
 msgid "Selected By"
 msgstr "选择依据"
 
-#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:117
+#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:131
 msgid "Direction"
 msgstr "方向"
 
-#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:121
+#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:135
 msgid "Ascending"
 msgstr "升序"
 
-#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:122
+#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:136
 msgid "Descending"
 msgstr "降序"
 
-#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:25
-#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:161
+#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:23
+#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:162
 msgid "Filters"
 msgstr "筛选器"
 
-#: data/ui/filters-dialog.ui:15
-msgid "General Filter"
-msgstr "常规筛选器"
-
-#: data/ui/filters-dialog.ui:34 data/ui/scripts-dialog.ui:33
+#: data/ui/filters-dialog.ui:32 data/ui/scripts-dialog.ui:33
 #: data/ui/search-source-editor-group.ui:13 data/ui/template-page.ui:49
 #: data/ui/test-expr-editor-group.ui:13 src/Dialogs/FolderSelector.vala:95
 msgid "_Add"
@@ -842,7 +847,7 @@ msgstr "打开主文件夹"
 msgid "Reuse the active window to open files"
 msgstr "重用活动窗口打开文件"
 
-#: data/ui/general-preferences.ui:64 src/Browser.vala:2526
+#: data/ui/general-preferences.ui:64 src/Browser.vala:2435
 msgid "Terminal"
 msgstr "终端"
 
@@ -866,107 +871,131 @@ msgstr "直方图"
 msgid "Logarithmic"
 msgstr "对数"
 
-#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:218
+#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:219
 msgid "Zoom Out"
 msgstr "缩小"
 
-#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:217
+#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:218
 msgid "Zoom In"
 msgstr "放大"
 
-#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:229
+#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:233
+#: data/ui/images-preferences.ui:30
 msgid "100%"
 msgstr "100%"
 
-#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:197
+#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:201
+#: data/ui/images-preferences.ui:25
 msgid "Full Image"
 msgstr "完整图像"
 
 #: data/ui/image-viewer.ui:104
+msgid "Keep Previous Zoom"
+msgstr "保持之前的缩放"
+
+#: data/ui/image-viewer.ui:108
 msgid "Apply Color Profile"
 msgstr "应用色彩特性文件"
 
-#: data/ui/image-viewer.ui:109
+#: data/ui/image-viewer.ui:113
 msgid "Transparency"
 msgstr "透明"
 
-#: data/ui/image-viewer.ui:111 data/ui/rotate-image.ui:136
+#: data/ui/image-viewer.ui:115 data/ui/rotate-image.ui:136
 msgid "Background"
 msgstr "背景"
 
-#: data/ui/image-viewer.ui:116
+#: data/ui/image-viewer.ui:120
 msgid "Checkered"
 msgstr "方格"
 
-#: data/ui/image-viewer.ui:121
+#: data/ui/image-viewer.ui:125
 msgid "White"
 msgstr "白"
 
-#: data/ui/image-viewer.ui:126
+#: data/ui/image-viewer.ui:130
 msgid "Black"
 msgstr "黑"
 
-#: data/ui/image-viewer.ui:167 src/Ext/Video/VideoViewer.vala:342
+#: data/ui/image-viewer.ui:171 src/Ext/Video/VideoViewer.vala:342
 msgid "Pause"
 msgstr "暂停"
 
-#: data/ui/image-viewer.ui:174 data/ui/video-viewer.ui:294
-#: src/Ext/Shortcuts/Shortcuts.vala:277
+#: data/ui/image-viewer.ui:178 data/ui/video-viewer.ui:294
+#: src/Ext/Shortcuts/Shortcuts.vala:279
 msgid "Next Frame"
 msgstr "下一帧"
 
-#: data/ui/image-viewer.ui:192 data/ui/slideshow-preferences.ui:33
+#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:24
+#: data/ui/slideshow-preferences.ui:33
 msgid "Automatic"
 msgstr "自动"
 
-#: data/ui/image-viewer.ui:202 data/ui/video-viewer.ui:435
+#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:26
+#: data/ui/video-viewer.ui:435
 msgid "Maximize Size"
 msgstr "最大尺寸"
 
-#: data/ui/image-viewer.ui:207 src/Ext/Shortcuts/Shortcuts.vala:229
+#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:27
+#: src/Ext/Shortcuts/Shortcuts.vala:230
 msgid "Fill Space"
 msgstr "填充空间"
 
-#: data/ui/image-viewer.ui:212
+#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:28
 msgid "Maximize Width"
 msgstr "最大宽度"
 
-#: data/ui/image-viewer.ui:217
+#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:29
 msgid "Maximize Height"
 msgstr "最大高度"
 
-#: data/ui/image-viewer.ui:224
+#: data/ui/image-viewer.ui:228
 msgid "50%"
 msgstr "50%"
 
-#: data/ui/image-viewer.ui:234
+#: data/ui/image-viewer.ui:238
 msgid "200%"
 msgstr "200%"
 
-#: data/ui/image-viewer.ui:239
+#: data/ui/image-viewer.ui:243
 msgid "300%"
 msgstr "300%"
 
+#. Images
 #: data/ui/images-preferences.ui:4 src/DefaultTests.vala:35
+#: src/Dialogs/ReadFilename.vala:238
 #: src/Ext/Preferences/PreferencesDialog.vala:7
 #: src/Ext/Print/PrintLayout.vala:92 src/Ext/Tools/FileActions.vala:17
 msgid "Images"
 msgstr "图像"
 
-#: data/ui/images-preferences.ui:17 data/ui/videos-preferences.ui:17
+#: data/ui/images-preferences.ui:17
+msgid "Default Zoom"
+msgstr "默认缩放"
+
+#: data/ui/images-preferences.ui:18
+msgid "Zoom to use after changing image."
+msgstr "更改图像后使用的缩放比例。"
+
+#: data/ui/images-preferences.ui:23
+msgctxt "Zoom"
+msgid "Keep Previous"
+msgstr "保持之前缩放"
+
+#: data/ui/images-preferences.ui:38 data/ui/videos-preferences.ui:17
 msgid "Scroll Action"
 msgstr "滚轮动作"
 
-#: data/ui/images-preferences.ui:22
+#: data/ui/images-preferences.ui:43
 msgid "Change Zoom"
 msgstr "更改缩放"
 
-#: data/ui/images-preferences.ui:23 data/ui/videos-preferences.ui:24
+#: data/ui/images-preferences.ui:44 data/ui/videos-preferences.ui:24
 msgid "Change File"
 msgstr "更改文件"
 
 #: data/ui/importer-dialog.ui:4 data/ui/importer-dialog.ui:24
-#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:452
+#: src/Ext/Shortcuts/Shortcuts.vala:185 src/MainWindow.vala:452
 msgid "Import Files"
 msgstr "导入文件"
 
@@ -1034,7 +1063,7 @@ msgstr "慢"
 msgid "Save only cha_nged fields"
 msgstr "只保存已更改区域(_N)"
 
-#: data/ui/metadata-dialog.ui:46 src/Application.vala:147
+#: data/ui/metadata-dialog.ui:46 src/Application.vala:148
 msgid "Comment"
 msgstr "备注"
 
@@ -1044,12 +1073,12 @@ msgid "Metadata"
 msgstr "元数据"
 
 #: data/ui/metadata-dialog.ui:73 data/ui/template-token-row.ui:174
-#: src/Application.vala:146 src/DefaultTests.vala:172
+#: src/Application.vala:147 src/DefaultTests.vala:172
 #: src/Ext/Template/TemplateTokenRow.vala:215
 msgid "Title"
 msgstr "标题"
 
-#: data/ui/metadata-dialog.ui:81 src/Application.vala:148
+#: data/ui/metadata-dialog.ui:81 src/Application.vala:149
 #: src/DefaultTests.vala:222
 msgid "Place"
 msgstr "位置"
@@ -1058,7 +1087,7 @@ msgstr "位置"
 msgid "Time of Day"
 msgstr "时刻"
 
-#: data/ui/metadata-dialog.ui:99 src/Application.vala:151
+#: data/ui/metadata-dialog.ui:99 src/Application.vala:152
 #: src/DefaultTests.vala:196
 msgid "Rating"
 msgstr "评分"
@@ -1068,7 +1097,7 @@ msgstr "评分"
 msgid "IPTC"
 msgstr "IPTC"
 
-#: data/ui/metadata-dialog.ui:115 src/Application.vala:153
+#: data/ui/metadata-dialog.ui:115 src/Application.vala:154
 msgid "Copyright"
 msgstr "版权"
 
@@ -1214,47 +1243,47 @@ msgstr "全部取消"
 msgid "search property"
 msgstr "搜索属性"
 
-#: data/ui/rename-dialog.ui:50 data/ui/rename-dialog.ui:60
+#: data/ui/rename-dialog.ui:34
+msgctxt "Verb"
+msgid "_Rename"
+msgstr "重命名(_R)"
+
+#: data/ui/rename-dialog.ui:62 data/ui/rename-dialog.ui:74
 #: src/Ext/Rename/RenameTemplatePage.vala:3
 msgid "Template"
 msgstr "模板"
 
-#: data/ui/rename-dialog.ui:80
+#: data/ui/rename-dialog.ui:94
 msgid "First Index"
 msgstr "首个索引"
 
-#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:26
+#: data/ui/rename-dialog.ui:112 src/Ext/Editor/GridGroup.vala:36
 msgid "None"
 msgstr "无"
 
-#: data/ui/rename-dialog.ui:99
+#: data/ui/rename-dialog.ui:113
 msgid "Lowercase"
 msgstr "小写"
 
-#: data/ui/rename-dialog.ui:100
+#: data/ui/rename-dialog.ui:114
 msgid "Uppercase"
 msgstr "大写"
 
-#: data/ui/rename-dialog.ui:112
+#: data/ui/rename-dialog.ui:126
 msgid "Sort"
 msgstr "排序"
 
-#: data/ui/rename-dialog.ui:152 src/Ext/Filters/TestDate.vala:109
+#: data/ui/rename-dialog.ui:159 src/Ext/Filters/TestDate.vala:109
 msgid "Before"
 msgstr "之前"
 
-#: data/ui/rename-dialog.ui:162 src/Ext/Filters/TestDate.vala:110
+#: data/ui/rename-dialog.ui:169 src/Ext/Filters/TestDate.vala:110
 msgid "After"
 msgstr "之后"
 
-#: data/ui/rename-dialog.ui:196
+#: data/ui/rename-dialog.ui:201
 msgid "Edit Template"
 msgstr "编辑模板"
-
-#: data/ui/rename-dialog.ui:212
-msgctxt "Verb"
-msgid "_Rename"
-msgstr "重命名(_R)"
 
 #. Translators: pixels as length unit
 #: data/ui/resize-dialog.ui:69 data/ui/resize-image.ui:43
@@ -1283,7 +1312,7 @@ msgid "Preserve Aspect Ratio"
 msgstr "保持长宽比"
 
 #. Translators: width and height of images or videos.
-#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:141
+#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:142
 msgid "Pixels"
 msgstr "像素"
 
@@ -1291,11 +1320,11 @@ msgstr "像素"
 msgid "Scaled"
 msgstr "已缩放"
 
-#: data/ui/resize-image.ui:85
+#: data/ui/resize-image.ui:86
 msgid "Repeated"
 msgstr "已重复"
 
-#: data/ui/resize-image.ui:120
+#: data/ui/resize-image.ui:121
 msgid "High Quality"
 msgstr "高质量"
 
@@ -1330,7 +1359,7 @@ msgstr "在图像上绘制一条线以设置对齐。"
 
 #. stdout.printf ("> %s (pos: %u)\n", file_data.get_display_name (), file_data.get_position ());
 #. Translators: section for the file saving options in the preferences dialog.
-#: data/ui/savers-preferences.ui:4 src/Browser.vala:2466
+#: data/ui/savers-preferences.ui:4 src/Browser.vala:2395
 #: src/Ext/Preferences/PreferencesDialog.vala:10
 msgid "Saving"
 msgstr "保存"
@@ -1370,28 +1399,28 @@ msgstr "为每个文件执行"
 msgid "Wait for the command to finish"
 msgstr "等待命令完成"
 
-#: data/ui/script-parameters-dialog.ui:85
+#: data/ui/script-parameters-dialog.ui:28
 #: src/Ext/FileManager/OverwriteDialog.vala:133
 #: src/Ext/FileManager/OverwriteDialog.vala:169
 msgid "_Skip"
 msgstr "跳过(_S)"
 
-#: data/ui/script-parameters-dialog.ui:92
+#: data/ui/script-parameters-dialog.ui:38
 msgid "_Run"
 msgstr "运行(_R)"
 
 #: data/ui/scripts-dialog.ui:24 src/Ext/Shortcuts/Shortcut.vala:264
-#: src/Ext/Shortcuts/Shortcuts.vala:180 src/Ext/Tools/FileActions.vala:20
+#: src/Ext/Shortcuts/Shortcuts.vala:181 src/Ext/Tools/FileActions.vala:20
 msgid "Scripts"
 msgstr "脚本"
 
 #. Translators: noun (not verb)
-#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:104
+#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:106
 msgctxt "Noun"
 msgid "Search"
 msgstr "搜索"
 
-#: data/ui/search-dialog.ui:38
+#: data/ui/search-dialog.ui:17
 msgctxt "Verb"
 msgid "_Search"
 msgstr "搜索(_S)"
@@ -1400,7 +1429,7 @@ msgstr "搜索(_S)"
 msgid "Include Sub-Folders"
 msgstr "包含子文件夹"
 
-#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:174
+#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:175
 msgid "Remove"
 msgstr "移除"
 
@@ -1429,7 +1458,7 @@ msgstr "按组合键以用作快捷键。"
 msgid "Press Esc to cancel"
 msgstr "按 Esc 以取消"
 
-#: data/ui/shortcut-row.ui:52 src/Browser.vala:2276
+#: data/ui/shortcut-row.ui:52 src/Browser.vala:2236
 #: src/Ext/FileManager/FileManager.vala:24
 msgid "_Delete"
 msgstr "删除(_D)"
@@ -1451,7 +1480,7 @@ msgstr "重复"
 msgid "Delay in seconds"
 msgstr "延迟秒数"
 
-#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:151
+#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
 msgid "Sort Files"
 msgstr "文件排序"
 
@@ -1459,7 +1488,7 @@ msgstr "文件排序"
 msgid "Reverse Order"
 msgstr "逆序"
 
-#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
+#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:153
 msgid "Sort Folders"
 msgstr "文件夹排序"
 
@@ -1524,6 +1553,21 @@ msgstr "选择添加到筛选器的规则。"
 #: data/ui/text-viewer-dialog.ui:4 src/Ext/Scripts/Script.vala:106
 msgid "Details"
 msgstr "详情"
+
+#: data/ui/tiff-preferences.ui:12
+msgctxt "Compression"
+msgid "Disabled"
+msgstr "已禁用"
+
+#: data/ui/tiff-preferences.ui:13
+msgctxt "Compression"
+msgid "Lossless"
+msgstr "无损"
+
+#: data/ui/tiff-preferences.ui:14
+msgctxt "Compression"
+msgid "JPEG"
+msgstr "JPEG"
 
 #: data/ui/tiff-preferences.ui:22
 msgid "Horizontal Resolution"
@@ -1643,6 +1687,10 @@ msgstr "截图"
 msgid "Playback Speed"
 msgstr "播放速度"
 
+#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:278
+msgid "Normal Speed"
+msgstr "正常速度"
+
 #: data/ui/videos-preferences.ui:4 src/DefaultTests.vala:47
 #: src/Ext/Preferences/PreferencesDialog.vala:8
 msgid "Videos"
@@ -1664,37 +1712,33 @@ msgstr "遵循方向"
 msgid "Screenshots"
 msgstr "截图"
 
-#: data/ui/viewer-menu.ui:14 src/Ext/Shortcuts/Shortcuts.vala:179
-msgid "Open Clipboard"
-msgstr "打开剪贴板"
-
-#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:208
-#: src/Ext/Shortcuts/Shortcuts.vala:269
+#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:271
 msgid "Previous File"
 msgstr "上个文件"
 
-#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:207
-#: src/Ext/Shortcuts/Shortcuts.vala:268
+#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:208
+#: src/Ext/Shortcuts/Shortcuts.vala:270
 msgid "Next File"
 msgstr "下个文件"
 
-#: data/ui/viewer.ui:44 src/Ext/Shortcuts/Shortcuts.vala:214
+#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:215
 msgid "View Thumbnails"
 msgstr "查看缩略图"
 
-#: data/ui/viewer.ui:51 src/Ext/Shortcuts/Shortcuts.vala:215
+#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:216
 msgid "Adapt Window to Content"
 msgstr "使窗口适合内容"
 
-#: data/ui/viewer.ui:81 src/FilePropertyView.vala:216
+#: data/ui/viewer.ui:90 src/FilePropertyView.vala:216
 msgid "Properties"
 msgstr "属性"
 
-#: data/ui/viewer.ui:262
+#: data/ui/viewer.ui:271
 msgid "Copy Image"
 msgstr "复制图像"
 
-#: data/ui/viewer.ui:267 src/Ext/Shortcuts/Shortcuts.vala:288
+#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:290
 msgid "Copy Frame"
 msgstr "复制帧"
 
@@ -1740,114 +1784,116 @@ msgstr "类型"
 msgid "Folder"
 msgstr "文件夹"
 
-#: src/Application.vala:142
+#: src/Application.vala:143
 msgid "Duration"
 msgstr "时长"
 
-#: src/Application.vala:143
+#: src/Application.vala:144
 msgid "Color Profile"
 msgstr "特性文件"
 
-#: src/Application.vala:144
+#: src/Application.vala:145
 msgid "Frames"
 msgstr "帧"
 
-#: src/Application.vala:150 src/TagEntry.vala:73
+#: src/Application.vala:151 src/TagEntry.vala:73
 msgid "Tags"
 msgstr "标签"
 
-#: src/Application.vala:154
+#: src/Application.vala:155
 msgid "Author"
 msgstr "作者"
 
-#: src/Application.vala:155
+#: src/Application.vala:156
 msgid "Coordinates"
 msgstr "坐标"
 
-#: src/Application.vala:157
+#: src/Application.vala:158
 msgid "Camera Model"
 msgstr "相机型号"
 
-#: src/Application.vala:158 src/lib/exiv2-utils.cpp:686
+#: src/Application.vala:159 src/lib/exiv2-utils.cpp:686
 msgid "Exposure"
 msgstr "曝光"
 
-#: src/Application.vala:159
+#: src/Application.vala:160
 msgid "Aperture"
 msgstr "光圈"
 
-#: src/Application.vala:160
+#: src/Application.vala:161
 msgid "ISO Speed"
 msgstr "ISO 速度"
 
-#: src/Application.vala:161
+#: src/Application.vala:162
 msgid "Exposure Time"
 msgstr "曝光时间"
 
-#: src/Application.vala:162
+#: src/Application.vala:163
 msgid "Shutter Speed"
 msgstr "快门速度"
 
-#: src/Application.vala:163
+#: src/Application.vala:164
 msgid "Focal Length"
 msgstr "焦距"
 
-#: src/Application.vala:164
+#: src/Application.vala:165
 msgid "Flash"
 msgstr "闪光"
 
-#: src/Application.vala:245 src/Ext/Image/ImageViewer.vala:470
-#: src/Ext/Image/ImageViewer.vala:479 src/Ext/Shortcuts/Shortcuts.vala:258
-#: src/MainWindow.vala:829
+#: src/Application.vala:243 src/Ext/Image/ImageViewer.vala:503
+#: src/Ext/Image/ImageViewer.vala:516 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/MainWindow.vala:939
 msgid "Rotate Right"
 msgstr "向右旋转"
 
-#: src/Application.vala:246 src/Ext/Shortcuts/Shortcuts.vala:259
-#: src/MainWindow.vala:817
+#: src/Application.vala:244 src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/MainWindow.vala:927
 msgid "Rotate Left"
 msgstr "向左旋转"
 
-#: src/Application.vala:248 src/MainWindow.vala:398
+#: src/Application.vala:246 src/MainWindow.vala:398
 msgid "Resize Images"
 msgstr "调整图像大小"
 
-#: src/Application.vala:249 src/MainWindow.vala:865
+#: src/Application.vala:247 src/MainWindow.vala:975
 msgid "Clear Metadata"
 msgstr "清除元数据"
 
-#: src/Application.vala:250 src/MainWindow.vala:841
+#: src/Application.vala:248 src/MainWindow.vala:951
 msgid "Rotate Physically"
 msgstr "物理旋转"
 
-#: src/Application.vala:252
+#: src/Application.vala:250
 msgid "Reset EXIF Orientation"
 msgstr "重置 EXIF 方向"
 
-#: src/Application.vala:254 src/MainWindow.vala:877
+#: src/Application.vala:252 src/MainWindow.vala:987
 msgid "Update Thumbnail"
 msgstr "更新缩略图"
 
-#: src/Application.vala:417 src/DefaultTests.vala:23
+#. All Files
+#: src/Application.vala:415 src/DefaultTests.vala:23
+#: src/Dialogs/ReadFilename.vala:246
 msgid "All Files"
 msgstr "所有文件"
 
-#: src/Application.vala:634
+#: src/Application.vala:641
 msgid "Show the application version"
 msgstr "显示应用程序版本"
 
-#: src/Application.vala:643
+#: src/Application.vala:650
 msgid "Open a new window"
 msgstr "打开新窗口"
 
-#: src/Application.vala:662
+#: src/Application.vala:669
 msgid "[FILE…] [DIRECTORY…]"
 msgstr "[文件…] [目录…]"
 
-#: src/Application.vala:666
+#: src/Application.vala:673
 msgid "— Image Browser and Viewer"
 msgstr "— 图像浏览器和查看器"
 
-#: src/Application.vala:729
+#: src/Application.vala:736
 msgid "translator-credits"
 msgstr ""
 "开源软件国际化简体中文组(http://i18n.linux.net.cn)\n"
@@ -1861,108 +1907,100 @@ msgstr ""
 msgid "Path"
 msgstr "路径"
 
-#: src/Browser.vala:353
+#: src/Browser.vala:361
 msgid "Drag Files"
 msgstr "拖放文件"
 
-#: src/Browser.vala:508
+#: src/Browser.vala:516
 msgid "No Matches"
 msgstr "无匹配项"
 
-#: src/Browser.vala:516
+#: src/Browser.vala:524
 msgid "No Files Found"
 msgstr "未找到文件"
 
-#: src/Browser.vala:520
+#: src/Browser.vala:528
 msgid "Empty Catalog"
 msgstr "空类目"
 
-#: src/Browser.vala:524
+#: src/Browser.vala:532
 msgid "Empty Selection"
 msgstr "空选区"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:531
+#: src/Browser.vala:539
 #, c-format
 msgid "Use %s to add files to selection %u"
 msgstr "使用 %s 将文件添加到选区 %u"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:540
+#: src/Browser.vala:548
 #, c-format
 msgid "Use %s to view selection %u"
 msgstr "使用 %s 查看选区 %u"
 
-#: src/Browser.vala:553
+#: src/Browser.vala:561
 msgid "Empty Folder"
 msgstr "空文件夹"
 
-#: src/Browser.vala:591
+#: src/Browser.vala:599
 msgid "_Add To Bookmarks"
 msgstr "添加到书签(_A)"
 
-#: src/Browser.vala:595
+#: src/Browser.vala:603
 msgid "_Edit Bookmarks…"
 msgstr "编辑书签(_E)…"
 
 #. Show a message on the browser.
-#: src/Browser.vala:927 src/Ext/Import/ImportFiles.vala:63
+#: src/Browser.vala:937 src/Ext/Import/ImportFiles.vala:63
 #: src/Ext/Search/UpdateSearch.vala:34
 msgid "Searching Files"
 msgstr "正在搜索文件"
 
-#: src/Browser.vala:954 src/Browser.vala:981 src/Browser.vala:1764
-#: src/Browser.vala:2000
+#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1738
+#: src/Browser.vala:1975
 #, c-format
 msgid "Updating %s"
 msgstr "正在更新 %s"
 
-#: src/Browser.vala:1052 src/Browser.vala:1229
+#: src/Browser.vala:1152 src/MainWindow.vala:1029
 msgid "Pasting Files"
 msgstr "正在粘贴文件"
 
-#: src/Browser.vala:1070 src/Browser.vala:2110
-msgid "Cannot move files here"
-msgstr "无法移动文件到此处"
-
-#: src/Browser.vala:1077
-msgid "Duplicating Files"
-msgstr "正在制作文件副本"
-
-#: src/Browser.vala:1592 src/Browser.vala:1596 src/Browser.vala:2487
-#: src/Browser.vala:2497 src/MainWindow.vala:257 src/MainWindow.vala:329
-#: src/MainWindow.vala:692 src/MainWindow.vala:705 src/MainWindow.vala:813
-#: src/MainWindow.vala:825 src/MainWindow.vala:837 src/MainWindow.vala:849
-#: src/MainWindow.vala:861 src/MainWindow.vala:873 src/MainWindow.vala:885
-#: src/MainWindow.vala:896 src/MainWindow.vala:934 src/MainWindow.vala:945
-#: src/MainWindow.vala:956 src/MainWindow.vala:967
+#: src/Browser.vala:1566 src/Browser.vala:1570 src/MainWindow.vala:257
+#: src/MainWindow.vala:329 src/MainWindow.vala:695 src/MainWindow.vala:705
+#: src/MainWindow.vala:777 src/MainWindow.vala:790 src/MainWindow.vala:923
+#: src/MainWindow.vala:935 src/MainWindow.vala:947 src/MainWindow.vala:959
+#: src/MainWindow.vala:971 src/MainWindow.vala:983 src/MainWindow.vala:995
+#: src/MainWindow.vala:1006 src/MainWindow.vala:1068 src/MainWindow.vala:1079
+#: src/MainWindow.vala:1090 src/MainWindow.vala:1101 src/MainWindow.vala:1159
 msgid "No files selected"
 msgstr "未选择文件"
 
 #. Note: changed_files are in folder_tree.current_children as well.
 #. Get the etag as well to avoid to reload an image saved by the editor.
-#: src/Browser.vala:1802
+#: src/Browser.vala:1776
 msgid "Updating Files"
 msgstr "正在更新文件"
 
-#: src/Browser.vala:2066
+#: src/Browser.vala:2045
 msgid "Adding Files"
 msgstr "正在添加文件"
 
-#: src/Browser.vala:2066 src/MainWindow.vala:613
+#: src/Browser.vala:2045 src/MainWindow.vala:644
 msgid "Moving Files"
 msgstr "正在移动文件"
 
-#: src/Browser.vala:2156
+#: src/Browser.vala:2116
 msgid "New Folder"
 msgstr "新建文件夹"
 
-#: src/Browser.vala:2156 src/Ext/Catalogs/NewCatalogDialog.vala:3
+#: src/Browser.vala:2116 src/Ext/Catalogs/NewCatalogDialog.vala:3
 #: src/Ext/Catalogs/NewCatalogDialog.vala:13
 msgid "_Create"
 msgstr "创建(_C)"
 
-#: src/Browser.vala:2239 src/Ext/FileManager/OverwriteDialog.vala:94
+#: src/Browser.vala:2199 src/Ext/FileManager/OverwriteDialog.vala:94
 #: src/Ext/FileManager/OverwriteDialog.vala:127
 #: src/Ext/FileManager/OverwriteDialog.vala:135
 #: src/Ext/FileManager/OverwriteDialog.vala:149
@@ -1972,20 +2010,20 @@ msgid "_Rename"
 msgstr "重命名(_R)"
 
 #. Ask confirmation
-#: src/Browser.vala:2270 src/Ext/FileManager/FileManager.vala:8
+#: src/Browser.vala:2230 src/Ext/FileManager/FileManager.vala:8
 msgid "Delete Permanently?"
 msgstr "永久删除吗？"
 
-#: src/Browser.vala:2272 src/Ext/FileManager/FileManager.vala:12
+#: src/Browser.vala:2232 src/Ext/FileManager/FileManager.vala:12
 #, c-format
 msgid "This action is not reversable. Do you want to delete <i>%s</i>?"
 msgstr "此操作不可逆。您想要删除 <i>%s</i> 吗？"
 
-#: src/Browser.vala:2307
+#: src/Browser.vala:2267
 msgid "Source and destination are the same"
 msgstr "来源和目标相同"
 
-#: src/Browser.vala:2340 src/Ext/Image/ImageViewer.vala:621
+#: src/Browser.vala:2300 src/Ext/Image/ImageViewer.vala:684
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2029,37 +2067,23 @@ msgstr "没有用于此文件类型的应用程序"
 msgid "_Move"
 msgstr "移动(_M)"
 
-#: src/Dialogs/FolderSelector.vala:143
+#: src/Dialogs/FolderSelector.vala:147
 msgid "No file selected"
 msgstr "未选择文件"
 
 #. Cannot copy to libraries.
-#: src/Dialogs/FolderSelector.vala:148
+#: src/Dialogs/FolderSelector.vala:152
 #: src/Ext/Bookmarks/BookmarksDialog.vala:67
 msgid "Invalid location"
 msgstr "无效的位置"
 
-#: src/Dialogs/ReadFilename.vala:17
-msgid "Automatic Filename"
-msgstr "自动设置文件名"
-
-#: src/Dialogs/ReadFilename.vala:27
-msgid "Enter a file extension"
-msgstr "输入文件扩展名"
-
-#: src/Dialogs/ReadFilename.vala:31
-#: src/Ext/Tools/Internal/ImageRotation.vala:112 src/ImageSaver.vala:66
-#: src/ImageSaver.vala:71
-msgid "Cannot save this kind of files"
-msgstr "无法保存此类型文件"
-
-#: src/Dialogs/ReadFilename.vala:37
-msgid "Name already used"
-msgstr "名称已经使用"
-
-#: src/Dialogs/ReadText.vala:125
+#: src/Dialogs/ReadFilename.vala:185
 msgid "Enter a value"
 msgstr "输入值"
+
+#: src/Dialogs/ReadFilename.vala:211
+msgid "Name already used"
+msgstr "名称已经使用"
 
 #: src/Ext/Bookmarks/Bookmarks.vala:10
 msgid "Locations"
@@ -2070,7 +2094,7 @@ msgid "Location already saved"
 msgstr "位置已经保存"
 
 #: src/Ext/Bookmarks/BookmarksDialog.vala:5
-#: src/Ext/Filters/FiltersDialog.vala:30
+#: src/Ext/Filters/FiltersDialog.vala:11
 #: src/Ext/Filters/TestExprEditorGroup.vala:25
 #: src/Ext/Scripts/ScriptsDialog.vala:8
 #: src/Ext/Search/SearchSourceEditorGroup.vala:8
@@ -2143,46 +2167,46 @@ msgstr "平衡"
 msgid "Equalize"
 msgstr "均化"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:41
-#: src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:31
+#: src/Ext/Editor/AspectRatioGroup.vala:32
 msgctxt "Aspect Ratio"
 msgid "Disabled"
 msgstr "已禁用"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:52
-#: src/Ext/Editor/AspectRatioGroup.vala:54
+#: src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:44
 msgctxt "Aspect Ratio"
 msgid "Screen"
 msgstr "屏幕"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:59
-#: src/Ext/Editor/AspectRatioGroup.vala:60
+#: src/Ext/Editor/AspectRatioGroup.vala:49
+#: src/Ext/Editor/AspectRatioGroup.vala:50
 msgctxt "Aspect Ratio"
 msgid "Image"
 msgstr "图像"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:65
-#: src/Ext/Editor/AspectRatioGroup.vala:66
+#: src/Ext/Editor/AspectRatioGroup.vala:55
+#: src/Ext/Editor/AspectRatioGroup.vala:56
 #: src/Ext/Filters/TestAspectRatio.vala:169
 msgctxt "Aspect Ratio"
 msgid "Square"
 msgstr "正方形"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:79
-#: src/Ext/Editor/AspectRatioGroup.vala:81
+#: src/Ext/Editor/AspectRatioGroup.vala:70
+#: src/Ext/Editor/AspectRatioGroup.vala:72
 #: src/Ext/Filters/TestAspectRatio.vala:180
 msgctxt "Aspect Ratio"
 msgid "A4"
 msgstr "A4"
 
 #. Translators: choose another value
-#: src/Ext/Editor/AspectRatioGroup.vala:83
+#: src/Ext/Editor/AspectRatioGroup.vala:75
 #: src/Ext/Filters/TestAspectRatio.vala:89
 #: src/Ext/Template/TemplateTokenRow.vala:57
 msgid "Other…"
 msgstr "其它…"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:193
+#: src/Ext/Editor/AspectRatioGroup.vala:278
 #, c-format
 msgid "%s (Rotated)"
 msgstr "%s（已旋转）"
@@ -2197,19 +2221,19 @@ msgstr "马赛克"
 msgid "Blur"
 msgstr "模糊"
 
-#: src/Ext/Editor/GridGroup.vala:27
+#: src/Ext/Editor/GridGroup.vala:37
 msgid "Rule of Thirds"
 msgstr "三分法"
 
-#: src/Ext/Editor/GridGroup.vala:28
+#: src/Ext/Editor/GridGroup.vala:38
 msgid "Golden Ratio"
 msgstr "黄金比例"
 
-#: src/Ext/Editor/GridGroup.vala:29
+#: src/Ext/Editor/GridGroup.vala:39
 msgid "Center Lines"
 msgstr "中心线"
 
-#: src/Ext/Editor/GridGroup.vala:30
+#: src/Ext/Editor/GridGroup.vala:40
 msgid "Uniform"
 msgstr "统一化"
 
@@ -2394,6 +2418,10 @@ msgstr "个性化…"
 msgid "Name is empty"
 msgstr "名称为空"
 
+#: src/Ext/Filters/GeneralFilterRow.vala:3
+msgid "General Filter"
+msgstr "常规筛选器"
+
 #: src/Ext/Filters/Test.vala:56
 msgid "Greater Than"
 msgstr "大于"
@@ -2474,47 +2502,57 @@ msgstr "仅包括"
 msgid "Not Includes"
 msgstr "不包括"
 
+#. var chooser = new Gtk.FileDialog ();
+#. chooser.title = _("Save File");
+#. chooser.accept_label = _("_Save");
+#. chooser.initial_folder = initial_folder;
+#. chooser.filters = get_file_filters_for_saving ();
+#. chooser.initial_name = default_value;
+#. new_file = yield chooser.save (window, local_job.cancellable);
+#. var basename = new_file.get_basename ();
+#. var ext = Util.check_extension_for_saving (basename);
+#. app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 #. Ask the filename
-#: src/Ext/Image/ImageViewer.vala:233 src/Ext/Image/ImageViewer.vala:289
+#: src/Ext/Image/ImageViewer.vala:251 src/Ext/Image/ImageViewer.vala:311
 msgid "Save File"
 msgstr "保存文件"
 
-#: src/Ext/Image/ImageViewer.vala:268
+#: src/Ext/Image/ImageViewer.vala:290
 #, c-format
 msgid "Saving %s"
 msgstr "正在保存 %s"
 
-#: src/Ext/Image/ImageViewer.vala:300 src/FolderTree.vala:81
-#: src/MainWindow.vala:1086
+#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:88
+#: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "文件类型不支持"
 
-#: src/Ext/Image/ImageViewer.vala:452 src/Ext/Shortcuts/Shortcuts.vala:257
+#: src/Ext/Image/ImageViewer.vala:477 src/Ext/Shortcuts/Shortcuts.vala:259
 msgid "Horizontal Flip"
 msgstr "水平翻转"
 
-#: src/Ext/Image/ImageViewer.vala:461 src/Ext/Shortcuts/Shortcuts.vala:256
+#: src/Ext/Image/ImageViewer.vala:490 src/Ext/Shortcuts/Shortcuts.vala:258
 msgid "Vertical Flip"
 msgstr "竖直翻转"
 
-#: src/Ext/Image/ImageViewer.vala:612 src/Ext/Video/VideoViewer.vala:658
+#: src/Ext/Image/ImageViewer.vala:675 src/Ext/Video/VideoViewer.vala:658
 msgid "Copying to the Clipboard"
 msgstr "正在复制到剪贴板"
 
-#: src/Ext/Image/ImageViewer.vala:620 src/Ext/Video/VideoViewer.vala:675
+#: src/Ext/Image/ImageViewer.vala:683 src/Ext/Video/VideoViewer.vala:675
 msgid "Copied to the Clipboard"
 msgstr "已复制到剪贴板"
 
-#: src/Ext/Import/ImportFiles.vala:230
+#: src/Ext/Import/ImportFiles.vala:233
 #, c-format
 msgid "The operation requires %s of space, but only %s are available on “%s”."
 msgstr "该操作需要 %1$s 空间，但在“%3$s”上仅 %2$s 可用。"
 
-#: src/Ext/Import/ImportFiles.vala:244
+#: src/Ext/Import/ImportFiles.vala:247
 msgid "Not enough free space"
 msgstr "没有足够的剩余空间"
 
-#: src/Ext/Import/ImportFiles.vala:247 src/Ext/Shortcuts/Shortcuts.vala:206
+#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:207
 msgid "Close"
 msgstr "关闭"
 
@@ -2634,7 +2672,7 @@ msgstr "TIFF"
 msgid "WEBP"
 msgstr "WEBP"
 
-#: src/Ext/Scripts/Script.vala:262
+#: src/Ext/Scripts/Script.vala:271
 #, c-format
 msgid "Command exited abnormally with status %d"
 msgstr "命令以 %d 状态异常退出"
@@ -2664,7 +2702,7 @@ msgid "Last Search"
 msgstr "最后搜索"
 
 #. Translators: %u is replaced with a number
-#: src/Ext/Selections/Selection.vala:167
+#: src/Ext/Selections/Selection.vala:169 src/Viewer.vala:844
 #, c-format
 msgid "Selection %u"
 msgstr "选区 %u"
@@ -2677,289 +2715,293 @@ msgstr "文件管理器"
 msgid "Audio/Video"
 msgstr "音频/视频"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:134
+#: src/Ext/Shortcuts/Shortcuts.vala:135
 msgid "Close Window"
 msgstr "关闭窗口"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:135 src/Ext/Shortcuts/Shortcuts.vala:266
+#: src/Ext/Shortcuts/Shortcuts.vala:136 src/Ext/Shortcuts/Shortcuts.vala:268
 msgid "Quit"
 msgstr "退出"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:138
+#: src/Ext/Shortcuts/Shortcuts.vala:139
 msgid "Main Menu"
 msgstr "主菜单"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:140
+#: src/Ext/Shortcuts/Shortcuts.vala:141
 msgid "Open Location"
 msgstr "打开位置"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:141
+#: src/Ext/Shortcuts/Shortcuts.vala:142
 msgid "Home"
 msgstr "主文件夹"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:142
+#: src/Ext/Shortcuts/Shortcuts.vala:143
 msgid "Parent Folder"
 msgstr "上级文件夹"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:144
+#: src/Ext/Shortcuts/Shortcuts.vala:145
 msgid "Previous Visited"
 msgstr "上个访问"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:145
+#: src/Ext/Shortcuts/Shortcuts.vala:146
 msgid "Next Visited"
 msgstr "下个访问"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:146
+#: src/Ext/Shortcuts/Shortcuts.vala:147
 msgid "Next Folder"
 msgstr "下个文件夹"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:147
+#: src/Ext/Shortcuts/Shortcuts.vala:148
 msgid "Previous Folder"
 msgstr "上个文件夹"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:150
+#: src/Ext/Shortcuts/Shortcuts.vala:151
 msgid "Hidden Files"
 msgstr "隐藏的文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:154
 msgid "Sidebar"
 msgstr "侧边栏"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:169
+#: src/Ext/Shortcuts/Shortcuts.vala:170
 msgid "Find Files"
 msgstr "查找文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:171
+#: src/Ext/Shortcuts/Shortcuts.vala:172
 msgid "Copy Files"
 msgstr "复制文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:172
+#: src/Ext/Shortcuts/Shortcuts.vala:173
 msgid "Move Files"
 msgstr "移动文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:176
+#: src/Ext/Shortcuts/Shortcuts.vala:177
 msgid "Delete Files"
 msgstr "删除文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:181
+#: src/Ext/Shortcuts/Shortcuts.vala:180
+msgid "Open Clipboard"
+msgstr "打开剪贴板"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:182
 msgid "Open with Gimp"
 msgstr "使用 Gimp 打开"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:182
+#: src/Ext/Shortcuts/Shortcuts.vala:183
 msgid "Open with Inkscape"
 msgstr "使用 Inkscape 打开"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:194
+#: src/Ext/Shortcuts/Shortcuts.vala:195
 msgid "Add to Selection 1"
 msgstr "添加到选区 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:195
+#: src/Ext/Shortcuts/Shortcuts.vala:196
 msgid "Add to Selection 2"
 msgstr "添加到选区 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:196
+#: src/Ext/Shortcuts/Shortcuts.vala:197
 msgid "Add to Selection 3"
 msgstr "添加到选区 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:197
+#: src/Ext/Shortcuts/Shortcuts.vala:198
 msgid "Remove from Selection 1"
 msgstr "从选区 1 移除"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:198
+#: src/Ext/Shortcuts/Shortcuts.vala:199
 msgid "Remove from Selection 2"
 msgstr "从选区 2 移除"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:199
+#: src/Ext/Shortcuts/Shortcuts.vala:200
 msgid "Remove from Selection 3"
 msgstr "从选区 3 移除"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:200
+#: src/Ext/Shortcuts/Shortcuts.vala:201
 msgid "Show Selection 1"
 msgstr "显示选区 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:201
+#: src/Ext/Shortcuts/Shortcuts.vala:202
 msgid "Show Selection 2"
 msgstr "显示选区 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:202
+#: src/Ext/Shortcuts/Shortcuts.vala:203
 msgid "Show Selection 3"
 msgstr "显示选区 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:204
+#: src/Ext/Shortcuts/Shortcuts.vala:205
 msgid "View All"
 msgstr "查看全部"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:210
 msgid "First File"
 msgstr "第一个文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:210
+#: src/Ext/Shortcuts/Shortcuts.vala:211
 msgid "Last File"
 msgstr "最后一个文件"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:211
+#: src/Ext/Shortcuts/Shortcuts.vala:212
 msgid "View Controls"
 msgstr "视图控制"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:219
+#: src/Ext/Shortcuts/Shortcuts.vala:220
 msgid "Zoom In Fast"
 msgstr "快速放大"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:220
+#: src/Ext/Shortcuts/Shortcuts.vala:221
 msgid "Zoom Out Fast"
 msgstr "快速缩小"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:221
+#: src/Ext/Shortcuts/Shortcuts.vala:222
 msgid "Zoom 100%"
 msgstr "缩放 100%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:222
+#: src/Ext/Shortcuts/Shortcuts.vala:223
 msgid "Zoom 200%"
 msgstr "缩放 200%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:223
+#: src/Ext/Shortcuts/Shortcuts.vala:224
 msgid "Zoom 300%"
 msgstr "缩放 300%"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:224
+#: src/Ext/Shortcuts/Shortcuts.vala:225
 msgid "Zoom to Fit"
 msgstr "缩放以适配"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:225
+#: src/Ext/Shortcuts/Shortcuts.vala:226
 msgid "Zoom to Fit if Larger"
 msgstr "若太大则缩放至合适大小"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:226
+#: src/Ext/Shortcuts/Shortcuts.vala:227
 msgid "Zoom to Fit Width"
 msgstr "缩放以适应宽度"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:227
+#: src/Ext/Shortcuts/Shortcuts.vala:228
 msgid "Zoom to Fit Height"
 msgstr "缩放以适应高度"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:228
+#: src/Ext/Shortcuts/Shortcuts.vala:229
 msgid "Automatic Zoom"
 msgstr "自动缩放"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:231
+#: src/Ext/Shortcuts/Shortcuts.vala:232
 msgid "Scroll Left"
 msgstr "向左滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:232
+#: src/Ext/Shortcuts/Shortcuts.vala:233
 msgid "Scroll Right"
 msgstr "向右滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:233
+#: src/Ext/Shortcuts/Shortcuts.vala:234
 msgid "Scroll Up"
 msgstr "向上滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:234
+#: src/Ext/Shortcuts/Shortcuts.vala:235
 msgid "Scroll Down"
 msgstr "向下滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:235
+#: src/Ext/Shortcuts/Shortcuts.vala:236
 msgid "Scroll Left Fast"
 msgstr "快速向左滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:236
+#: src/Ext/Shortcuts/Shortcuts.vala:237
 msgid "Scroll Right Fast"
 msgstr "快速向右滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:237
+#: src/Ext/Shortcuts/Shortcuts.vala:238
 msgid "Scroll Up Fast"
 msgstr "快速向上滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:238
+#: src/Ext/Shortcuts/Shortcuts.vala:239
 msgid "Scroll Down Fast"
 msgstr "快速向下滚动"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:239
+#: src/Ext/Shortcuts/Shortcuts.vala:240
 msgid "Scroll to Center"
 msgstr "滚动到中心"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:242
+#: src/Ext/Shortcuts/Shortcuts.vala:241
+msgid "Overview"
+msgstr "概览"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:244
 msgid "Save As"
 msgstr "另存为"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:243
+#: src/Ext/Shortcuts/Shortcuts.vala:245
 msgid "Revert to Saved"
 msgstr "还原为已保存的"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:267 src/Ext/Shortcuts/Shortcuts.vala:271
+#: src/Ext/Shortcuts/Shortcuts.vala:269 src/Ext/Shortcuts/Shortcuts.vala:273
 msgid "Play/Pause"
 msgstr "播放/暂停"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:272
+#: src/Ext/Shortcuts/Shortcuts.vala:274
 msgid "Screenshot"
 msgstr "截图"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:273
+#: src/Ext/Shortcuts/Shortcuts.vala:275
 msgid "Mute"
 msgstr "静音"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:274
+#: src/Ext/Shortcuts/Shortcuts.vala:276
 msgid "Play Faster"
 msgstr "快速播放"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:275
+#: src/Ext/Shortcuts/Shortcuts.vala:277
 msgid "Play Slower"
 msgstr "慢速播放"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:276
-msgid "Normal Speed"
-msgstr "正常速度"
-
-#: src/Ext/Shortcuts/Shortcuts.vala:278
+#: src/Ext/Shortcuts/Shortcuts.vala:280
 msgid "Go Forward 1 Second"
 msgstr "前进 1 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:279
+#: src/Ext/Shortcuts/Shortcuts.vala:281
 msgid "Go Forward 5 Seconds"
 msgstr "前进 5 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:280
+#: src/Ext/Shortcuts/Shortcuts.vala:282
 msgid "Go Forward 10 Seconds"
 msgstr "前进 10 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:281
+#: src/Ext/Shortcuts/Shortcuts.vala:283
 msgid "Go Forward 1 Minute"
 msgstr "前进 1 分钟"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:282
+#: src/Ext/Shortcuts/Shortcuts.vala:284
 msgid "Go Forward 5 Minutes"
 msgstr "前进 5 分钟"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:283
+#: src/Ext/Shortcuts/Shortcuts.vala:285
 msgid "Go Backward 1 Second"
 msgstr "后退 1 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:284
+#: src/Ext/Shortcuts/Shortcuts.vala:286
 msgid "Go Backward 5 Seconds"
 msgstr "后退 5 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:285
+#: src/Ext/Shortcuts/Shortcuts.vala:287
 msgid "Go Backward 10 Seconds"
 msgstr "后退 10 秒"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:286
+#: src/Ext/Shortcuts/Shortcuts.vala:288
 msgid "Go Backward 1 Minute"
 msgstr "后退 1 分钟"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:287
+#: src/Ext/Shortcuts/Shortcuts.vala:289
 msgid "Go Backward 5 Minutes"
 msgstr "后退 5 分钟"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:293
+#: src/Ext/Shortcuts/Shortcuts.vala:295
 msgid "Select None"
 msgstr "不选"
 
-#: src/Ext/Slideshow/Slideshow.vala:52 src/FolderTree.vala:123
-#: src/FolderTree.vala:254 src/Viewer.vala:56 src/Viewer.vala:126
+#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:130
+#: src/FolderTree.vala:261 src/Viewer.vala:56 src/Viewer.vala:126
 #, c-format
 msgid "Loading %s"
 msgstr "正在加载 %s"
 
-#: src/Ext/Slideshow/Slideshow.vala:165
+#: src/Ext/Slideshow/Slideshow.vala:166
 msgid "Paused"
 msgstr "已暂停"
 
@@ -2997,6 +3039,11 @@ msgstr "未知文件类型"
 #: src/ImageLoader.vala:167
 msgid "No suitable loader available for this file type"
 msgstr "没有用于此文件类型的加载器"
+
+#: src/Ext/Tools/Internal/ImageRotation.vala:112 src/ImageSaver.vala:66
+#: src/ImageSaver.vala:71 src/Misc.vala:525
+msgid "Cannot save this kind of files"
+msgstr "无法保存此类型文件"
 
 #: src/Ext/Tools/Internal/ResizeImages.vala:47
 msgid "Original"
@@ -3085,23 +3132,31 @@ msgstr "正在读取剪贴板"
 msgid "Clipboard"
 msgstr "剪贴板"
 
-#: src/MainWindow.vala:553 src/MainWindow.vala:568 src/MainWindow.vala:583
+#: src/MainWindow.vala:572 src/MainWindow.vala:850
+msgid "Cannot move files here"
+msgstr "无法移动文件到此处"
+
+#: src/MainWindow.vala:584 src/MainWindow.vala:599 src/MainWindow.vala:614
 msgid "Deleting Files"
 msgstr "正在删除文件"
 
-#: src/MainWindow.vala:598
+#: src/MainWindow.vala:629
 msgid "Copying Files"
 msgstr "正在复制文件"
 
-#: src/MainWindow.vala:853
+#: src/MainWindow.vala:857
+msgid "Duplicating Files"
+msgstr "正在制作文件副本"
+
+#: src/MainWindow.vala:963
 msgid "Clear EXIF Rotation"
 msgstr "清除 EXIF 旋转"
 
-#: src/MainWindow.vala:989
+#: src/MainWindow.vala:1123
 msgid "No images selected"
 msgstr "未选择图像"
 
-#: src/MainWindow.vala:1035
+#: src/MainWindow.vala:1211
 #, c-format
 msgid "Application '%s' not found"
 msgstr "未找到“%s”应用程序"
@@ -3109,6 +3164,10 @@ msgstr "未找到“%s”应用程序"
 #: src/Misc.vala:196
 msgid "Unknown"
 msgstr "未知"
+
+#: src/Misc.vala:522
+msgid "Enter a file extension"
+msgstr "输入文件扩展名"
 
 #: src/TimeRow.vala:25
 msgid "Now"
@@ -3126,12 +3185,12 @@ msgstr "如果您不保存，对文件的更改将永久丢失。"
 msgid "_Discard"
 msgstr "丢弃(_D)"
 
-#: src/Viewer.vala:457
+#: src/Viewer.vala:459
 msgid "Exit Fullscreen"
 msgstr "退出全屏"
 
 #. Translators: text added to the window title when the image is modified and unsaved.
-#: src/Viewer.vala:528
+#: src/Viewer.vala:539
 msgid "modified"
 msgstr "已修改"
 
@@ -3139,8 +3198,8 @@ msgstr "已修改"
 msgid "(invalid value)"
 msgstr "（无效值）"
 
-#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1421
-#: src/lib/exiv2-utils.cpp:1444 src/lib/io/load-gif.c:138
+#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1429
+#: src/lib/exiv2-utils.cpp:1452 src/lib/io/load-gif.c:138
 msgid "Invalid file format"
 msgstr "无效的文件格式"
 
@@ -3447,9 +3506,6 @@ msgstr "%d∶%02d"
 #~ msgid "Current folder and its s_ub-folders"
 #~ msgstr "当前文件夹及其子文件夹"
 
-#~ msgid "_Selected files"
-#~ msgstr "选中的文件(_S)"
-
 #~ msgid "Write to Disc"
 #~ msgstr "写入盘片"
 
@@ -3463,9 +3519,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Compression _level:"
 #~ msgstr "压缩级别(_L)："
-
-#~ msgid "Default options:"
-#~ msgstr "默认选项："
 
 #~ msgid "_RLE compression"
 #~ msgstr "_RLE 压缩"
@@ -4460,9 +4513,6 @@ msgstr "%d∶%02d"
 #~ msgid "Zoom to fit width if larger"
 #~ msgstr "若图像太大则缩放至适合宽度"
 
-#~ msgid "Zoom to fit height if larger"
-#~ msgstr "若图像太大则缩放至适合高度"
-
 #~ msgid "Undo edit"
 #~ msgstr "撤销编辑"
 
@@ -4474,9 +4524,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Set to actual size"
 #~ msgstr "实际大小"
-
-#~ msgid "Keep previous zoom"
-#~ msgstr "沿用之前的缩放比例"
 
 #~ msgid "Fit to window if larger"
 #~ msgstr "若图像太大则缩小至窗口大小"
@@ -5257,9 +5304,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Navigation"
 #~ msgstr "导航"
-
-#~ msgid "Overwrite"
-#~ msgstr "覆盖"
 
 #~ msgid "Saving file information"
 #~ msgstr "正在保存文件信息"
