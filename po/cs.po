@@ -8,22 +8,29 @@
 # Jakub Friedl <jfriedl@suse.cz>, 2006, 2007.
 # Kamil Páral <ripper42@gmail.com>, 2008.
 # Marek Černocký <marek@manet.cz>, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+# Václav Koterec <kot.va@centrum.cz>, 2026.
 # Patrik Sivek <patriksivek@gnome.org>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gthumb\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/issues/\n"
-"POT-Creation-Date: 2026-09-02 19:40+0000\n"
-"PO-Revision-Date: 2026-09-03 13:34+0200\n"
-"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
+"POT-Creation-Date: 2026-12-13 13:40+0000\n"
+"PO-Revision-Date: 2026-12-16 20:15+0100\n"
+"Last-Translator: Patrik Sivek <patriksivek@gnome.org>\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Gtranslator 51.0\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gthumb/\n"
+"X-DL-Lang: cs\n"
+"X-DL-Module: gthumb\n"
+"X-DL-Branch: master\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:14
 #: data/org.gnome.gthumb-devel.desktop.in:2 data/org.gnome.gthumb.desktop.in:2
@@ -42,15 +49,16 @@ msgstr "Prohlížeč obrázků, editor a organizér"
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:23
 msgid "View images: PNG, JPEG, WEBP, SVG, JXL, HEIF, AVIF, TIFF, GIF, RAW."
-msgstr "Zobrazujte obrázky: PNG, JPEG, WEBP, SVG, JXL, HEIF, AVIF, TIFF, GIF a RAW."
+msgstr ""
+"Zobrazujte obrázky: PNG, JPEG, WEBP, SVG, JXL, HEIF, AVIF, TIFF, GIF a RAW."
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:26
 msgid ""
 "Edit images: scale, rotate and crop images, change contrast, brightness and "
 "saturation, as well as other color transformations."
 msgstr ""
-"Upravujte obrázky: změna velikosti, jejich otáčení a ořezávání, změna kontrastu, "
-"jasu, sytosti a provádění dalších transformací barev."
+"Upravujte obrázky: změna velikosti, jejich otáčení a ořezávání, změna "
+"kontrastu, jasu, sytosti a provádění dalších transformací barev."
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:29
 msgid "View and edit embedded metadata: EXIF, IPTC and XMP."
@@ -58,11 +66,11 @@ msgstr "Zobrazujte a upravujte vložená metadata: EXIF, IPTC a XMP."
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:32
 msgid ""
-"File manager operations: copy, move, rename and delete files and folders, execute "
-"scripts on the selected files."
+"File manager operations: copy, move, rename and delete files and folders, "
+"execute scripts on the selected files."
 msgstr ""
-"Spravujte obrázky: kopírování, přesouvání, přejmenování a mazání souborů a složek, "
-"spouštění skriptů na vybraných souborech."
+"Spravujte obrázky: kopírování, přesouvání, přejmenování a mazání souborů a "
+"složek, spouštění skriptů na vybraných souborech."
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:35
 msgid "Image specific tools:"
@@ -90,18 +98,22 @@ msgstr "Nastavení obrázku jako pozadí pracovní plochy"
 
 #: data/appdata/org.gnome.gthumb.metainfo.xml.in:45
 msgid ""
-"Add comments and other metadata to images, organize images in catalogs and catalogs "
-"in libraries, search for images and save the result as a catalog."
+"Add comments and other metadata to images, organize images in catalogs and "
+"catalogs in libraries, search for images and save the result as a catalog."
 msgstr ""
-"Přidávejte komentáře a další metadata k obrázkům, uspořádávejte obrázky do katalogů a "
-"katalogy do knihoven, hledejte obrázky a ukládejte výsledky jako katalogy."
+"Přidávejte komentáře a další metadata k obrázkům, uspořádávejte obrázky do "
+"katalogů a katalogy do knihoven, hledejte obrázky a ukládejte výsledky jako "
+"katalogy."
 
-#: data/appdata/org.gnome.gthumb.metainfo.xml.in:60 data/ui/browser-preferences.ui:4
-#: src/Ext/Preferences/PreferencesDialog.vala:6 src/Ext/Shortcuts/Shortcuts.vala:163
+#: data/appdata/org.gnome.gthumb.metainfo.xml.in:60
+#: data/ui/browser-preferences.ui:4
+#: src/Ext/Preferences/PreferencesDialog.vala:6
+#: src/Ext/Shortcuts/Shortcuts.vala:164
 msgid "Browser"
 msgstr "Prohlížeč"
 
-#: data/appdata/org.gnome.gthumb.metainfo.xml.in:64 src/Ext/Shortcuts/Shortcut.vala:260
+#: data/appdata/org.gnome.gthumb.metainfo.xml.in:64
+#: src/Ext/Shortcuts/Shortcut.vala:260
 msgid "Viewer"
 msgstr "Zobrazovač"
 
@@ -114,8 +126,8 @@ msgstr "Editor"
 msgid "Image;Viewer;"
 msgstr "obrázek;fotka;fotografie;prohlížeč;"
 
-#: data/org.gnome.gthumb-devel.desktop.in:17 data/org.gnome.gthumb.desktop.in:17
-#: src/Ext/Shortcuts/Shortcuts.vala:133
+#: data/org.gnome.gthumb-devel.desktop.in:17
+#: data/org.gnome.gthumb.desktop.in:17 src/Ext/Shortcuts/Shortcuts.vala:134
 msgid "New Window"
 msgstr "Nové okno"
 
@@ -137,8 +149,9 @@ msgstr "Přidat pravidlo"
 
 #: data/ui/adjust-brightness.ui:38 data/ui/adjust-colors.ui:139
 #: data/ui/adjust-contrast.ui:38 data/ui/adjust-saturation.ui:49
-#: data/ui/censor-image.ui:38 data/ui/resize-image.ui:22 data/ui/rotate-image.ui:40
-#: data/ui/sharpen-image.ui:85 data/ui/shortcut-row.ui:47 data/ui/special-effects.ui:38
+#: data/ui/censor-image.ui:38 data/ui/resize-image.ui:22
+#: data/ui/rotate-image.ui:40 data/ui/sharpen-image.ui:85
+#: data/ui/shortcut-row.ui:47 data/ui/special-effects.ui:38
 msgid "_Reset"
 msgstr "V_rátit výchozí"
 
@@ -156,12 +169,12 @@ msgstr "Modrá"
 
 #: data/ui/adjust-colors.ui:119 data/ui/adjust-saturation.ui:69
 #: data/ui/editor-palette.ui:104 src/Ext/Editor/AdjustBrightness.vala:133
-#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:248
+#: src/Ext/Editor/Grayscale.vala:7 src/Ext/Shortcuts/Shortcuts.vala:250
 msgid "Brightness"
 msgstr "Jas"
 
 #: data/ui/adjust-colors.ui:157 data/ui/adjust-saturation.ui:112
-#: data/ui/rename-dialog.ui:132 data/ui/sharpen-image.ui:100
+#: data/ui/rename-dialog.ui:146 data/ui/sharpen-image.ui:100
 msgid "Preview"
 msgstr "Náhled"
 
@@ -191,8 +204,9 @@ msgstr "Otevřít pomocí"
 #: data/ui/app-selector-dialog.ui:14 data/ui/catalog-dialog.ui:16
 #: data/ui/convert-dialog.ui:14 data/ui/folder-selector-dialog.ui:28
 #: data/ui/format-dialog.ui:15 data/ui/importer-dialog.ui:33
-#: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14 src/Browser.vala:2275
-#: src/Ext/Color/ColorSelector.vala:64 src/Ext/FileManager/FileManager.vala:23
+#: data/ui/metadata-dialog.ui:14 data/ui/resize-dialog.ui:14
+#: src/Browser.vala:2235 src/Ext/Color/ColorSelector.vala:64
+#: src/Ext/FileManager/FileManager.vala:23
 #: src/Ext/FileManager/OverwriteDialog.vala:125
 #: src/Ext/FileManager/OverwriteDialog.vala:132
 #: src/Ext/FileManager/OverwriteDialog.vala:147
@@ -206,8 +220,8 @@ msgstr "_Zrušit"
 msgid "_Select"
 msgstr "_Vybrat"
 
-#: data/ui/aspect-ratio-group.ui:4 src/Application.vala:112 src/DefaultTests.vala:234
-#: src/Ext/Editor/AspectRatioGroup.vala:11
+#: data/ui/aspect-ratio-group.ui:4 src/Application.vala:112
+#: src/DefaultTests.vala:234 src/Ext/Editor/AspectRatioGroup.vala:11
 msgid "Aspect Ratio"
 msgstr "Poměr stran"
 
@@ -243,26 +257,28 @@ msgctxt "Quality"
 msgid "High"
 msgstr "Vysoká"
 
-#: data/ui/bookmarks-dialog.ui:4 data/ui/browser.ui:101 data/ui/device-dialog.ui:38
-#: src/Ext/Bookmarks/Bookmarks.vala:11 src/Ext/Shortcuts/Shortcuts.vala:157
+#: data/ui/bookmarks-dialog.ui:4 data/ui/browser.ui:101
+#: data/ui/device-dialog.ui:38 src/Ext/Bookmarks/Bookmarks.vala:11
+#: src/Ext/Shortcuts/Shortcuts.vala:158
 msgid "Bookmarks"
 msgstr "Záložky"
 
 #: data/ui/bookmarks-dialog.ui:25 data/ui/bookmarks-dialog.ui:56
-#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:162
+#: data/ui/folder-selector-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:163
 msgid "Location"
 msgstr "Umístění"
 
-#: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24 data/ui/viewer.ui:233
-#: src/Ext/Shortcuts/Shortcuts.vala:241
+#: data/ui/bookmarks-dialog.ui:35 data/ui/editor-palette.ui:24
+#: data/ui/viewer.ui:242 src/Ext/Shortcuts/Shortcuts.vala:243
 msgid "Save"
 msgstr "Uložit"
 
 #: data/ui/bookmarks-dialog.ui:51 data/ui/catalog-dialog.ui:40
-#: data/ui/entry-dialog.ui:22 data/ui/filter-editor-page.ui:33
-#: data/ui/rename-dialog.ui:44 data/ui/rename-dialog.ui:180
-#: data/ui/script-editor-page.ui:30 src/Application.vala:105 src/Application.vala:128
-#: src/DefaultTests.vala:100 src/Ext/Filters/FilterEditorPage.vala:125
+#: data/ui/filename-dialog.ui:51 data/ui/filter-editor-page.ui:33
+#: data/ui/rename-dialog.ui:56 data/ui/rename-dialog.ui:185
+#: data/ui/script-editor-page.ui:30 src/Application.vala:105
+#: src/Application.vala:128 src/DefaultTests.vala:100
+#: src/Ext/Filters/FilterEditorPage.vala:125
 msgid "Name"
 msgstr "Název"
 
@@ -270,11 +286,13 @@ msgstr "Název"
 msgid "_New Window"
 msgstr "_Nové okno"
 
-#: data/ui/browser-menu.ui:10 data/ui/editor-menu.ui:10 data/ui/viewer-menu.ui:10
+#: data/ui/browser-menu.ui:10 data/ui/editor-menu.ui:10
+#: data/ui/viewer-menu.ui:10
 msgid "_Open…"
 msgstr "_Otevřít…"
 
 #: data/ui/browser-menu.ui:14 data/ui/editor-menu.ui:14
+#: data/ui/viewer-menu.ui:14
 msgid "Open _Clipboard"
 msgstr "Otevřít s_chránku"
 
@@ -282,7 +300,7 @@ msgstr "Otevřít s_chránku"
 msgid "_Import Files…"
 msgstr "_Importovat soubory…"
 
-#: data/ui/browser-menu.ui:24
+#: data/ui/browser-menu.ui:24 data/ui/viewer-menu.ui:24
 msgid "_Sort Files"
 msgstr "Řadit _soubory"
 
@@ -290,64 +308,65 @@ msgstr "Řadit _soubory"
 msgid "_Sort Folders"
 msgstr "Řadit _složky"
 
-#: data/ui/browser-menu.ui:32
+#: data/ui/browser-menu.ui:32 data/ui/viewer-menu.ui:28
 msgid "_Hidden Files"
 msgstr "Skryté so_ubory"
 
-#: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20 data/ui/preferences-dialog.ui:4
-#: data/ui/preferences-dialog.ui:19 data/ui/viewer-menu.ui:24
-#: src/Ext/Shortcuts/Shortcuts.vala:136
+#: data/ui/browser-menu.ui:38 data/ui/editor-menu.ui:20
+#: data/ui/preferences-dialog.ui:4 data/ui/preferences-dialog.ui:19
+#: data/ui/viewer-menu.ui:34 src/Ext/Shortcuts/Shortcuts.vala:137
 msgid "Preferences"
 msgstr "Předvolby"
 
-#: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24 data/ui/viewer-menu.ui:28
-#: src/Ext/Shortcuts/Shortcuts.vala:137
+#: data/ui/browser-menu.ui:42 data/ui/editor-menu.ui:24
+#: data/ui/viewer-menu.ui:38 src/Ext/Shortcuts/Shortcuts.vala:138
 msgid "Keyboard Shortcuts"
 msgstr "Klávesové zkratky"
 
-#: data/ui/browser-menu.ui:46 data/ui/editor-menu.ui:28 data/ui/viewer-menu.ui:32
+#: data/ui/browser-menu.ui:46 data/ui/editor-menu.ui:28
+#: data/ui/viewer-menu.ui:42
 msgid "About Thumbnails"
 msgstr "O aplikaci Náhledy"
 
-#: data/ui/browser-preferences.ui:17
+#: data/ui/browser-preferences.ui:21
 msgid "Thumbnail Size"
 msgstr "Velikost náhledu"
 
-#: data/ui/browser-preferences.ui:42
+#: data/ui/browser-preferences.ui:46
 msgid "Caption"
 msgstr "Titulek"
 
-#: data/ui/browser-preferences.ui:45
+#: data/ui/browser-preferences.ui:49
 msgid "First Row"
 msgstr "První řádek"
 
-#: data/ui/browser-preferences.ui:52
+#: data/ui/browser-preferences.ui:56
 msgid "Second Row"
 msgstr "Druhý řádek"
 
-#: data/ui/browser-preferences.ui:59
+#: data/ui/browser-preferences.ui:63
 msgid "Third Row"
 msgstr "Třetí řádek"
 
-#: data/ui/browser-preferences.ui:68
+#: data/ui/browser-preferences.ui:72
 msgid "Behavior"
 msgstr "Chování"
 
-#: data/ui/browser-preferences.ui:71 src/Application.vala:652
+#: data/ui/browser-preferences.ui:75 src/Application.vala:659
 msgid "Open files in fullscreen mode"
 msgstr "Otevírat soubory v režimu celé obrazovky"
 
 #: data/ui/browser.ui:53 data/ui/search-source-editor-group.ui:4
-#: src/Ext/Shortcuts/Shortcuts.vala:160
+#: src/Ext/Shortcuts/Shortcuts.vala:161
 msgid "Folders"
 msgstr "Složky"
 
 #: data/ui/browser.ui:64 src/Ext/Catalogs/Catalog.vala:130
-#: src/Ext/Shortcuts/Shortcuts.vala:159
+#: src/Ext/Shortcuts/Shortcuts.vala:160
 msgid "Catalogs"
 msgstr "Katalogy"
 
-#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:177
+#: data/ui/browser.ui:75 src/Ext/Selections/Selection.vala:179
 #: src/Ext/Shortcuts/Shortcut.vala:265
 msgid "Selections"
 msgstr "Výběry"
@@ -356,7 +375,8 @@ msgstr "Výběry"
 msgid "Home Folder"
 msgstr "Domovská složka"
 
-#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:158 src/History.vala:14
+#: data/ui/browser.ui:115 src/Ext/Shortcuts/Shortcuts.vala:159
+#: src/History.vala:14
 msgid "History"
 msgstr "Historie"
 
@@ -364,7 +384,7 @@ msgstr "Historie"
 msgid "Search Again"
 msgstr "Hledat znovu"
 
-#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:143
+#: data/ui/browser.ui:222 src/Ext/Shortcuts/Shortcuts.vala:144
 msgid "Reload"
 msgstr "Znovu načíst"
 
@@ -372,38 +392,39 @@ msgstr "Znovu načíst"
 msgid "Catalog Properties"
 msgstr "Vlastnosti katalogu"
 
-#: data/ui/browser.ui:255 src/Browser.vala:353
+#: data/ui/browser.ui:255 src/Browser.vala:361
 msgid "Reorder Files"
 msgstr "Změnit pořadí souborů"
 
 #. pages.model.append (new PageInfo ("print", _("Print")));
 #: data/ui/browser.ui:271 data/ui/slideshow-preferences.ui:4
-#: src/Ext/Preferences/PreferencesDialog.vala:12 src/Ext/Shortcuts/Shortcut.vala:261
-#: src/Ext/Shortcuts/Shortcuts.vala:265
+#: src/Ext/Preferences/PreferencesDialog.vala:12
+#: src/Ext/Shortcuts/Shortcut.vala:261 src/Ext/Shortcuts/Shortcuts.vala:267
 msgid "Presentation"
 msgstr "Prezentace"
 
-#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:154
+#: data/ui/browser.ui:278 src/Ext/Shortcuts/Shortcuts.vala:155
 msgid "File Properties"
 msgstr "Vlastnosti souboru"
 
-#: data/ui/browser.ui:285 data/ui/viewer.ui:88 src/Ext/Shortcuts/Shortcuts.vala:156
-#: src/Ext/Shortcuts/Shortcuts.vala:213
+#: data/ui/browser.ui:285 data/ui/viewer.ui:97
+#: src/Ext/Shortcuts/Shortcuts.vala:157 src/Ext/Shortcuts/Shortcuts.vala:214
 msgid "Edit Image"
 msgstr "Upravit obrázek"
 
-#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:95
-#: src/Ext/Shortcuts/Shortcuts.vala:177 src/MainWindow.vala:349
+#: data/ui/browser.ui:292 data/ui/metadata-dialog.ui:4 data/ui/viewer.ui:104
+#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:349
 msgid "Edit Comment"
 msgstr "Upravit komentář"
 
-#: data/ui/browser.ui:298 data/ui/scripts-dialog.ui:4 data/ui/scripts-dialog.ui:11
-#: data/ui/viewer.ui:101 src/Ext/Tools/FileActions.vala:19
+#: data/ui/browser.ui:298 data/ui/scripts-dialog.ui:4
+#: data/ui/scripts-dialog.ui:11 data/ui/viewer.ui:110
+#: src/Ext/Tools/FileActions.vala:19
 msgid "Tools"
 msgstr "Nástroje"
 
-#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:155
-#: src/Ext/Shortcuts/Shortcuts.vala:212
+#: data/ui/browser.ui:396 src/Ext/Shortcuts/Shortcuts.vala:156
+#: src/Ext/Shortcuts/Shortcuts.vala:213
 msgid "View Properties"
 msgstr "Zobrazit vlastnosti"
 
@@ -412,11 +433,11 @@ msgid "Open Fullscreen"
 msgstr "Otevřít na celou obrazovku"
 
 #: data/ui/browser.ui:425 data/ui/browser.ui:575 data/ui/browser.ui:640
-#: data/ui/browser.ui:680 data/ui/viewer.ui:225
+#: data/ui/browser.ui:680 data/ui/viewer.ui:234
 msgid "Open in New Window"
 msgstr "Otevřít v novém okně"
 
-#: data/ui/browser.ui:429 data/ui/viewer.ui:229
+#: data/ui/browser.ui:429 data/ui/viewer.ui:238
 msgid "Open _With…"
 msgstr "Otevřít _pomocí…"
 
@@ -426,105 +447,110 @@ msgstr "Otevřít složku"
 
 #: data/ui/browser.ui:440 data/ui/print-layout-dialog.ui:4
 #: data/ui/print-layout-dialog.ui:339 data/ui/print-layout-dialog.ui:393
-#: data/ui/viewer.ui:245 src/Ext/Print/PrintImages.vala:61
-#: src/Ext/Shortcuts/Shortcuts.vala:178 src/MainWindow.vala:428
+#: data/ui/viewer.ui:254 src/Ext/Print/PrintImages.vala:61
+#: src/Ext/Shortcuts/Shortcuts.vala:179 src/MainWindow.vala:428
 msgid "Print"
 msgstr "Tisk"
 
-#: data/ui/browser.ui:444 data/ui/viewer.ui:250 src/Ext/Shortcuts/Shortcuts.vala:183
-#: src/MainWindow.vala:333
+#: data/ui/browser.ui:444 data/ui/viewer.ui:259
+#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:333
 msgid "Set as Desktop Background"
 msgstr "Nastavit jako pozadí plochy"
 
 #. Translators: it's a verb, as in "Cut Files"
-#: data/ui/browser.ui:451 data/ui/browser.ui:596 src/Ext/Shortcuts/Shortcuts.vala:165
+#: data/ui/browser.ui:451 data/ui/browser.ui:596
+#: src/Ext/Shortcuts/Shortcuts.vala:166
 msgid "Cut"
 msgstr "Vyjmout"
 
 #. Translators: it's a verb, as in "Copy Files"
-#: data/ui/browser.ui:457 data/ui/browser.ui:602 data/ui/file-property-view.ui:32
-#: data/ui/viewer.ui:258 src/Ext/FileManager/FileManager.vala:65
-#: src/Ext/Shortcuts/Shortcuts.vala:166
+#: data/ui/browser.ui:457 data/ui/browser.ui:602
+#: data/ui/file-property-view.ui:32 data/ui/viewer.ui:267
+#: src/Ext/FileManager/FileManager.vala:65 src/Ext/Shortcuts/Shortcuts.vala:167
 msgid "Copy"
 msgstr "Kopírovat"
 
 #. Translators: it's a verb, as in "Paste Files"
 #: data/ui/browser.ui:463 data/ui/browser.ui:563 data/ui/browser.ui:607
-#: data/ui/browser.ui:656 data/ui/browser.ui:686 src/Ext/Shortcuts/Shortcuts.vala:167
+#: data/ui/browser.ui:656 data/ui/browser.ui:686
+#: src/Ext/Shortcuts/Shortcuts.vala:168
 msgid "Paste"
 msgstr "Vložit"
 
 #. Not real actions, used for documentation only.
-#: data/ui/browser.ui:468 data/ui/browser.ui:567 src/Ext/Shortcuts/Shortcuts.vala:292
+#: data/ui/browser.ui:468 data/ui/browser.ui:567
+#: src/Ext/Shortcuts/Shortcuts.vala:294
 msgid "Select All"
 msgstr "Vybrat vše"
 
-#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:274
+#: data/ui/browser.ui:474 data/ui/browser.ui:613 data/ui/viewer.ui:283
 msgid "Copy To…"
 msgstr "Kopírovat do…"
 
 #: data/ui/browser.ui:478 data/ui/browser.ui:617 data/ui/browser.ui:666
-#: data/ui/viewer.ui:278
+#: data/ui/viewer.ui:287
 msgid "Move To…"
 msgstr "Přesunout do…"
 
 #. Translators: it's a verb, as in "Rename Files"
 #: data/ui/browser.ui:483 data/ui/browser.ui:622 data/ui/browser.ui:662
-#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:283
-#: src/Browser.vala:2176 src/Browser.vala:2239 src/Ext/Shortcuts/Shortcuts.vala:170
-#: src/MainWindow.vala:383
+#: data/ui/rename-dialog.ui:4 data/ui/rename-dialog.ui:24 data/ui/viewer.ui:292
+#: src/Browser.vala:2136 src/Browser.vala:2199
+#: src/Ext/Shortcuts/Shortcuts.vala:171 src/MainWindow.vala:383
 msgid "Rename"
 msgstr "Přejmenovat"
 
 #. Translators: it's a verb, as in "Duplicate Files"
-#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:173
+#: data/ui/browser.ui:488 src/Ext/Shortcuts/Shortcuts.vala:174
 msgid "Duplicate"
 msgstr "Duplikovat"
 
-#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:288
-#: src/Ext/Shortcuts/Shortcuts.vala:175
+#: data/ui/browser.ui:496 data/ui/browser.ui:628 data/ui/viewer.ui:297
+#: src/Ext/Shortcuts/Shortcuts.vala:176
 msgid "Move to Trash"
 msgstr "Přesunout do koše"
 
 #: data/ui/browser.ui:500 data/ui/browser.ui:632 data/ui/browser.ui:672
-#: data/ui/filter-row.ui:63 data/ui/script-row.ui:40 data/ui/template-token-row.ui:219
-#: data/ui/viewer.ui:292
+#: data/ui/filter-row.ui:63 data/ui/script-row.ui:40
+#: data/ui/template-token-row.ui:219 data/ui/viewer.ui:301
 msgid "Delete"
 msgstr "Smazat"
 
-#: data/ui/browser.ui:507 data/ui/viewer.ui:299
+#: data/ui/browser.ui:507 data/ui/viewer.ui:308
 msgid "Add to Selection"
 msgstr "Přidat do výběru"
 
-#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:302
+#: data/ui/browser.ui:510 data/ui/selections-status.ui:12 data/ui/viewer.ui:311
 msgid "Selection 1"
 msgstr "Výběr 1"
 
-#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:308
+#: data/ui/browser.ui:516 data/ui/selections-status.ui:24 data/ui/viewer.ui:317
 msgid "Selection 2"
 msgstr "Výběr 2"
 
-#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:314
+#: data/ui/browser.ui:522 data/ui/selections-status.ui:36 data/ui/viewer.ui:323
 msgid "Selection 3"
 msgstr "Výběr 3"
 
-#: data/ui/browser.ui:529 data/ui/viewer.ui:321
+#: data/ui/browser.ui:529 data/ui/viewer.ui:330
 msgid "Add to Catalog…"
 msgstr "Přidat do katalogu…"
 
-#: data/ui/browser.ui:536 data/ui/viewer.ui:328
+#: data/ui/browser.ui:536 data/ui/viewer.ui:337
 msgid "Remove from Selection"
 msgstr "Odstranit z výběru"
 
-#: data/ui/browser.ui:541 data/ui/viewer.ui:333
+#: data/ui/browser.ui:541 data/ui/viewer.ui:342
 msgid "Remove from Catalog"
 msgstr "Odstranit z katalogu"
 
-#: data/ui/browser.ui:550 data/ui/browser.ui:583 src/Ext/Shortcuts/Shortcuts.vala:148
+#: data/ui/browser.ui:550 data/ui/browser.ui:583
+#: src/Ext/Shortcuts/Shortcuts.vala:149
 msgid "Open with File Manager"
 msgstr "Otevřít ve správci souborů"
 
-#: data/ui/browser.ui:555 data/ui/browser.ui:579 src/Ext/Shortcuts/Shortcuts.vala:149
+#: data/ui/browser.ui:555 data/ui/browser.ui:579
+#: src/Ext/Shortcuts/Shortcuts.vala:150
 msgid "Open in Terminal"
 msgstr "Otevřít v Terminálu"
 
@@ -546,15 +572,15 @@ msgstr "Nová knihovna"
 msgid "Catalog"
 msgstr "Katalog"
 
-#: data/ui/catalog-dialog.ui:23 data/ui/entry-dialog.ui:60
+#: data/ui/catalog-dialog.ui:23 data/ui/filename-dialog.ui:34
 #: data/ui/filter-editor-page.ui:14 data/ui/script-command-page.ui:14
-#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:236
-#: src/Ext/Image/ImageViewer.vala:292 src/Viewer.vala:161
+#: data/ui/script-editor-page.ui:14 src/Ext/Image/ImageViewer.vala:251
+#: src/Ext/Image/ImageViewer.vala:311 src/Viewer.vala:161
 msgid "_Save"
 msgstr "_Uložit"
 
 #: data/ui/catalog-dialog.ui:45 data/ui/importer-dialog.ui:91
-#: data/ui/metadata-dialog.ui:89 src/Application.vala:149
+#: data/ui/metadata-dialog.ui:89 src/Application.vala:150
 msgid "Date"
 msgstr "Datum"
 
@@ -569,17 +595,19 @@ msgstr "Barva"
 msgid "Position"
 msgstr "Pozice"
 
-#: data/ui/color-picker.ui:96 data/ui/crop.ui:25 data/ui/print-layout-dialog.ui:139
+#: data/ui/color-picker.ui:96 data/ui/crop.ui:25
+#: data/ui/print-layout-dialog.ui:139
 msgctxt "Position"
 msgid "Left"
 msgstr "Vlevo"
 
-#: data/ui/color-picker.ui:101 data/ui/crop.ui:30 data/ui/print-layout-dialog.ui:145
+#: data/ui/color-picker.ui:101 data/ui/crop.ui:30
+#: data/ui/print-layout-dialog.ui:145
 msgctxt "Position"
 msgid "Top"
 msgstr "Nahoru"
 
-#: data/ui/convert-dialog.ui:4 src/Application.vala:247 src/MainWindow.vala:413
+#: data/ui/convert-dialog.ui:4 src/Application.vala:245 src/MainWindow.vala:413
 msgid "Convert Format"
 msgstr "Převod formátu"
 
@@ -608,13 +636,13 @@ msgstr "Krok"
 msgid "Selection"
 msgstr "Výběr"
 
-#: data/ui/crop.ui:35 data/ui/print-layout-dialog.ui:151 data/ui/resize-dialog.ui:37
-#: data/ui/resize-image.ui:9
+#: data/ui/crop.ui:35 data/ui/print-layout-dialog.ui:151
+#: data/ui/resize-dialog.ui:37 data/ui/resize-image.ui:9
 msgid "Width"
 msgstr "Šířka"
 
-#: data/ui/crop.ui:40 data/ui/print-layout-dialog.ui:157 data/ui/resize-dialog.ui:50
-#: data/ui/resize-image.ui:14
+#: data/ui/crop.ui:40 data/ui/print-layout-dialog.ui:157
+#: data/ui/resize-dialog.ui:50 data/ui/resize-image.ui:14
 msgid "Height"
 msgstr "Výška"
 
@@ -633,8 +661,9 @@ msgstr "Vycentrovat"
 msgid "Options"
 msgstr "Volby"
 
-#: data/ui/device-dialog.ui:4 data/ui/device-dialog.ui:23 data/ui/device-dialog.ui:54
-#: data/ui/importer-dialog.ui:40 data/ui/importer-dialog.ui:59
+#: data/ui/device-dialog.ui:4 data/ui/device-dialog.ui:23
+#: data/ui/device-dialog.ui:54 data/ui/importer-dialog.ui:40
+#: data/ui/importer-dialog.ui:59
 msgid "Import"
 msgstr "Import"
 
@@ -646,7 +675,8 @@ msgstr "Zdroj"
 msgid "System Bookmarks"
 msgstr "Systémové záložky"
 
-#: data/ui/device-dialog.ui:74 data/ui/importer-dialog.ui:118 src/SelectionView.vala:33
+#: data/ui/device-dialog.ui:74 data/ui/importer-dialog.ui:118
+#: src/SelectionView.vala:33
 msgid "Files"
 msgstr "Soubory"
 
@@ -654,45 +684,45 @@ msgstr "Soubory"
 msgid "Delete imported files from source"
 msgstr "Smazat naimportované soubory z původního místa"
 
-#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:238
+#: data/ui/editor-palette.ui:38 data/ui/viewer.ui:247
 msgid "Save As…"
 msgstr "Uložit jako…"
 
-#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:244
+#: data/ui/editor-palette.ui:52 src/Ext/Shortcuts/Shortcuts.vala:246
 msgid "Undo"
 msgstr "Zpět"
 
-#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:245
+#: data/ui/editor-palette.ui:66 src/Ext/Shortcuts/Shortcuts.vala:247
 msgid "Redo"
 msgstr "Znovu"
 
 #: data/ui/editor-palette.ui:83 data/ui/editor-palette.ui:126
-#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:250
+#: src/Ext/Editor/AdjustColors.vala:144 src/Ext/Shortcuts/Shortcuts.vala:252
 msgid "Colors"
 msgstr "Barvy"
 
 #: data/ui/editor-palette.ui:93 src/Ext/Editor/AdjustContrast.vala:163
-#: src/Ext/Shortcuts/Shortcuts.vala:247
+#: src/Ext/Shortcuts/Shortcuts.vala:249
 msgid "Contrast"
 msgstr "Kontrast"
 
 #: data/ui/editor-palette.ui:115 src/Ext/Editor/AdjustSaturation.vala:116
-#: src/Ext/Shortcuts/Shortcuts.vala:249
+#: src/Ext/Shortcuts/Shortcuts.vala:251
 msgid "Saturation"
 msgstr "Sytost"
 
 #: data/ui/editor-palette.ui:137 src/Ext/Editor/Grayscale.vala:94
-#: src/Ext/Shortcuts/Shortcuts.vala:252
+#: src/Ext/Shortcuts/Shortcuts.vala:254
 msgid "Grayscale"
 msgstr "Stupně šedi"
 
 #: data/ui/editor-palette.ui:148 src/Ext/Editor/SharpenImage.vala:84
-#: src/Ext/Shortcuts/Shortcuts.vala:254
+#: src/Ext/Shortcuts/Shortcuts.vala:256
 msgid "Focus"
 msgstr "Zaostřit"
 
 #: data/ui/editor-palette.ui:159 src/Ext/Editor/SpecialEffects.vala:135
-#: src/Ext/Shortcuts/Shortcuts.vala:253
+#: src/Ext/Shortcuts/Shortcuts.vala:255
 msgid "Special Effects"
 msgstr "Speciální efekty"
 
@@ -701,47 +731,55 @@ msgid "Censor"
 msgstr "Cenzurovat"
 
 #: data/ui/editor-palette.ui:181 src/Ext/Editor/ColorPicker.vala:191
-#: src/Ext/Shortcuts/Shortcuts.vala:255
+#: src/Ext/Shortcuts/Shortcuts.vala:257
 msgid "Color Picker"
 msgstr "Barevná pipeta"
 
-#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:94
+#: data/ui/editor-palette.ui:196 data/ui/rename-dialog.ui:108
 msgid "Transform"
 msgstr "Transformovat"
 
 #: data/ui/editor-palette.ui:273 data/ui/resize-dialog.ui:4
-#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/Ext/Editor/ResizeImage.vala:160 src/Ext/Shortcuts/Shortcuts.vala:262
 msgid "Resize"
 msgstr "Změnit velikost"
 
-#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:146
-#: src/Ext/Shortcuts/Shortcuts.vala:251
+#: data/ui/editor-palette.ui:284 src/Ext/Editor/Crop.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:253
 msgid "Crop"
 msgstr "Oříznout"
 
 #: data/ui/editor-palette.ui:295 src/Ext/Editor/RotateImage.vala:123
-#: src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/Ext/Shortcuts/Shortcuts.vala:263
 msgid "Rotate"
 msgstr "Otočení"
 
-#: data/ui/editor.ui:37 data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:186
-#: src/Viewer.vala:470
+#: data/ui/editor.ui:37 data/ui/viewer.ui:69
+#: src/Ext/Shortcuts/Shortcuts.vala:187 src/Viewer.vala:473
 msgid "Fullscreen"
 msgstr "Celá obrazovka"
 
-#: data/ui/file-action-row.ui:36 data/ui/filter-row.ui:53 data/ui/script-row.ui:30
-#: data/ui/template-token-row.ui:225
+#: data/ui/file-action-row.ui:36 data/ui/filter-row.ui:53
+#: data/ui/script-row.ui:30 data/ui/template-token-row.ui:225
 msgid "Move to Top"
 msgstr "Přesunout nejvýše"
 
-#: data/ui/file-action-row.ui:40 data/ui/filter-row.ui:57 data/ui/script-row.ui:34
-#: data/ui/template-token-row.ui:229
+#: data/ui/file-action-row.ui:40 data/ui/filter-row.ui:57
+#: data/ui/script-row.ui:34 data/ui/template-token-row.ui:229
 msgid "Move to Bottom"
 msgstr "Přesunout nejníže"
 
 #: data/ui/file-property-view.ui:36
 msgid "Copy Raw Value"
 msgstr "Kopírovat nezpracovanou hodnotu"
+
+#: data/ui/filename-dialog.ui:61
+msgid "Automatic Filename"
+msgstr "Automatický název souboru"
+
+#: data/ui/filename-dialog.ui:78
+msgid "Select _File…"
+msgstr "Vybrat _soubor…"
 
 #: data/ui/filter-editor-page.ui:4
 msgid "Filter"
@@ -763,28 +801,24 @@ msgstr "Celková velikost"
 msgid "Selected By"
 msgstr "Vybráno podle"
 
-#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:117
+#: data/ui/filter-editor-page.ui:107 data/ui/rename-dialog.ui:131
 msgid "Direction"
 msgstr "Směr"
 
-#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:121
+#: data/ui/filter-editor-page.ui:111 data/ui/rename-dialog.ui:135
 msgid "Ascending"
 msgstr "Vzestupně"
 
-#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:122
+#: data/ui/filter-editor-page.ui:112 data/ui/rename-dialog.ui:136
 msgid "Descending"
 msgstr "Sestupně"
 
-#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:25
-#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:161
+#: data/ui/filters-dialog.ui:4 data/ui/filters-dialog.ui:23
+#: src/Ext/Shortcuts/Shortcut.vala:263 src/Ext/Shortcuts/Shortcuts.vala:162
 msgid "Filters"
 msgstr "Filtry"
 
-#: data/ui/filters-dialog.ui:15
-msgid "General Filter"
-msgstr "Hlavní filtr"
-
-#: data/ui/filters-dialog.ui:34 data/ui/scripts-dialog.ui:33
+#: data/ui/filters-dialog.ui:32 data/ui/scripts-dialog.ui:33
 #: data/ui/search-source-editor-group.ui:13 data/ui/template-page.ui:49
 #: data/ui/test-expr-editor-group.ui:13 src/Dialogs/FolderSelector.vala:95
 msgid "_Add"
@@ -804,7 +838,8 @@ msgid "_Save"
 msgstr "_Uložit"
 
 #: data/ui/general-preferences.ui:4 src/Ext/Exiv2/ExifMetadata.vala:5
-#: src/Ext/Preferences/PreferencesDialog.vala:5 src/Ext/Shortcuts/Shortcut.vala:258
+#: src/Ext/Preferences/PreferencesDialog.vala:5
+#: src/Ext/Shortcuts/Shortcut.vala:258
 msgid "General"
 msgstr "Obecné"
 
@@ -824,7 +859,7 @@ msgstr "Otevřít domovskou složku"
 msgid "Reuse the active window to open files"
 msgstr "Znovu použít aktivní okno k otevření souborů"
 
-#: data/ui/general-preferences.ui:64 src/Browser.vala:2526
+#: data/ui/general-preferences.ui:64 src/Browser.vala:2435
 msgid "Terminal"
 msgstr "Terminál"
 
@@ -848,107 +883,131 @@ msgstr "Histogram"
 msgid "Logarithmic"
 msgstr "Logaritmické"
 
-#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:218
+#: data/ui/image-viewer.ui:25 src/Ext/Shortcuts/Shortcuts.vala:219
 msgid "Zoom Out"
 msgstr "Oddálit"
 
-#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:217
+#: data/ui/image-viewer.ui:35 src/Ext/Shortcuts/Shortcuts.vala:218
 msgid "Zoom In"
 msgstr "Přiblížit"
 
-#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:229
+#: data/ui/image-viewer.ui:59 data/ui/image-viewer.ui:233
+#: data/ui/images-preferences.ui:30
 msgid "100%"
 msgstr "100%"
 
-#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:197
+#: data/ui/image-viewer.ui:69 data/ui/image-viewer.ui:201
+#: data/ui/images-preferences.ui:25
 msgid "Full Image"
 msgstr "Celý obrázek"
 
 #: data/ui/image-viewer.ui:104
+msgid "Keep Previous Zoom"
+msgstr "Zachovat předchozí přiblížení"
+
+#: data/ui/image-viewer.ui:108
 msgid "Apply Color Profile"
 msgstr "Použít profil barev"
 
-#: data/ui/image-viewer.ui:109
+#: data/ui/image-viewer.ui:113
 msgid "Transparency"
 msgstr "Průhlednost"
 
-#: data/ui/image-viewer.ui:111 data/ui/rotate-image.ui:136
+#: data/ui/image-viewer.ui:115 data/ui/rotate-image.ui:136
 msgid "Background"
 msgstr "Pozadí"
 
-#: data/ui/image-viewer.ui:116
+#: data/ui/image-viewer.ui:120
 msgid "Checkered"
 msgstr "šachovnice"
 
-#: data/ui/image-viewer.ui:121
+#: data/ui/image-viewer.ui:125
 msgid "White"
 msgstr "bílá"
 
-#: data/ui/image-viewer.ui:126
+#: data/ui/image-viewer.ui:130
 msgid "Black"
 msgstr "černá"
 
-#: data/ui/image-viewer.ui:167 src/Ext/Video/VideoViewer.vala:342
+#: data/ui/image-viewer.ui:171 src/Ext/Video/VideoViewer.vala:342
 msgid "Pause"
 msgstr "Pozastavit"
 
-#: data/ui/image-viewer.ui:174 data/ui/video-viewer.ui:294
-#: src/Ext/Shortcuts/Shortcuts.vala:277
+#: data/ui/image-viewer.ui:178 data/ui/video-viewer.ui:294
+#: src/Ext/Shortcuts/Shortcuts.vala:279
 msgid "Next Frame"
 msgstr "Další snímek"
 
-#: data/ui/image-viewer.ui:192 data/ui/slideshow-preferences.ui:33
+#: data/ui/image-viewer.ui:196 data/ui/images-preferences.ui:24
+#: data/ui/slideshow-preferences.ui:33
 msgid "Automatic"
 msgstr "Automatické"
 
-#: data/ui/image-viewer.ui:202 data/ui/video-viewer.ui:435
+#: data/ui/image-viewer.ui:206 data/ui/images-preferences.ui:26
+#: data/ui/video-viewer.ui:435
 msgid "Maximize Size"
 msgstr "Maximalizovat"
 
-#: data/ui/image-viewer.ui:207 src/Ext/Shortcuts/Shortcuts.vala:229
+#: data/ui/image-viewer.ui:211 data/ui/images-preferences.ui:27
+#: src/Ext/Shortcuts/Shortcuts.vala:230
 msgid "Fill Space"
 msgstr "Vyplnit prostor"
 
-#: data/ui/image-viewer.ui:212
+#: data/ui/image-viewer.ui:216 data/ui/images-preferences.ui:28
 msgid "Maximize Width"
 msgstr "Maximalizovat šířku"
 
-#: data/ui/image-viewer.ui:217
+#: data/ui/image-viewer.ui:221 data/ui/images-preferences.ui:29
 msgid "Maximize Height"
 msgstr "Maximalizovat výšku"
 
-#: data/ui/image-viewer.ui:224
+#: data/ui/image-viewer.ui:228
 msgid "50%"
 msgstr "50%"
 
-#: data/ui/image-viewer.ui:234
+#: data/ui/image-viewer.ui:238
 msgid "200%"
 msgstr "200%"
 
-#: data/ui/image-viewer.ui:239
+#: data/ui/image-viewer.ui:243
 msgid "300%"
 msgstr "300%"
 
+#. Images
 #: data/ui/images-preferences.ui:4 src/DefaultTests.vala:35
-#: src/Ext/Preferences/PreferencesDialog.vala:7 src/Ext/Print/PrintLayout.vala:92
-#: src/Ext/Tools/FileActions.vala:17
+#: src/Dialogs/ReadFilename.vala:238
+#: src/Ext/Preferences/PreferencesDialog.vala:7
+#: src/Ext/Print/PrintLayout.vala:92 src/Ext/Tools/FileActions.vala:17
 msgid "Images"
 msgstr "Obrázky"
 
-#: data/ui/images-preferences.ui:17 data/ui/videos-preferences.ui:17
+#: data/ui/images-preferences.ui:17
+msgid "Default Zoom"
+msgstr "Výchozí přiblížení"
+
+#: data/ui/images-preferences.ui:18
+msgid "Zoom to use after changing image."
+msgstr "Použité přiblížení po změně obrázku."
+
+#: data/ui/images-preferences.ui:23
+msgctxt "Zoom"
+msgid "Keep Previous"
+msgstr "Zachovat předchozí"
+
+#: data/ui/images-preferences.ui:38 data/ui/videos-preferences.ui:17
 msgid "Scroll Action"
 msgstr "Akce posunutí"
 
-#: data/ui/images-preferences.ui:22
+#: data/ui/images-preferences.ui:43
 msgid "Change Zoom"
 msgstr "Změnit přiblížení"
 
-#: data/ui/images-preferences.ui:23 data/ui/videos-preferences.ui:24
+#: data/ui/images-preferences.ui:44 data/ui/videos-preferences.ui:24
 msgid "Change File"
 msgstr "Změnit soubor"
 
 #: data/ui/importer-dialog.ui:4 data/ui/importer-dialog.ui:24
-#: src/Ext/Shortcuts/Shortcuts.vala:184 src/MainWindow.vala:452
+#: src/Ext/Shortcuts/Shortcuts.vala:185 src/MainWindow.vala:452
 msgid "Import Files"
 msgstr "Importovat soubory"
 
@@ -973,8 +1032,8 @@ msgctxt "Date"
 msgid "Original"
 msgstr "Původní"
 
-#: data/ui/importer-dialog.ui:127 src/Application.vala:109 src/Application.vala:130
-#: src/SelectionView.vala:41
+#: data/ui/importer-dialog.ui:127 src/Application.vala:109
+#: src/Application.vala:130 src/SelectionView.vala:41
 msgid "Bytes"
 msgstr "Bajtů"
 
@@ -1016,7 +1075,7 @@ msgstr "Pomalu"
 msgid "Save only cha_nged fields"
 msgstr "Uložit pouze změ_něná pole"
 
-#: data/ui/metadata-dialog.ui:46 src/Application.vala:147
+#: data/ui/metadata-dialog.ui:46 src/Application.vala:148
 msgid "Comment"
 msgstr "Komentář"
 
@@ -1026,12 +1085,13 @@ msgid "Metadata"
 msgstr "Metadata"
 
 #: data/ui/metadata-dialog.ui:73 data/ui/template-token-row.ui:174
-#: src/Application.vala:146 src/DefaultTests.vala:172
+#: src/Application.vala:147 src/DefaultTests.vala:172
 #: src/Ext/Template/TemplateTokenRow.vala:215
 msgid "Title"
 msgstr "Název"
 
-#: data/ui/metadata-dialog.ui:81 src/Application.vala:148 src/DefaultTests.vala:222
+#: data/ui/metadata-dialog.ui:81 src/Application.vala:149
+#: src/DefaultTests.vala:222
 msgid "Place"
 msgstr "Umístění"
 
@@ -1039,7 +1099,8 @@ msgstr "Umístění"
 msgid "Time of Day"
 msgstr "Denní doba"
 
-#: data/ui/metadata-dialog.ui:99 src/Application.vala:151 src/DefaultTests.vala:196
+#: data/ui/metadata-dialog.ui:99 src/Application.vala:152
+#: src/DefaultTests.vala:196
 msgid "Rating"
 msgstr "Hodnocení"
 
@@ -1048,7 +1109,7 @@ msgstr "Hodnocení"
 msgid "IPTC"
 msgstr "IPTC"
 
-#: data/ui/metadata-dialog.ui:115 src/Application.vala:153
+#: data/ui/metadata-dialog.ui:115 src/Application.vala:154
 msgid "Copyright"
 msgstr "Copyright"
 
@@ -1200,47 +1261,47 @@ msgstr "Zrušit vše"
 msgid "search property"
 msgstr "hledat vlastnost"
 
-#: data/ui/rename-dialog.ui:50 data/ui/rename-dialog.ui:60
+#: data/ui/rename-dialog.ui:34
+msgctxt "Verb"
+msgid "_Rename"
+msgstr "_Přejmenovat"
+
+#: data/ui/rename-dialog.ui:62 data/ui/rename-dialog.ui:74
 #: src/Ext/Rename/RenameTemplatePage.vala:3
 msgid "Template"
 msgstr "Šablona"
 
-#: data/ui/rename-dialog.ui:80
+#: data/ui/rename-dialog.ui:94
 msgid "First Index"
 msgstr "První index"
 
-#: data/ui/rename-dialog.ui:98 src/Ext/Editor/GridGroup.vala:26
+#: data/ui/rename-dialog.ui:112 src/Ext/Editor/GridGroup.vala:36
 msgid "None"
 msgstr "nic"
 
-#: data/ui/rename-dialog.ui:99
+#: data/ui/rename-dialog.ui:113
 msgid "Lowercase"
 msgstr "Malá písmena"
 
-#: data/ui/rename-dialog.ui:100
+#: data/ui/rename-dialog.ui:114
 msgid "Uppercase"
 msgstr "Velká písmena"
 
-#: data/ui/rename-dialog.ui:112
+#: data/ui/rename-dialog.ui:126
 msgid "Sort"
 msgstr "Řadit"
 
-#: data/ui/rename-dialog.ui:152 src/Ext/Filters/TestDate.vala:109
+#: data/ui/rename-dialog.ui:159 src/Ext/Filters/TestDate.vala:109
 msgid "Before"
 msgstr "Před"
 
-#: data/ui/rename-dialog.ui:162 src/Ext/Filters/TestDate.vala:110
+#: data/ui/rename-dialog.ui:169 src/Ext/Filters/TestDate.vala:110
 msgid "After"
 msgstr "Za"
 
-#: data/ui/rename-dialog.ui:196
+#: data/ui/rename-dialog.ui:201
 msgid "Edit Template"
 msgstr "Úprava šablony"
-
-#: data/ui/rename-dialog.ui:212
-msgctxt "Verb"
-msgid "_Rename"
-msgstr "_Přejmenovat"
 
 #. Translators: pixels as length unit
 #: data/ui/resize-dialog.ui:69 data/ui/resize-image.ui:43
@@ -1269,7 +1330,7 @@ msgid "Preserve Aspect Ratio"
 msgstr "Zachovat poměr stran"
 
 #. Translators: width and height of images or videos.
-#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:141
+#: data/ui/resize-image.ui:6 src/Application.vala:111 src/Application.vala:142
 msgid "Pixels"
 msgstr "Pixelů"
 
@@ -1289,7 +1350,8 @@ msgstr "Vysoká kvalita"
 msgid "Angle"
 msgstr "Úhel"
 
-#: data/ui/rotate-image.ui:55 data/ui/rotate-image.ui:159 data/ui/rotate-image.ui:209
+#: data/ui/rotate-image.ui:55 data/ui/rotate-image.ui:159
+#: data/ui/rotate-image.ui:209
 msgid "Align"
 msgstr "Vyrovnat"
 
@@ -1315,7 +1377,7 @@ msgstr "Nakreslete v obrázku čáru, vůči které jej chcete vyrovnat."
 
 #. stdout.printf ("> %s (pos: %u)\n", file_data.get_display_name (), file_data.get_position ());
 #. Translators: section for the file saving options in the preferences dialog.
-#: data/ui/savers-preferences.ui:4 src/Browser.vala:2466
+#: data/ui/savers-preferences.ui:4 src/Browser.vala:2395
 #: src/Ext/Preferences/PreferencesDialog.vala:10
 msgid "Saving"
 msgstr "Ukládání"
@@ -1324,7 +1386,8 @@ msgstr "Ukládání"
 msgid "Store metadata inside files if possible"
 msgstr "Pokud je to možné, uchovávat metadata v souborech"
 
-#: data/ui/savers-preferences.ui:23 src/Ext/Preferences/FormatPreferencesDialog.vala:48
+#: data/ui/savers-preferences.ui:23
+#: src/Ext/Preferences/FormatPreferencesDialog.vala:48
 msgid "Show the options before saving"
 msgstr "Zobrazit možnosti před uložením"
 
@@ -1354,27 +1417,28 @@ msgstr "Spustit pro každý soubor"
 msgid "Wait for the command to finish"
 msgstr "Čekat na dokončení příkazu"
 
-#: data/ui/script-parameters-dialog.ui:85 src/Ext/FileManager/OverwriteDialog.vala:133
+#: data/ui/script-parameters-dialog.ui:28
+#: src/Ext/FileManager/OverwriteDialog.vala:133
 #: src/Ext/FileManager/OverwriteDialog.vala:169
 msgid "_Skip"
 msgstr "Pře_skočit"
 
-#: data/ui/script-parameters-dialog.ui:92
+#: data/ui/script-parameters-dialog.ui:38
 msgid "_Run"
 msgstr "S_pustit"
 
 #: data/ui/scripts-dialog.ui:24 src/Ext/Shortcuts/Shortcut.vala:264
-#: src/Ext/Shortcuts/Shortcuts.vala:180 src/Ext/Tools/FileActions.vala:20
+#: src/Ext/Shortcuts/Shortcuts.vala:181 src/Ext/Tools/FileActions.vala:20
 msgid "Scripts"
 msgstr "Skripty"
 
 #. Translators: noun (not verb)
-#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:104
+#: data/ui/search-dialog.ui:4 src/Ext/Catalogs/CatalogEditor.vala:106
 msgctxt "Noun"
 msgid "Search"
 msgstr "Hledání"
 
-#: data/ui/search-dialog.ui:38
+#: data/ui/search-dialog.ui:17
 msgctxt "Verb"
 msgid "_Search"
 msgstr "_Hledat"
@@ -1383,7 +1447,7 @@ msgstr "_Hledat"
 msgid "Include Sub-Folders"
 msgstr "Včetně podsložek"
 
-#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:174
+#: data/ui/search-source-row.ui:40 src/Ext/Shortcuts/Shortcuts.vala:175
 msgid "Remove"
 msgstr "Odebrat"
 
@@ -1412,12 +1476,13 @@ msgstr "Zmáčkněte kombinaci kláves, kterou chcete jako zkratku."
 msgid "Press Esc to cancel"
 msgstr "Zmáčknutím Esc se vrátíte"
 
-#: data/ui/shortcut-row.ui:52 src/Browser.vala:2276
+#: data/ui/shortcut-row.ui:52 src/Browser.vala:2236
 #: src/Ext/FileManager/FileManager.vala:24
 msgid "_Delete"
 msgstr "_Smazat"
 
-#: data/ui/shortcuts-preferences.ui:4 src/Ext/Preferences/PreferencesDialog.vala:13
+#: data/ui/shortcuts-preferences.ui:4
+#: src/Ext/Preferences/PreferencesDialog.vala:13
 msgid "Shortcuts"
 msgstr "Klávesové zkratky"
 
@@ -1433,7 +1498,7 @@ msgstr "Opakovat"
 msgid "Delay in seconds"
 msgstr "Zpoždění v sekundách"
 
-#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:151
+#: data/ui/sort-files-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
 msgid "Sort Files"
 msgstr "Seřadit soubory"
 
@@ -1441,7 +1506,7 @@ msgstr "Seřadit soubory"
 msgid "Reverse Order"
 msgstr "Obrácené pořadí"
 
-#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:152
+#: data/ui/sort-folders-dialog.ui:4 src/Ext/Shortcuts/Shortcuts.vala:153
 msgid "Sort Folders"
 msgstr "Seřadit složky"
 
@@ -1506,6 +1571,21 @@ msgstr "Chcete-li filtrovat, přidejte pravidlo."
 #: data/ui/text-viewer-dialog.ui:4 src/Ext/Scripts/Script.vala:106
 msgid "Details"
 msgstr "Podrobnosti"
+
+#: data/ui/tiff-preferences.ui:12
+msgctxt "Compression"
+msgid "Disabled"
+msgstr "Vypnuto"
+
+#: data/ui/tiff-preferences.ui:13
+msgctxt "Compression"
+msgid "Lossless"
+msgstr "Bezeztrátová"
+
+#: data/ui/tiff-preferences.ui:14
+msgctxt "Compression"
+msgid "JPEG"
+msgstr "JPEG"
 
 #: data/ui/tiff-preferences.ui:22
 msgid "Horizontal Resolution"
@@ -1625,6 +1705,10 @@ msgstr "Pořídit snímek obrazovky"
 msgid "Playback Speed"
 msgstr "Rychlost přehrávání"
 
+#: data/ui/video-viewer.ui:399 src/Ext/Shortcuts/Shortcuts.vala:278
+msgid "Normal Speed"
+msgstr "Běžná rychlost"
+
 #: data/ui/videos-preferences.ui:4 src/DefaultTests.vala:47
 #: src/Ext/Preferences/PreferencesDialog.vala:8
 msgid "Videos"
@@ -1646,43 +1730,40 @@ msgstr "Respektovat orientaci"
 msgid "Screenshots"
 msgstr "Snímky obrazovky"
 
-#: data/ui/viewer-menu.ui:14 src/Ext/Shortcuts/Shortcuts.vala:179
-msgid "Open Clipboard"
-msgstr "Otevřít schránku"
-
-#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:208
-#: src/Ext/Shortcuts/Shortcuts.vala:269
+#: data/ui/viewer-status.ui:45 src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:271
 msgid "Previous File"
 msgstr "Předchozí soubor"
 
-#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:207
-#: src/Ext/Shortcuts/Shortcuts.vala:268
+#: data/ui/viewer-status.ui:55 src/Ext/Shortcuts/Shortcuts.vala:208
+#: src/Ext/Shortcuts/Shortcuts.vala:270
 msgid "Next File"
 msgstr "Následující soubor"
 
-#: data/ui/viewer.ui:44 src/Ext/Shortcuts/Shortcuts.vala:214
+#: data/ui/viewer.ui:53 src/Ext/Shortcuts/Shortcuts.vala:215
 msgid "View Thumbnails"
 msgstr "Zobrazit náhledy"
 
-#: data/ui/viewer.ui:51 src/Ext/Shortcuts/Shortcuts.vala:215
+#: data/ui/viewer.ui:60 src/Ext/Shortcuts/Shortcuts.vala:216
 msgid "Adapt Window to Content"
 msgstr "Přizpůsobit okno obsahu"
 
-#: data/ui/viewer.ui:81 src/FilePropertyView.vala:216
+#: data/ui/viewer.ui:90 src/FilePropertyView.vala:216
 msgid "Properties"
 msgstr "Vlastnosti"
 
-#: data/ui/viewer.ui:262
+#: data/ui/viewer.ui:271
 msgid "Copy Image"
 msgstr "Kopírovat obrázek"
 
-#: data/ui/viewer.ui:267 src/Ext/Shortcuts/Shortcuts.vala:288
+#: data/ui/viewer.ui:276 src/Ext/Shortcuts/Shortcuts.vala:290
 msgid "Copy Frame"
 msgstr "Kopírovat snímek"
 
 #. Translators: the file modification time.
 #: src/Application.vala:106 src/Application.vala:132 src/DefaultTests.vala:148
-#: src/Ext/Filters/FilterEditorPage.vala:127 src/Ext/Rename/RenameTemplatePage.vala:13
+#: src/Ext/Filters/FilterEditorPage.vala:127
+#: src/Ext/Rename/RenameTemplatePage.vala:13
 msgctxt "Time"
 msgid "Modified"
 msgstr "Změněno"
@@ -1721,113 +1802,116 @@ msgstr "Typ"
 msgid "Folder"
 msgstr "Složka"
 
-#: src/Application.vala:142
+#: src/Application.vala:143
 msgid "Duration"
 msgstr "Doba"
 
-#: src/Application.vala:143
+#: src/Application.vala:144
 msgid "Color Profile"
 msgstr "Profil barev"
 
-#: src/Application.vala:144
+#: src/Application.vala:145
 msgid "Frames"
 msgstr "Snímky"
 
-#: src/Application.vala:150 src/TagEntry.vala:73
+#: src/Application.vala:151 src/TagEntry.vala:73
 msgid "Tags"
 msgstr "Štítky"
 
-#: src/Application.vala:154
+#: src/Application.vala:155
 msgid "Author"
 msgstr "Autor"
 
-#: src/Application.vala:155
+#: src/Application.vala:156
 msgid "Coordinates"
 msgstr "Souřadnice"
 
-#: src/Application.vala:157
+#: src/Application.vala:158
 msgid "Camera Model"
 msgstr "Model fotoaparátu"
 
-#: src/Application.vala:158 src/lib/exiv2-utils.cpp:686
+#: src/Application.vala:159 src/lib/exiv2-utils.cpp:686
 msgid "Exposure"
 msgstr "Expozice"
 
-#: src/Application.vala:159
+#: src/Application.vala:160
 msgid "Aperture"
 msgstr "Clona"
 
-#: src/Application.vala:160
+#: src/Application.vala:161
 msgid "ISO Speed"
 msgstr "Citlivost ISO"
 
-#: src/Application.vala:161
+#: src/Application.vala:162
 msgid "Exposure Time"
 msgstr "Expoziční čas"
 
-#: src/Application.vala:162
+#: src/Application.vala:163
 msgid "Shutter Speed"
 msgstr "Rychlost závěrky"
 
-#: src/Application.vala:163
+#: src/Application.vala:164
 msgid "Focal Length"
 msgstr "Ohnisková vzdálenost"
 
-#: src/Application.vala:164
+#: src/Application.vala:165
 msgid "Flash"
 msgstr "Blesk"
 
-#: src/Application.vala:245 src/Ext/Image/ImageViewer.vala:484
-#: src/Ext/Image/ImageViewer.vala:497 src/Ext/Shortcuts/Shortcuts.vala:258
-#: src/MainWindow.vala:829
+#: src/Application.vala:243 src/Ext/Image/ImageViewer.vala:503
+#: src/Ext/Image/ImageViewer.vala:516 src/Ext/Shortcuts/Shortcuts.vala:260
+#: src/MainWindow.vala:939
 msgid "Rotate Right"
 msgstr "Otočit doprava"
 
-#: src/Application.vala:246 src/Ext/Shortcuts/Shortcuts.vala:259 src/MainWindow.vala:817
+#: src/Application.vala:244 src/Ext/Shortcuts/Shortcuts.vala:261
+#: src/MainWindow.vala:927
 msgid "Rotate Left"
 msgstr "Otočit doleva"
 
-#: src/Application.vala:248 src/MainWindow.vala:398
+#: src/Application.vala:246 src/MainWindow.vala:398
 msgid "Resize Images"
 msgstr "Změnit velikost obrázků"
 
-#: src/Application.vala:249 src/MainWindow.vala:865
+#: src/Application.vala:247 src/MainWindow.vala:975
 msgid "Clear Metadata"
 msgstr "Vymazat metadata"
 
-#: src/Application.vala:250 src/MainWindow.vala:841
+#: src/Application.vala:248 src/MainWindow.vala:951
 msgid "Rotate Physically"
 msgstr "Fyzicky otočit"
 
-#: src/Application.vala:252
+#: src/Application.vala:250
 msgid "Reset EXIF Orientation"
 msgstr "Vynulovat údaj EXIF o orientaci"
 
-#: src/Application.vala:254 src/MainWindow.vala:877
+#: src/Application.vala:252 src/MainWindow.vala:987
 msgid "Update Thumbnail"
 msgstr "Aktualizovat náhled"
 
-#: src/Application.vala:417 src/DefaultTests.vala:23
+#. All Files
+#: src/Application.vala:415 src/DefaultTests.vala:23
+#: src/Dialogs/ReadFilename.vala:246
 msgid "All Files"
 msgstr "Všechny soubory"
 
-#: src/Application.vala:634
+#: src/Application.vala:641
 msgid "Show the application version"
 msgstr "Zobrazit verzi aplikace"
 
-#: src/Application.vala:643
+#: src/Application.vala:650
 msgid "Open a new window"
 msgstr "Otevřít nové okno"
 
-#: src/Application.vala:662
+#: src/Application.vala:669
 msgid "[FILE…] [DIRECTORY…]"
 msgstr "[SOUBOR…] [SLOŽKA…]"
 
-#: src/Application.vala:666
+#: src/Application.vala:673
 msgid "— Image Browser and Viewer"
 msgstr "– prohlížeč obrázků"
 
-#: src/Application.vala:729
+#: src/Application.vala:736
 msgid "translator-credits"
 msgstr ""
 "Michal Bukovjan <bukm@centrum.cz>\n"
@@ -1840,107 +1924,100 @@ msgstr ""
 msgid "Path"
 msgstr "Cesta"
 
-#: src/Browser.vala:353
+#: src/Browser.vala:361
 msgid "Drag Files"
 msgstr "Přetáhněte soubory"
 
-#: src/Browser.vala:508
+#: src/Browser.vala:516
 msgid "No Matches"
 msgstr "Žádná shoda"
 
-#: src/Browser.vala:516
+#: src/Browser.vala:524
 msgid "No Files Found"
 msgstr "Nenalezeny žádné soubory"
 
-#: src/Browser.vala:520
+#: src/Browser.vala:528
 msgid "Empty Catalog"
 msgstr "Prázdný katalog"
 
-#: src/Browser.vala:524
+#: src/Browser.vala:532
 msgid "Empty Selection"
 msgstr "Prázdný výběr"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:531
+#: src/Browser.vala:539
 #, c-format
 msgid "Use %s to add files to selection %u"
 msgstr "Použijte %s pro přidání souborů do výběru %u"
 
 #. Translators: %s is replaced by a keyword shortcut, %u is a number (1 2 or 3).
-#: src/Browser.vala:540
+#: src/Browser.vala:548
 #, c-format
 msgid "Use %s to view selection %u"
 msgstr "Použijte %s pro zobrazení výběru %u"
 
-#: src/Browser.vala:553
+#: src/Browser.vala:561
 msgid "Empty Folder"
 msgstr "Prázdná složka"
 
-#: src/Browser.vala:591
+#: src/Browser.vala:599
 msgid "_Add To Bookmarks"
 msgstr "Přid_at do záložek"
 
-#: src/Browser.vala:595
+#: src/Browser.vala:603
 msgid "_Edit Bookmarks…"
 msgstr "_Upravit záložky…"
 
 #. Show a message on the browser.
-#: src/Browser.vala:929 src/Ext/Import/ImportFiles.vala:63
+#: src/Browser.vala:937 src/Ext/Import/ImportFiles.vala:63
 #: src/Ext/Search/UpdateSearch.vala:34
 msgid "Searching Files"
 msgstr "Hledají se soubory"
 
-#: src/Browser.vala:956 src/Browser.vala:983 src/Browser.vala:1766 src/Browser.vala:2002
+#: src/Browser.vala:964 src/Browser.vala:991 src/Browser.vala:1738
+#: src/Browser.vala:1975
 #, c-format
 msgid "Updating %s"
 msgstr "Aktualizuje se %s"
 
-#: src/Browser.vala:1054 src/Browser.vala:1231
+#: src/Browser.vala:1152 src/MainWindow.vala:1029
 msgid "Pasting Files"
 msgstr "Vkládají se soubory"
 
-#: src/Browser.vala:1072 src/Browser.vala:2112
-msgid "Cannot move files here"
-msgstr "Nelze sem přesunout soubory"
-
-#: src/Browser.vala:1079
-msgid "Duplicating Files"
-msgstr "Duplikují se soubory"
-
-#: src/Browser.vala:1594 src/Browser.vala:1598 src/Browser.vala:2487
-#: src/Browser.vala:2497 src/MainWindow.vala:257 src/MainWindow.vala:329
-#: src/MainWindow.vala:692 src/MainWindow.vala:705 src/MainWindow.vala:813
-#: src/MainWindow.vala:825 src/MainWindow.vala:837 src/MainWindow.vala:849
-#: src/MainWindow.vala:861 src/MainWindow.vala:873 src/MainWindow.vala:885
-#: src/MainWindow.vala:896 src/MainWindow.vala:934 src/MainWindow.vala:945
-#: src/MainWindow.vala:956 src/MainWindow.vala:967
+#: src/Browser.vala:1566 src/Browser.vala:1570 src/MainWindow.vala:257
+#: src/MainWindow.vala:329 src/MainWindow.vala:695 src/MainWindow.vala:705
+#: src/MainWindow.vala:777 src/MainWindow.vala:790 src/MainWindow.vala:923
+#: src/MainWindow.vala:935 src/MainWindow.vala:947 src/MainWindow.vala:959
+#: src/MainWindow.vala:971 src/MainWindow.vala:983 src/MainWindow.vala:995
+#: src/MainWindow.vala:1006 src/MainWindow.vala:1068 src/MainWindow.vala:1079
+#: src/MainWindow.vala:1090 src/MainWindow.vala:1101 src/MainWindow.vala:1159
 msgid "No files selected"
 msgstr "Nevybrány žádné soubory"
 
 #. Note: changed_files are in folder_tree.current_children as well.
 #. Get the etag as well to avoid to reload an image saved by the editor.
-#: src/Browser.vala:1804
+#: src/Browser.vala:1776
 msgid "Updating Files"
 msgstr "Aktualizují se soubory"
 
-#: src/Browser.vala:2068
+#: src/Browser.vala:2045
 msgid "Adding Files"
 msgstr "Přidávají se soubory"
 
-#: src/Browser.vala:2068 src/MainWindow.vala:613
+#: src/Browser.vala:2045 src/MainWindow.vala:644
 msgid "Moving Files"
 msgstr "Přesouvají se soubory"
 
-#: src/Browser.vala:2156
+#: src/Browser.vala:2116
 msgid "New Folder"
 msgstr "Nová složka"
 
-#: src/Browser.vala:2156 src/Ext/Catalogs/NewCatalogDialog.vala:3
+#: src/Browser.vala:2116 src/Ext/Catalogs/NewCatalogDialog.vala:3
 #: src/Ext/Catalogs/NewCatalogDialog.vala:13
 msgid "_Create"
 msgstr "V_ytvořit"
 
-#: src/Browser.vala:2239 src/Ext/FileManager/OverwriteDialog.vala:94
+#: src/Browser.vala:2199 src/Ext/FileManager/OverwriteDialog.vala:94
 #: src/Ext/FileManager/OverwriteDialog.vala:127
 #: src/Ext/FileManager/OverwriteDialog.vala:135
 #: src/Ext/FileManager/OverwriteDialog.vala:149
@@ -1950,20 +2027,20 @@ msgid "_Rename"
 msgstr "_Přejmenovat"
 
 #. Ask confirmation
-#: src/Browser.vala:2270 src/Ext/FileManager/FileManager.vala:8
+#: src/Browser.vala:2230 src/Ext/FileManager/FileManager.vala:8
 msgid "Delete Permanently?"
 msgstr "Trvale smazat?"
 
-#: src/Browser.vala:2272 src/Ext/FileManager/FileManager.vala:12
+#: src/Browser.vala:2232 src/Ext/FileManager/FileManager.vala:12
 #, c-format
 msgid "This action is not reversable. Do you want to delete <i>%s</i>?"
 msgstr "Tuto akci nelze vrátit. Chcete smazat <i>%s</i>?"
 
-#: src/Browser.vala:2307
+#: src/Browser.vala:2267
 msgid "Source and destination are the same"
 msgstr "Zdroj a cíl jsou stejné"
 
-#: src/Browser.vala:2340 src/Ext/Image/ImageViewer.vala:645
+#: src/Browser.vala:2300 src/Ext/Image/ImageViewer.vala:684
 #: src/Ext/Video/VideoViewer.vala:676 src/Ext/Video/VideoViewer.vala:769
 #: src/FilePropertyView.vala:125
 msgid "Open"
@@ -2007,35 +2084,23 @@ msgstr "Žádná aplikace není zaregistrována pro tento typ souboru"
 msgid "_Move"
 msgstr "_Přesunout"
 
-#: src/Dialogs/FolderSelector.vala:143
+#: src/Dialogs/FolderSelector.vala:147
 msgid "No file selected"
 msgstr "Není vybrán žádný soubor"
 
 #. Cannot copy to libraries.
-#: src/Dialogs/FolderSelector.vala:148 src/Ext/Bookmarks/BookmarksDialog.vala:67
+#: src/Dialogs/FolderSelector.vala:152
+#: src/Ext/Bookmarks/BookmarksDialog.vala:67
 msgid "Invalid location"
 msgstr "Neplatný cíl"
 
-#: src/Dialogs/ReadFilename.vala:17
-msgid "Automatic Filename"
-msgstr "Automatický název souboru"
-
-#: src/Dialogs/ReadFilename.vala:27
-msgid "Enter a file extension"
-msgstr "Zadejte příponu souboru"
-
-#: src/Dialogs/ReadFilename.vala:31 src/Ext/Tools/Internal/ImageRotation.vala:112
-#: src/ImageSaver.vala:66 src/ImageSaver.vala:71
-msgid "Cannot save this kind of files"
-msgstr "Tento typ souborů nelze uložit"
-
-#: src/Dialogs/ReadFilename.vala:37
-msgid "Name already used"
-msgstr "Název je již použit"
-
-#: src/Dialogs/ReadText.vala:125
+#: src/Dialogs/ReadFilename.vala:185
 msgid "Enter a value"
 msgstr "Zadejte hodnotu"
+
+#: src/Dialogs/ReadFilename.vala:211
+msgid "Name already used"
+msgstr "Název je již použit"
 
 #: src/Ext/Bookmarks/Bookmarks.vala:10
 msgid "Locations"
@@ -2045,9 +2110,12 @@ msgstr "Umístění"
 msgid "Location already saved"
 msgstr "Umístění je již uloženo"
 
-#: src/Ext/Bookmarks/BookmarksDialog.vala:5 src/Ext/Filters/FiltersDialog.vala:30
-#: src/Ext/Filters/TestExprEditorGroup.vala:25 src/Ext/Scripts/ScriptsDialog.vala:8
-#: src/Ext/Search/SearchSourceEditorGroup.vala:8 src/Ext/Template/TemplatePage.vala:172
+#: src/Ext/Bookmarks/BookmarksDialog.vala:5
+#: src/Ext/Filters/FiltersDialog.vala:11
+#: src/Ext/Filters/TestExprEditorGroup.vala:25
+#: src/Ext/Scripts/ScriptsDialog.vala:8
+#: src/Ext/Search/SearchSourceEditorGroup.vala:8
+#: src/Ext/Template/TemplatePage.vala:172
 msgid "Empty"
 msgstr "Prázdné"
 
@@ -2101,7 +2169,8 @@ msgid "Gamma"
 msgstr "Gama"
 
 #. Translators: filter that adjust the color curves.
-#: src/Ext/Editor/AdjustBrightness.vala:12 src/Ext/Editor/AdjustContrast.vala:12
+#: src/Ext/Editor/AdjustBrightness.vala:12
+#: src/Ext/Editor/AdjustContrast.vala:12
 msgid "Curves"
 msgstr "Křivky"
 
@@ -2115,40 +2184,46 @@ msgstr "Rovnováha"
 msgid "Equalize"
 msgstr "Vyrovnat"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:41 src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:31
+#: src/Ext/Editor/AspectRatioGroup.vala:32
 msgctxt "Aspect Ratio"
 msgid "Disabled"
 msgstr "Vypnuto"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:52 src/Ext/Editor/AspectRatioGroup.vala:54
+#: src/Ext/Editor/AspectRatioGroup.vala:42
+#: src/Ext/Editor/AspectRatioGroup.vala:44
 msgctxt "Aspect Ratio"
 msgid "Screen"
 msgstr "Obrazovka"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:59 src/Ext/Editor/AspectRatioGroup.vala:60
+#: src/Ext/Editor/AspectRatioGroup.vala:49
+#: src/Ext/Editor/AspectRatioGroup.vala:50
 msgctxt "Aspect Ratio"
 msgid "Image"
 msgstr "Obrázek"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:65 src/Ext/Editor/AspectRatioGroup.vala:66
+#: src/Ext/Editor/AspectRatioGroup.vala:55
+#: src/Ext/Editor/AspectRatioGroup.vala:56
 #: src/Ext/Filters/TestAspectRatio.vala:169
 msgctxt "Aspect Ratio"
 msgid "Square"
 msgstr "Čtverec"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:79 src/Ext/Editor/AspectRatioGroup.vala:81
+#: src/Ext/Editor/AspectRatioGroup.vala:70
+#: src/Ext/Editor/AspectRatioGroup.vala:72
 #: src/Ext/Filters/TestAspectRatio.vala:180
 msgctxt "Aspect Ratio"
 msgid "A4"
 msgstr "A4"
 
 #. Translators: choose another value
-#: src/Ext/Editor/AspectRatioGroup.vala:83 src/Ext/Filters/TestAspectRatio.vala:89
+#: src/Ext/Editor/AspectRatioGroup.vala:75
+#: src/Ext/Filters/TestAspectRatio.vala:89
 #: src/Ext/Template/TemplateTokenRow.vala:57
 msgid "Other…"
 msgstr "Jiné…"
 
-#: src/Ext/Editor/AspectRatioGroup.vala:193
+#: src/Ext/Editor/AspectRatioGroup.vala:278
 #, c-format
 msgid "%s (Rotated)"
 msgstr "%s (otočeno)"
@@ -2163,19 +2238,19 @@ msgstr "Mozaika"
 msgid "Blur"
 msgstr "Rozostření"
 
-#: src/Ext/Editor/GridGroup.vala:27
+#: src/Ext/Editor/GridGroup.vala:37
 msgid "Rule of Thirds"
 msgstr "Pravidlo třetin"
 
-#: src/Ext/Editor/GridGroup.vala:28
+#: src/Ext/Editor/GridGroup.vala:38
 msgid "Golden Ratio"
 msgstr "Zlatý řez"
 
-#: src/Ext/Editor/GridGroup.vala:29
+#: src/Ext/Editor/GridGroup.vala:39
 msgid "Center Lines"
 msgstr "Středové čáry"
 
-#: src/Ext/Editor/GridGroup.vala:30
+#: src/Ext/Editor/GridGroup.vala:40
 msgid "Uniform"
 msgstr "Rovnoměrná"
 
@@ -2312,7 +2387,8 @@ msgstr "Nahradit obsah?"
 #. Translators: %s will be replaced with a filename, do not change it.
 #: src/Ext/FileManager/OverwriteDialog.vala:145
 #, c-format
-msgid "The file “%s” was modified by another application. Do you want to replace it?"
+msgid ""
+"The file “%s” was modified by another application. Do you want to replace it?"
 msgstr "Soubor „%s“ byl upraven jinou aplikací. Chcete jej nahradit?"
 
 #: src/Ext/FileManager/OverwriteDialog.vala:156
@@ -2356,9 +2432,14 @@ msgstr "Zobrazit"
 msgid "Personalize…"
 msgstr "Přizpůsobit…"
 
-#: src/Ext/Filters/FilterEditorPage.vala:74 src/Ext/Scripts/ScriptEditorPage.vala:32
+#: src/Ext/Filters/FilterEditorPage.vala:74
+#: src/Ext/Scripts/ScriptEditorPage.vala:32
 msgid "Name is empty"
 msgstr "Název je prázdný"
+
+#: src/Ext/Filters/GeneralFilterRow.vala:3
+msgid "General Filter"
+msgstr "Hlavní filtr"
 
 #: src/Ext/Filters/Test.vala:56
 msgid "Greater Than"
@@ -2440,46 +2521,57 @@ msgstr "Obsahuje pouze"
 msgid "Not Includes"
 msgstr "Neobsahuje"
 
+#. var chooser = new Gtk.FileDialog ();
+#. chooser.title = _("Save File");
+#. chooser.accept_label = _("_Save");
+#. chooser.initial_folder = initial_folder;
+#. chooser.filters = get_file_filters_for_saving ();
+#. chooser.initial_name = default_value;
+#. new_file = yield chooser.save (window, local_job.cancellable);
+#. var basename = new_file.get_basename ();
+#. var ext = Util.check_extension_for_saving (basename);
+#. app.settings.set_string (PREF_BROWSER_LAST_EXTENSION, ext);
 #. Ask the filename
-#: src/Ext/Image/ImageViewer.vala:236 src/Ext/Image/ImageViewer.vala:292
+#: src/Ext/Image/ImageViewer.vala:251 src/Ext/Image/ImageViewer.vala:311
 msgid "Save File"
 msgstr "Uložit soubor"
 
-#: src/Ext/Image/ImageViewer.vala:271
+#: src/Ext/Image/ImageViewer.vala:290
 #, c-format
 msgid "Saving %s"
 msgstr "Ukládá se %s"
 
-#: src/Ext/Image/ImageViewer.vala:303 src/FolderTree.vala:81 src/MainWindow.vala:1086
+#: src/Ext/Image/ImageViewer.vala:322 src/FolderTree.vala:88
+#: src/MainWindow.vala:1262
 msgid "File type not supported"
 msgstr "Typ souboru není podporován"
 
-#: src/Ext/Image/ImageViewer.vala:458 src/Ext/Shortcuts/Shortcuts.vala:257
+#: src/Ext/Image/ImageViewer.vala:477 src/Ext/Shortcuts/Shortcuts.vala:259
 msgid "Horizontal Flip"
 msgstr "Překlopit vodorovně"
 
-#: src/Ext/Image/ImageViewer.vala:471 src/Ext/Shortcuts/Shortcuts.vala:256
+#: src/Ext/Image/ImageViewer.vala:490 src/Ext/Shortcuts/Shortcuts.vala:258
 msgid "Vertical Flip"
 msgstr "Překlopit svisle"
 
-#: src/Ext/Image/ImageViewer.vala:636 src/Ext/Video/VideoViewer.vala:658
+#: src/Ext/Image/ImageViewer.vala:675 src/Ext/Video/VideoViewer.vala:658
 msgid "Copying to the Clipboard"
 msgstr "Kopíruje se do schránky"
 
-#: src/Ext/Image/ImageViewer.vala:644 src/Ext/Video/VideoViewer.vala:675
+#: src/Ext/Image/ImageViewer.vala:683 src/Ext/Video/VideoViewer.vala:675
 msgid "Copied to the Clipboard"
 msgstr "Zkopírováno do schránky"
 
-#: src/Ext/Import/ImportFiles.vala:230
+#: src/Ext/Import/ImportFiles.vala:233
 #, c-format
 msgid "The operation requires %s of space, but only %s are available on “%s”."
 msgstr "Operace vyžaduje %s místa, ale na „%s“ je k dispozici pouze %s."
 
-#: src/Ext/Import/ImportFiles.vala:244
+#: src/Ext/Import/ImportFiles.vala:247
 msgid "Not enough free space"
 msgstr "Nedostatek volného místa"
 
-#: src/Ext/Import/ImportFiles.vala:247 src/Ext/Shortcuts/Shortcuts.vala:206
+#: src/Ext/Import/ImportFiles.vala:250 src/Ext/Shortcuts/Shortcuts.vala:207
 msgid "Close"
 msgstr "Zavřít"
 
@@ -2489,7 +2581,8 @@ msgid "Last Imported"
 msgstr "Naposledy importováno"
 
 #. Caption
-#: src/Ext/Preferences/BrowserPreferences.vala:74 src/Ext/Shortcuts/Shortcut.vala:257
+#: src/Ext/Preferences/BrowserPreferences.vala:74
+#: src/Ext/Shortcuts/Shortcut.vala:257
 msgid "Hidden"
 msgstr "Skryté"
 
@@ -2515,12 +2608,14 @@ msgstr "Změněné"
 msgid "_Continue…"
 msgstr "_Pokračovat…"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:5 src/Ext/Scripts/ScriptCommandPage.vala:5
+#: src/Ext/Rename/RenameTemplatePage.vala:5
+#: src/Ext/Scripts/ScriptCommandPage.vala:5
 #: src/Ext/Template/TemplatePage.vala:158
 msgid "Text"
 msgstr "Text"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:6 src/Ext/Scripts/ScriptCommandPage.vala:6
+#: src/Ext/Rename/RenameTemplatePage.vala:6
+#: src/Ext/Scripts/ScriptCommandPage.vala:6
 #: src/Ext/Template/TemplatePage.vala:159
 msgid "Space"
 msgstr "Mezera"
@@ -2529,15 +2624,18 @@ msgstr "Mezera"
 msgid "Index"
 msgstr "Index"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:8 src/Ext/Scripts/ScriptCommandPage.vala:10
+#: src/Ext/Rename/RenameTemplatePage.vala:8
+#: src/Ext/Scripts/ScriptCommandPage.vala:10
 msgid "File Name"
 msgstr "Název souboru"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:9 src/Ext/Scripts/ScriptCommandPage.vala:11
+#: src/Ext/Rename/RenameTemplatePage.vala:9
+#: src/Ext/Scripts/ScriptCommandPage.vala:11
 msgid "File Name, No Extension"
 msgstr "Název souboru bez přípony"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:10 src/Ext/Scripts/ScriptCommandPage.vala:12
+#: src/Ext/Rename/RenameTemplatePage.vala:10
+#: src/Ext/Scripts/ScriptCommandPage.vala:12
 msgid "File Extension"
 msgstr "Přípona souboru"
 
@@ -2553,11 +2651,13 @@ msgstr "Vytvořeno"
 msgid "Digitalized"
 msgstr "Digitalizováno"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:15 src/Ext/Scripts/ScriptCommandPage.vala:14
+#: src/Ext/Rename/RenameTemplatePage.vala:15
+#: src/Ext/Scripts/ScriptCommandPage.vala:14
 msgid "Current Date"
 msgstr "Dnešní datum"
 
-#: src/Ext/Rename/RenameTemplatePage.vala:16 src/Ext/Scripts/ScriptCommandPage.vala:16
+#: src/Ext/Rename/RenameTemplatePage.vala:16
+#: src/Ext/Scripts/ScriptCommandPage.vala:16
 msgid "File Attribute"
 msgstr "Atribut souboru"
 
@@ -2591,7 +2691,7 @@ msgstr "TIFF"
 msgid "WEBP"
 msgstr "WEBP"
 
-#: src/Ext/Scripts/Script.vala:262
+#: src/Ext/Scripts/Script.vala:271
 #, c-format
 msgid "Command exited abnormally with status %d"
 msgstr "Příkaz skončil nenormálně se stavovým kódem %d"
@@ -2621,7 +2721,7 @@ msgid "Last Search"
 msgstr "Poslední hledání"
 
 #. Translators: %u is replaced with a number
-#: src/Ext/Selections/Selection.vala:167
+#: src/Ext/Selections/Selection.vala:169 src/Viewer.vala:844
 #, c-format
 msgid "Selection %u"
 msgstr "Výběr %u"
@@ -2634,284 +2734,288 @@ msgstr "Správa souborů"
 msgid "Audio/Video"
 msgstr "Zvuk/video"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:134
+#: src/Ext/Shortcuts/Shortcuts.vala:135
 msgid "Close Window"
 msgstr "Zavřít okno"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:135 src/Ext/Shortcuts/Shortcuts.vala:266
+#: src/Ext/Shortcuts/Shortcuts.vala:136 src/Ext/Shortcuts/Shortcuts.vala:268
 msgid "Quit"
 msgstr "Ukončit"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:138
+#: src/Ext/Shortcuts/Shortcuts.vala:139
 msgid "Main Menu"
 msgstr "Hlavní nabídka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:140
+#: src/Ext/Shortcuts/Shortcuts.vala:141
 msgid "Open Location"
 msgstr "Otevřít umístění"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:141
+#: src/Ext/Shortcuts/Shortcuts.vala:142
 msgid "Home"
 msgstr "Domů"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:142
+#: src/Ext/Shortcuts/Shortcuts.vala:143
 msgid "Parent Folder"
 msgstr "Rodičovská složka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:144
+#: src/Ext/Shortcuts/Shortcuts.vala:145
 msgid "Previous Visited"
 msgstr "Předchozí navštívené"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:145
+#: src/Ext/Shortcuts/Shortcuts.vala:146
 msgid "Next Visited"
 msgstr "Následující navštívené"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:146
+#: src/Ext/Shortcuts/Shortcuts.vala:147
 msgid "Next Folder"
 msgstr "Následující složka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:147
+#: src/Ext/Shortcuts/Shortcuts.vala:148
 msgid "Previous Folder"
 msgstr "Předchozí složka"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:150
+#: src/Ext/Shortcuts/Shortcuts.vala:151
 msgid "Hidden Files"
 msgstr "Skryté soubory"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:153
+#: src/Ext/Shortcuts/Shortcuts.vala:154
 msgid "Sidebar"
 msgstr "Postranní panel"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:169
+#: src/Ext/Shortcuts/Shortcuts.vala:170
 msgid "Find Files"
 msgstr "Hledat soubory"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:171
+#: src/Ext/Shortcuts/Shortcuts.vala:172
 msgid "Copy Files"
 msgstr "Kopírovat soubory"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:172
+#: src/Ext/Shortcuts/Shortcuts.vala:173
 msgid "Move Files"
 msgstr "Přesunout soubory"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:176
+#: src/Ext/Shortcuts/Shortcuts.vala:177
 msgid "Delete Files"
 msgstr "Smazat soubory"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:181
+#: src/Ext/Shortcuts/Shortcuts.vala:180
+msgid "Open Clipboard"
+msgstr "Otevřít schránku"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:182
 msgid "Open with Gimp"
 msgstr "Otevřít pomocí Gimpu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:182
+#: src/Ext/Shortcuts/Shortcuts.vala:183
 msgid "Open with Inkscape"
 msgstr "Otevřít pomocí Inkscape"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:194
+#: src/Ext/Shortcuts/Shortcuts.vala:195
 msgid "Add to Selection 1"
 msgstr "Přidat do výběru 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:195
+#: src/Ext/Shortcuts/Shortcuts.vala:196
 msgid "Add to Selection 2"
 msgstr "Přidat do výběru 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:196
+#: src/Ext/Shortcuts/Shortcuts.vala:197
 msgid "Add to Selection 3"
 msgstr "Přidat do výběru 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:197
+#: src/Ext/Shortcuts/Shortcuts.vala:198
 msgid "Remove from Selection 1"
 msgstr "Odstranit z výběru 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:198
+#: src/Ext/Shortcuts/Shortcuts.vala:199
 msgid "Remove from Selection 2"
 msgstr "Odstranit z výběru 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:199
+#: src/Ext/Shortcuts/Shortcuts.vala:200
 msgid "Remove from Selection 3"
 msgstr "Odstranit z výběru 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:200
+#: src/Ext/Shortcuts/Shortcuts.vala:201
 msgid "Show Selection 1"
 msgstr "Zobrazit výběr 1"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:201
+#: src/Ext/Shortcuts/Shortcuts.vala:202
 msgid "Show Selection 2"
 msgstr "Zobrazit výběr 2"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:202
+#: src/Ext/Shortcuts/Shortcuts.vala:203
 msgid "Show Selection 3"
 msgstr "Zobrazit výběr 3"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:204
+#: src/Ext/Shortcuts/Shortcuts.vala:205
 msgid "View All"
 msgstr "Zobrazit vše"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:209
+#: src/Ext/Shortcuts/Shortcuts.vala:210
 msgid "First File"
 msgstr "První soubor"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:210
+#: src/Ext/Shortcuts/Shortcuts.vala:211
 msgid "Last File"
 msgstr "Poslední soubor"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:211
+#: src/Ext/Shortcuts/Shortcuts.vala:212
 msgid "View Controls"
 msgstr "Zobrazit ovládání"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:219
+#: src/Ext/Shortcuts/Shortcuts.vala:220
 msgid "Zoom In Fast"
 msgstr "Přiblížit rychle"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:220
+#: src/Ext/Shortcuts/Shortcuts.vala:221
 msgid "Zoom Out Fast"
 msgstr "Oddálit rychle"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:221
+#: src/Ext/Shortcuts/Shortcuts.vala:222
 msgid "Zoom 100%"
 msgstr "100 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:222
+#: src/Ext/Shortcuts/Shortcuts.vala:223
 msgid "Zoom 200%"
 msgstr "200 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:223
+#: src/Ext/Shortcuts/Shortcuts.vala:224
 msgid "Zoom 300%"
 msgstr "300 %"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:224
+#: src/Ext/Shortcuts/Shortcuts.vala:225
 msgid "Zoom to Fit"
 msgstr "Přizpůsobit"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:225
+#: src/Ext/Shortcuts/Shortcuts.vala:226
 msgid "Zoom to Fit if Larger"
 msgstr "Přizpůsobit, když je větší"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:226
+#: src/Ext/Shortcuts/Shortcuts.vala:227
 msgid "Zoom to Fit Width"
 msgstr "Přizpůsobit šířce"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:227
+#: src/Ext/Shortcuts/Shortcuts.vala:228
 msgid "Zoom to Fit Height"
 msgstr "Přizpůsobit výšce"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:228
+#: src/Ext/Shortcuts/Shortcuts.vala:229
 msgid "Automatic Zoom"
 msgstr "Automaticky přiblížit"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:231
+#: src/Ext/Shortcuts/Shortcuts.vala:232
 msgid "Scroll Left"
 msgstr "Posunout vlevo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:232
+#: src/Ext/Shortcuts/Shortcuts.vala:233
 msgid "Scroll Right"
 msgstr "Posunout vpravo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:233
+#: src/Ext/Shortcuts/Shortcuts.vala:234
 msgid "Scroll Up"
 msgstr "Posunout nahoru"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:234
+#: src/Ext/Shortcuts/Shortcuts.vala:235
 msgid "Scroll Down"
 msgstr "Posunout dolů"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:235
+#: src/Ext/Shortcuts/Shortcuts.vala:236
 msgid "Scroll Left Fast"
 msgstr "Posunout rychle vlevo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:236
+#: src/Ext/Shortcuts/Shortcuts.vala:237
 msgid "Scroll Right Fast"
 msgstr "Posunout rychle vpravo"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:237
+#: src/Ext/Shortcuts/Shortcuts.vala:238
 msgid "Scroll Up Fast"
 msgstr "Posunout rychle nahoru"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:238
+#: src/Ext/Shortcuts/Shortcuts.vala:239
 msgid "Scroll Down Fast"
 msgstr "Posunout rychle dolů"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:239
+#: src/Ext/Shortcuts/Shortcuts.vala:240
 msgid "Scroll to Center"
 msgstr "Posunout na střed"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:242
+#: src/Ext/Shortcuts/Shortcuts.vala:241
+msgid "Overview"
+msgstr "Přehled"
+
+#: src/Ext/Shortcuts/Shortcuts.vala:244
 msgid "Save As"
 msgstr "Uložit jako"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:243
+#: src/Ext/Shortcuts/Shortcuts.vala:245
 msgid "Revert to Saved"
 msgstr "Obnovit uložený"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:267 src/Ext/Shortcuts/Shortcuts.vala:271
+#: src/Ext/Shortcuts/Shortcuts.vala:269 src/Ext/Shortcuts/Shortcuts.vala:273
 msgid "Play/Pause"
 msgstr "Přehrát/pozastavit"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:272
+#: src/Ext/Shortcuts/Shortcuts.vala:274
 msgid "Screenshot"
 msgstr "Snímek obrazovky"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:273
+#: src/Ext/Shortcuts/Shortcuts.vala:275
 msgid "Mute"
 msgstr "Vypnout zvuk"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:274
+#: src/Ext/Shortcuts/Shortcuts.vala:276
 msgid "Play Faster"
 msgstr "Přehrát rychleji"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:275
+#: src/Ext/Shortcuts/Shortcuts.vala:277
 msgid "Play Slower"
 msgstr "Přehrát pomaleji"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:276
-msgid "Normal Speed"
-msgstr "Běžná rychlost"
-
-#: src/Ext/Shortcuts/Shortcuts.vala:278
+#: src/Ext/Shortcuts/Shortcuts.vala:280
 msgid "Go Forward 1 Second"
 msgstr "Vpřed o 1 sekundu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:279
+#: src/Ext/Shortcuts/Shortcuts.vala:281
 msgid "Go Forward 5 Seconds"
 msgstr "Vpřed o 5 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:280
+#: src/Ext/Shortcuts/Shortcuts.vala:282
 msgid "Go Forward 10 Seconds"
 msgstr "Vpřed o 10 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:281
+#: src/Ext/Shortcuts/Shortcuts.vala:283
 msgid "Go Forward 1 Minute"
 msgstr "Vpřed o 1 minutu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:282
+#: src/Ext/Shortcuts/Shortcuts.vala:284
 msgid "Go Forward 5 Minutes"
 msgstr "Vpřed o 5 minut"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:283
+#: src/Ext/Shortcuts/Shortcuts.vala:285
 msgid "Go Backward 1 Second"
 msgstr "Zpět o 1 sekundu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:284
+#: src/Ext/Shortcuts/Shortcuts.vala:286
 msgid "Go Backward 5 Seconds"
 msgstr "Zpět o 5 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:285
+#: src/Ext/Shortcuts/Shortcuts.vala:287
 msgid "Go Backward 10 Seconds"
 msgstr "Zpět o 10 sekund"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:286
+#: src/Ext/Shortcuts/Shortcuts.vala:288
 msgid "Go Backward 1 Minute"
 msgstr "Zpět o 1 minutu"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:287
+#: src/Ext/Shortcuts/Shortcuts.vala:289
 msgid "Go Backward 5 Minutes"
 msgstr "Zpět o 5 minut"
 
-#: src/Ext/Shortcuts/Shortcuts.vala:293
+#: src/Ext/Shortcuts/Shortcuts.vala:295
 msgid "Select None"
 msgstr "Nic nevybrat"
 
-#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:123 src/FolderTree.vala:254
-#: src/Viewer.vala:56 src/Viewer.vala:126
+#: src/Ext/Slideshow/Slideshow.vala:53 src/FolderTree.vala:130
+#: src/FolderTree.vala:261 src/Viewer.vala:56 src/Viewer.vala:126
 #, c-format
 msgid "Loading %s"
 msgstr "Načítá se %s"
@@ -2953,7 +3057,14 @@ msgstr "Neznámý typ souboru"
 #: src/Ext/Tools/Internal/ImageRotation.vala:95 src/ImageLoader.vala:134
 #: src/ImageLoader.vala:167
 msgid "No suitable loader available for this file type"
-msgstr "Pro tento typ souboru není k dispozici žádný vhodný modul, který by jej načetl"
+msgstr ""
+"Pro tento typ souboru není k dispozici žádný vhodný modul, který by jej "
+"načetl"
+
+#: src/Ext/Tools/Internal/ImageRotation.vala:112 src/ImageSaver.vala:66
+#: src/ImageSaver.vala:71 src/Misc.vala:525
+msgid "Cannot save this kind of files"
+msgstr "Tento typ souborů nelze uložit"
 
 #: src/Ext/Tools/Internal/ResizeImages.vala:47
 msgid "Original"
@@ -3042,23 +3153,31 @@ msgstr "Čtení schránky"
 msgid "Clipboard"
 msgstr "Schránka"
 
-#: src/MainWindow.vala:553 src/MainWindow.vala:568 src/MainWindow.vala:583
+#: src/MainWindow.vala:572 src/MainWindow.vala:850
+msgid "Cannot move files here"
+msgstr "Nelze sem přesunout soubory"
+
+#: src/MainWindow.vala:584 src/MainWindow.vala:599 src/MainWindow.vala:614
 msgid "Deleting Files"
 msgstr "Mažou se soubory"
 
-#: src/MainWindow.vala:598
+#: src/MainWindow.vala:629
 msgid "Copying Files"
 msgstr "Kopírují se soubory"
 
-#: src/MainWindow.vala:853
+#: src/MainWindow.vala:857
+msgid "Duplicating Files"
+msgstr "Duplikují se soubory"
+
+#: src/MainWindow.vala:963
 msgid "Clear EXIF Rotation"
 msgstr "Vymazat otočení EXIF"
 
-#: src/MainWindow.vala:989
+#: src/MainWindow.vala:1123
 msgid "No images selected"
 msgstr "Nejsou vybrány žádné obrázky"
 
-#: src/MainWindow.vala:1035
+#: src/MainWindow.vala:1211
 #, c-format
 msgid "Application '%s' not found"
 msgstr "Aplikace „%s“ nebyla nalezena"
@@ -3066,6 +3185,10 @@ msgstr "Aplikace „%s“ nebyla nalezena"
 #: src/Misc.vala:196
 msgid "Unknown"
 msgstr "neznámé"
+
+#: src/Misc.vala:522
+msgid "Enter a file extension"
+msgstr "Zadejte příponu souboru"
 
 #: src/TimeRow.vala:25
 msgid "Now"
@@ -3083,12 +3206,12 @@ msgstr "Pokud změny do souboru neuložíte, budou nenávratně ztraceny."
 msgid "_Discard"
 msgstr "Zaho_dit"
 
-#: src/Viewer.vala:456
+#: src/Viewer.vala:459
 msgid "Exit Fullscreen"
 msgstr "Opustit celou obrazovku"
 
 #. Translators: text added to the window title when the image is modified and unsaved.
-#: src/Viewer.vala:527
+#: src/Viewer.vala:539
 msgid "modified"
 msgstr "změněno"
 
@@ -3096,8 +3219,8 @@ msgstr "změněno"
 msgid "(invalid value)"
 msgstr "(neplatná hodnota)"
 
-#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1421 src/lib/exiv2-utils.cpp:1444
-#: src/lib/io/load-gif.c:138
+#: src/lib/exiv2-utils.cpp:837 src/lib/exiv2-utils.cpp:1429
+#: src/lib/exiv2-utils.cpp:1452 src/lib/io/load-gif.c:138
 msgid "Invalid file format"
 msgstr "Neplatný formát souboru"
 
@@ -3164,35 +3287,37 @@ msgstr "%d∶%02d"
 #~ msgstr "Prohlížeč obrázků gThumb"
 
 #~ msgid ""
-#~ "gThumb is an image viewer, editor, browser and organizer. It is designed to be "
-#~ "well integrated with the GNOME 3 desktop."
+#~ "gThumb is an image viewer, editor, browser and organizer. It is designed "
+#~ "to be well integrated with the GNOME 3 desktop."
 #~ msgstr ""
-#~ "gThumb je zobrazovač, editor, prohlížeč a organizátor obrázků. Je navržen tak, aby "
-#~ "dobře zapadl do pracovního prostředí GNOME 3."
+#~ "gThumb je zobrazovač, editor, prohlížeč a organizátor obrázků. Je navržen "
+#~ "tak, aby dobře zapadl do pracovního prostředí GNOME 3."
 
 #~ msgid ""
-#~ "As an image viewer gThumb allows to view common image file formats such as BMP, "
-#~ "JPEG, GIF (including the animations), PNG, TIFF, TGA and RAW images. It is also "
-#~ "possible to view various metadata types embedded inside an image such as EXIF, "
-#~ "IPTC and XMP."
+#~ "As an image viewer gThumb allows to view common image file formats such "
+#~ "as BMP, JPEG, GIF (including the animations), PNG, TIFF, TGA and RAW "
+#~ "images. It is also possible to view various metadata types embedded "
+#~ "inside an image such as EXIF, IPTC and XMP."
 #~ msgstr ""
-#~ "Jako zobrazovač obrázků umožňuje gThumb zobrazovat běžné soubory s obrázky, jako "
-#~ "jsou BMP, JPEG, GIF (včetně animovaných), PNG, TIFF, TGA a RAW. Můžete si také "
-#~ "zobrazit rozličné typy metadat, jako EXIF, IPTC a XMP, vložené v obrázcích."
+#~ "Jako zobrazovač obrázků umožňuje gThumb zobrazovat běžné soubory s "
+#~ "obrázky, jako jsou BMP, JPEG, GIF (včetně animovaných), PNG, TIFF, TGA a "
+#~ "RAW. Můžete si také zobrazit rozličné typy metadat, jako EXIF, IPTC a "
+#~ "XMP, vložené v obrázcích."
 
 #~ msgid ""
-#~ "As an image browser gThumb shows the thumbnails of the images saved on your disk, "
-#~ "allows to perform the common operations of a file manager such as copy, move and "
-#~ "delete files and folders. Furthermore there is a series of image specific tools "
-#~ "such as JPEG lossless transformations; image resize; format conversion; slideshow; "
-#~ "setting an image as desktop background and several others."
+#~ "As an image browser gThumb shows the thumbnails of the images saved on "
+#~ "your disk, allows to perform the common operations of a file manager such "
+#~ "as copy, move and delete files and folders. Furthermore there is a series "
+#~ "of image specific tools such as JPEG lossless transformations; image "
+#~ "resize; format conversion; slideshow; setting an image as desktop "
+#~ "background and several others."
 #~ msgstr ""
-#~ "Jako prohlížeč obrázků umožňuje gThumb zobrazovat náhledy obrázků uložených na "
-#~ "vašem disku a provádět běžné operace očekávané od správce souborů, jako je "
-#~ "kopírování, přesun a mazání souborů a složek. Navíc je zde řada nástrojů určených "
-#~ "pro obrázky, jako jsou bezeztrátové transformace JPEG, změna velikosti, převod "
-#~ "formátů, promítání snímků, nastavení obrázku jako pozadí pracovní plochy a řada "
-#~ "dalších."
+#~ "Jako prohlížeč obrázků umožňuje gThumb zobrazovat náhledy obrázků "
+#~ "uložených na vašem disku a provádět běžné operace očekávané od správce "
+#~ "souborů, jako je kopírování, přesun a mazání souborů a složek. Navíc je "
+#~ "zde řada nástrojů určených pro obrázky, jako jsou bezeztrátové "
+#~ "transformace JPEG, změna velikosti, převod formátů, promítání snímků, "
+#~ "nastavení obrázku jako pozadí pracovní plochy a řada dalších."
 
 #~ msgid "Browser mode"
 #~ msgstr "Režim procházení"
@@ -3201,11 +3326,11 @@ msgstr "%d∶%02d"
 #~ msgstr "Režim prohlížení"
 
 #~ msgid ""
-#~ "Images over this size (in bytes) will not be thumbnailed. Use 0 if you want to "
-#~ "generate thumbnails for all images."
+#~ "Images over this size (in bytes) will not be thumbnailed. Use 0 if you "
+#~ "want to generate thumbnails for all images."
 #~ msgstr ""
-#~ "Pro obrázky překračující tuto velikost (v bajtech) nebudou tvořeny náhledy. "
-#~ "Použijte 0, pokud chcete generovat náhledy všech obrázků."
+#~ "Pro obrázky překračující tuto velikost (v bajtech) nebudou tvořeny "
+#~ "náhledy. Použijte 0, pokud chcete generovat náhledy všech obrázků."
 
 #~ msgid "Whether to reset the scrollbars position after changing image"
 #~ msgstr "Zda po změně obrázku nastavit pozice posuvníků na začátek"
@@ -3214,12 +3339,13 @@ msgstr "%d∶%02d"
 #~ msgstr "Zobrazit obrázky uvnitř rámečku"
 
 #~ msgid ""
-#~ "Possible values include: general::unsorted, file::name, file::size, file::mtime, "
-#~ "exif::photo::datetimeoriginal"
+#~ "Possible values include: general::unsorted, file::name, file::size, "
+#~ "file::mtime, exif::photo::datetimeoriginal"
 #~ msgstr ""
-#~ "Možné hodnoty zahrnují: general::unsorted (obecné, neseřazené), file::name (název "
-#~ "souboru), file::size (velikost souboru), file::mtime (čas souboru), "
-#~ "exif::photo::datetimeoriginal (čas pořízení fotografie podle exif)"
+#~ "Možné hodnoty zahrnují: general::unsorted (obecné, neseřazené), "
+#~ "file::name (název souboru), file::size (velikost souboru), file::mtime "
+#~ "(čas souboru), exif::photo::datetimeoriginal (čas pořízení fotografie "
+#~ "podle exif)"
 
 #~ msgid "Import with gThumb"
 #~ msgstr "Import pomocí gThumb"
@@ -3408,9 +3534,6 @@ msgstr "%d∶%02d"
 #~ msgid "Current folder and its s_ub-folders"
 #~ msgstr "Aktuální složka a její _podsložky"
 
-#~ msgid "_Selected files"
-#~ msgstr "_Vybrané soubory"
-
 #~ msgid "Write to Disc"
 #~ msgstr "Zapsat na disk"
 
@@ -3424,9 +3547,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Compression _level:"
 #~ msgstr "Úroveň _komprimace:"
-
-#~ msgid "Default options:"
-#~ msgstr "Výchozí volby:"
 
 #~ msgid "_RLE compression"
 #~ msgstr "Komprimace _RLE"
@@ -3534,7 +3654,8 @@ msgstr "%d∶%02d"
 
 #~ msgid "Files will be organized in catalogs. No file will be moved on disk."
 #~ msgstr ""
-#~ "Soubory budou uspořádány v katalogu. Na disku žádné soubory přesouvány nebudou."
+#~ "Soubory budou uspořádány v katalogu. Na disku žádné soubory přesouvány "
+#~ "nebudou."
 
 #~ msgid "Date photo was taken"
 #~ msgstr "Datum pořízení fotografie"
@@ -3638,7 +3759,8 @@ msgstr "%d∶%02d"
 #~ msgid "Contact Sheet"
 #~ msgstr "Náhledový list"
 
-#~ msgid "Create an index image displaying the thumbnails of the selected files."
+#~ msgid ""
+#~ "Create an index image displaying the thumbnails of the selected files."
 #~ msgstr "Vytvářejte indexy zobrazující náhledy vybraných souborů"
 
 #~ msgid "Simple"
@@ -3801,7 +3923,8 @@ msgstr "%d∶%02d"
 #~ msgstr "Pozadí pracovní plochy"
 
 #~ msgid ""
-#~ "Are you sure you want to permanently delete the metadata of the selected files?"
+#~ "Are you sure you want to permanently delete the metadata of the selected "
+#~ "files?"
 #~ msgstr "Opravdu chcete trvale smazat metadata vybraných souborů?"
 
 #~ msgid "If you delete the metadata, it will be permanently lost."
@@ -3901,11 +4024,11 @@ msgstr "%d∶%02d"
 #~ msgstr "Nelze přesunout soubory"
 
 #~ msgid ""
-#~ "Files cannot be moved to the current location, as alternative you can choose to "
-#~ "copy them."
+#~ "Files cannot be moved to the current location, as alternative you can "
+#~ "choose to copy them."
 #~ msgstr ""
-#~ "Soubor nelze přesunout do současného umístění, můžete jej místo toho nechat "
-#~ "zkopírovat."
+#~ "Soubor nelze přesunout do současného umístění, můžete jej místo toho "
+#~ "nechat zkopírovat."
 
 #~ msgid "Copy To"
 #~ msgstr "Kopírování do"
@@ -4362,24 +4485,26 @@ msgstr "%d∶%02d"
 #~ msgstr "Problém při transformaci obrázku: %s"
 
 #~ msgid ""
-#~ "This transformation may introduce small image distortions along one or more edges, "
-#~ "because the image dimensions are not multiples of 8.\n"
+#~ "This transformation may introduce small image distortions along one or "
+#~ "more edges, because the image dimensions are not multiples of 8.\n"
 #~ "\n"
-#~ "The distortion is reversible, however. If the resulting image is unacceptable, "
-#~ "simply apply the reverse transformation to return to the original image.\n"
+#~ "The distortion is reversible, however. If the resulting image is "
+#~ "unacceptable, simply apply the reverse transformation to return to the "
+#~ "original image.\n"
 #~ "\n"
-#~ "You can also choose to discard (or trim) any untransformable edge pixels. For "
-#~ "practical use, this mode gives the best looking results, but the transformation is "
-#~ "not strictly lossless anymore."
+#~ "You can also choose to discard (or trim) any untransformable edge pixels. "
+#~ "For practical use, this mode gives the best looking results, but the "
+#~ "transformation is not strictly lossless anymore."
 #~ msgstr ""
-#~ "Tato transformace může vést k drobnému zkreslení obrazu podél jedné nebo více "
-#~ "stran obrázku. Důvodem je skutečnost, že rozměry obrázku nejsou násobkem osmi.\n"
+#~ "Tato transformace může vést k drobnému zkreslení obrazu podél jedné nebo "
+#~ "více stran obrázku. Důvodem je skutečnost, že rozměry obrázku nejsou "
+#~ "násobkem osmi.\n"
 #~ "\n"
-#~ "Nicméně, zkreslení je vratné. Je-li výsledek nepřijatelný, stačí provést opačnou "
-#~ "transformaci a získat tak původní obrázek.\n"
+#~ "Nicméně, zkreslení je vratné. Je-li výsledek nepřijatelný, stačí provést "
+#~ "opačnou transformaci a získat tak původní obrázek.\n"
 #~ "\n"
-#~ "Můžete také odstranit problematické okrajové pixely. Tento režim dává v praxi "
-#~ "nejlepší výsledky, transformace již ale není bezeztrátová."
+#~ "Můžete také odstranit problematické okrajové pixely. Tento režim dává v "
+#~ "praxi nejlepší výsledky, transformace již ale není bezeztrátová."
 
 #~ msgid "_Trim"
 #~ msgstr "Oříznou_t"
@@ -4389,9 +4514,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Zoom to fit width if larger"
 #~ msgstr "Přizpůsobit šířce, když je větší"
-
-#~ msgid "Zoom to fit height if larger"
-#~ msgstr "Přizpůsobit výšce, když je větší"
 
 #~ msgid "Undo edit"
 #~ msgstr "Zpět úpravy"
@@ -4404,9 +4526,6 @@ msgstr "%d∶%02d"
 
 #~ msgid "Set to actual size"
 #~ msgstr "Nastavit na aktuální velikost"
-
-#~ msgid "Keep previous zoom"
-#~ msgstr "Zachovat předchozí přiblížení"
 
 #~ msgid "Fit to window if larger"
 #~ msgstr "Přizpůsobit oknu, když je větší"
@@ -4934,7 +5053,8 @@ msgstr "%d∶%02d"
 #~ msgstr "Vrátit zpět"
 
 #~ msgid "Do you want to revert all the changes and use the default shortcuts?"
-#~ msgstr "Chcete vrátit zpět všechny změny a použít výchozí klávesové zkratky?"
+#~ msgstr ""
+#~ "Chcete vrátit zpět všechny změny a použít výchozí klávesové zkratky?"
 
 #, c-format
 #~ msgid "%s of %s"
@@ -4964,30 +5084,33 @@ msgstr "%d∶%02d"
 #~ msgstr "Automaticky importovat fotografie z digitálního fotoaparátu"
 
 #~ msgid ""
-#~ "gThumb is free software; you can redistribute it and/or modify it under the terms "
-#~ "of the GNU General Public License as published by the Free Software Foundation; "
-#~ "either version 2 of the License, or (at your option) any later version."
+#~ "gThumb is free software; you can redistribute it and/or modify it under "
+#~ "the terms of the GNU General Public License as published by the Free "
+#~ "Software Foundation; either version 2 of the License, or (at your option) "
+#~ "any later version."
 #~ msgstr ""
-#~ "gThumb je svobodný software. Můžete jej dále šířit i upravovat, a to za podmínek "
-#~ "licence GNU General Public License v podobě, v jaké ji vydala Free Software "
-#~ "Foundation, a to buď ve verzi 2 této licence nebo (dle vaší volby) v libovolné "
-#~ "novější verzi."
+#~ "gThumb je svobodný software. Můžete jej dále šířit i upravovat, a to za "
+#~ "podmínek licence GNU General Public License v podobě, v jaké ji vydala "
+#~ "Free Software Foundation, a to buď ve verzi 2 této licence nebo (dle vaší "
+#~ "volby) v libovolné novější verzi."
 
 #~ msgid ""
 #~ "gThumb is distributed in the hope that it will be useful, but WITHOUT ANY "
-#~ "WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A "
-#~ "PARTICULAR PURPOSE.  See the GNU General Public License for more details."
+#~ "WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS "
+#~ "FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more "
+#~ "details."
 #~ msgstr ""
-#~ "gThumb je šířen ve víře, že bude užitečný, ale BEZ JAKÝCHKOLIV ZÁRUK, a to i bez "
-#~ "předpokládané záruky na PRODEJNOST nebo VHODNOST PRO KONKRÉTNÍ ÚČEL. Více "
-#~ "podrobností najdete přímo v licenci GNU General Public License."
+#~ "gThumb je šířen ve víře, že bude užitečný, ale BEZ JAKÝCHKOLIV ZÁRUK, a "
+#~ "to i bez předpokládané záruky na PRODEJNOST nebo VHODNOST PRO KONKRÉTNÍ "
+#~ "ÚČEL. Více podrobností najdete přímo v licenci GNU General Public License."
 
 #~ msgid ""
-#~ "You should have received a copy of the GNU General Public License along with "
-#~ "gThumb.  If not, see http://www.gnu.org/licenses/."
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with gThumb.  If not, see http://www.gnu.org/licenses/."
 #~ msgstr ""
-#~ "Spolu s aplikací gThumb byste měli obdržet kopii licence GNU General Public "
-#~ "License. Pokud se tak nestalo, podívejte se na <http://www.gnu.org/licenses/>."
+#~ "Spolu s aplikací gThumb byste měli obdržet kopii licence GNU General "
+#~ "Public License. Pokud se tak nestalo, podívejte se na <http://www.gnu.org/"
+#~ "licenses/>."
 
 #~ msgid "Show browser"
 #~ msgstr "Zobrazit prohlížeč"
@@ -5107,7 +5230,8 @@ msgstr "%d∶%02d"
 
 #, c-format
 #~ msgid "Are you sure you want to permanently delete the %'d selected file?"
-#~ msgid_plural "Are you sure you want to permanently delete the %'d selected files?"
+#~ msgid_plural ""
+#~ "Are you sure you want to permanently delete the %'d selected files?"
 #~ msgstr[0] "Opravdu chcete trvale smazat %'d vybraný soubor?"
 #~ msgstr[1] "Opravdu chcete trvale smazat %'d vybrané soubory?"
 #~ msgstr[2] "Opravdu chcete trvale smazat %'d vybraných souborů?"
@@ -5183,9 +5307,6 @@ msgstr "%d∶%02d"
 #~ msgid "Navigation"
 #~ msgstr "Navigace"
 
-#~ msgid "Overwrite"
-#~ msgstr "Přepsání"
-
 #~ msgid "Saving file information"
 #~ msgstr "Ukládají se informace o souboru"
 
@@ -5253,20 +5374,21 @@ msgstr "%d∶%02d"
 
 #, c-format
 #~ msgid ""
-#~ "The key combination «%s» is already assigned to the action «%s».  Do you want to "
-#~ "reassign it to this action instead?"
+#~ "The key combination «%s» is already assigned to the action «%s».  Do you "
+#~ "want to reassign it to this action instead?"
 #~ msgstr ""
-#~ "Kombinace kláves „%s“ je již přiřazena činnosti „%s“. Chcete ji místo toho "
-#~ "přiřadit této činnosti?"
+#~ "Kombinace kláves „%s“ je již přiřazena činnosti „%s“. Chcete ji místo "
+#~ "toho přiřadit této činnosti?"
 
 #~ msgid "Reassign"
 #~ msgstr "Změnit přiřazení"
 
 #, c-format
 #~ msgid ""
-#~ "The key combination «%s» is already assigned to the action «%s» and cannot be "
-#~ "changed."
-#~ msgstr "Kombinace kláves „%s“ je již přiřazena činnosti „%s“ a nelze to změnit."
+#~ "The key combination «%s» is already assigned to the action «%s» and "
+#~ "cannot be changed."
+#~ msgstr ""
+#~ "Kombinace kláves „%s“ je již přiřazena činnosti „%s“ a nelze to změnit."
 
 #, c-format
 #~ msgid "The key combination «%s» is already assigned and cannot be changed."
@@ -5389,7 +5511,9 @@ msgstr "%d∶%02d"
 #~ msgstr "Importovat z %s"
 
 #, c-format
-#~ msgid "Return to this window when you have finished the authorization process on %s"
+#~ msgid ""
+#~ "Return to this window when you have finished the authorization process on "
+#~ "%s"
 #~ msgstr "Až dokončíte proces ověření pro %s, tak se vraťte do tohoto okna"
 
 #~ msgid "Once you’re done, click the “Continue” button below."
@@ -5407,12 +5531,13 @@ msgstr "%d∶%02d"
 
 #, c-format
 #~ msgid ""
-#~ "Click “Authorize” to open your web browser and authorize gthumb to upload photos "
-#~ "to %s. When you’re finished, return to this window to complete the authorization."
+#~ "Click “Authorize” to open your web browser and authorize gthumb to upload "
+#~ "photos to %s. When you’re finished, return to this window to complete the "
+#~ "authorization."
 #~ msgstr ""
-#~ "Kliknutím na „Ověřit“ otevřete svůj webový prohlížeč, ve kterém proveďte ověření "
-#~ "pro aplikaci gthumb pro nahrání fotografií na %s. Až budete hotovi, tak se vraťte "
-#~ "do tohoto okna, kde se ověření dokončí."
+#~ "Kliknutím na „Ověřit“ otevřete svůj webový prohlížeč, ve kterém proveďte "
+#~ "ověření pro aplikaci gthumb pro nahrání fotografií na %s. Až budete "
+#~ "hotovi, tak se vraťte do tohoto okna, kde se ověření dokončí."
 
 #~ msgid "Getting the album list"
 #~ msgstr "Získává se seznam alb"
