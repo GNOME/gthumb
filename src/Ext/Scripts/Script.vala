@@ -175,6 +175,13 @@ errordomain Gth.ScriptError {
 }
 
 class Gth.ScriptProcess {
+	public ScriptProcess() {
+		output_text = new GenericArray<string>();
+		error_text = new GenericArray<string>();
+		output_line = new StringBuilder();
+		error_line = new StringBuilder();
+	}
+
 	public void spawn (string[] argv, bool _wait_command) throws Error {
 		reset ();
 		wait_command = _wait_command;
@@ -208,17 +215,19 @@ class Gth.ScriptProcess {
 		);
 
 		output_channel = new IOChannel.unix_new (standard_output);
-		output_channel.set_buffer_size (BUFFER_SIZE);
+		output_channel.set_encoding (null);
+		output_channel.set_buffered (false);
 		output_channel.set_flags (IOFlags.NONBLOCK);
-		output_channel.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
-			return watch_channel (output_channel, condition, output_text);
+		output_channel.add_watch ((IOCondition.IN | IOCondition.HUP), (channel, condition) => {
+			return watch_channel (output_channel, condition, output_text, output_line);
 		});
 
 		error_channel = new IOChannel.unix_new (standard_error);
-		error_channel.set_buffer_size (BUFFER_SIZE);
+		error_channel.set_encoding (null);
+		error_channel.set_buffered (false);
 		error_channel.set_flags (IOFlags.NONBLOCK);
-		error_channel.add_watch (IOCondition.IN | IOCondition.PRI | IOCondition.HUP, (channel, condition) => {
-			return watch_channel (error_channel, condition, error_text);
+		error_channel.add_watch ((IOCondition.IN | IOCondition.HUP), (channel, condition) => {
+			return watch_channel (error_channel, condition, error_text, error_line);
 		});
 	}
 
@@ -289,12 +298,12 @@ class Gth.ScriptProcess {
 		wait_callback ();
 	}
 
-	bool watch_channel (IOChannel channel, IOCondition condition, GenericArray<string> text) {
+	bool watch_channel (IOChannel channel, IOCondition condition, GenericArray<string> text, StringBuilder line) {
 		if (condition == IOCondition.HUP) {
 			return false;
 		}
 		try {
-			read_channel (channel, text);
+			read_channel (channel, text, line);
 			return true;
 		}
 		catch (Error error) {
@@ -311,13 +320,16 @@ class Gth.ScriptProcess {
 		}
 	}
 
-	void read_channel (IOChannel channel, GenericArray<string> text) throws Error {
-		var buffer = new StringBuilder ();
-		size_t terminator_pos = 0;
-		while (channel.read_line_string (buffer, out terminator_pos) == IOStatus.NORMAL) {
-			// Line without the newline character.
-			var line = buffer.str.substring (0, (long) terminator_pos);
-			text.add ((owned) line);
+	void read_channel (IOChannel channel, GenericArray<string> text, StringBuilder line) throws Error {
+		char buffer[1];
+		size_t bytes_read = 0;
+		while ((channel.read_chars (buffer, out bytes_read) == IOStatus.NORMAL)) {
+			char ch = buffer[0];
+			line.append_c (ch);
+			if (ch == '\n') {
+				text.add (line.str);
+				line.erase ();
+			}
 		}
 	}
 
@@ -333,8 +345,10 @@ class Gth.ScriptProcess {
 	}
 
 	void reset () {
-		output_text = new GenericArray<string>();
-		error_text = new GenericArray<string>();
+		output_text.length = 0;
+		error_text.length = 0;
+		output_line.erase ();
+		error_line.erase ();
 		exit_status = 0;
 	}
 
@@ -348,6 +362,8 @@ class Gth.ScriptProcess {
 	Cancellable cancellable;
 	GenericArray<string> output_text;
 	GenericArray<string> error_text;
+	StringBuilder output_line;
+	StringBuilder error_line;
 	Error exit_error;
 	int exit_status;
 
