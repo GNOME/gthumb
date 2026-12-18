@@ -80,7 +80,9 @@ public class Gth.Script : Object {
 				var iter = file_data_list.iterator ();
 				while (iter.next ()) {
 					var file = iter.get ();
-					local_job.progress = Util.calc_progress (iter.index (), total);
+					if (total > 1) {
+						local_job.progress = Util.calc_progress (iter.index (), total);
+					}
 					local_job.subtitle = file.get_display_name ();
 					var list = new GenericList<FileData>();
 					list.model.append (file);
