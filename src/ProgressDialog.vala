@@ -70,8 +70,10 @@ public class Gth.ProgressDialog : Adw.Dialog {
 	}
 
 	void add_job (Job job) {
-		jobs.model.append (job);
-		after_changing_jobs ();
+		if (!job.terminated) {
+			jobs.model.append (job);
+			after_changing_jobs ();
+		}
 	}
 
 	public void remove_row (ProgressRow row) {
