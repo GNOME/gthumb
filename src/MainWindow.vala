@@ -555,16 +555,17 @@ public class Gth.MainWindow : Gth.Window {
 			Priority.DEFAULT,
 			job.cancellable,
 			out mime_type);
-		var bytes = yield Files.read_all_async (stream, job.cancellable);
-		unowned var data_as_string = (string) bytes.get_data ();
-		var text = data_as_string.substring (0, bytes.length);
+		var bytes = yield Files.read_all_async (stream, job.cancellable, true);
+		var text = (string) Bytes.unref_to_data (bytes);
 		//stdout.printf ("> text: '%s'\n", text);
 		//stdout.printf ("> type: '%s'\n", mime_type);
 		var uris = text.split_set ("\n\r");
 		var files = new GenericList<File> ();
 		foreach (unowned var uri in uris) {
 			//stdout.printf ("> URI: %s\n", uri);
-			files.model.append (File.new_for_uri (uri));
+			if (!Strings.empty (uri)) {
+				files.model.append (File.new_for_uri (uri));
+			}
 		}
 		var source = app.get_source_for_file (destination);
 		if (mime_type == "gthumb/cut-files") {
