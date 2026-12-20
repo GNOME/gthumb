@@ -1,6 +1,6 @@
 project('gthumb',
   [ 'vala', 'c', 'cpp' ],
-  version: '4.0.3',
+  version: '4.0.4',
   license: 'GPL2+',
   meson_version: '>=1.1.0'
 )

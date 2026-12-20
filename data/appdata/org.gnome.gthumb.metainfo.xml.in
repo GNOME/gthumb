@@ -69,6 +69,34 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="4.0.4" date="2026-12-20" type="stable">
+      <description>
+        <p>This release adds the following features:</p>
+        <ul>
+          <li>Start a drag operation if Control is pressed</li>
+          <li>Allow to drop files into folders</li>
+          <li>Preferences: allow to select the zoom used after changing an image</li>
+          <li>Save As: allow to use the file selector as well</li>
+          <li>Viewer Menu: added “Sort Files” and “Hidden Files” as well</li>
+          <li>Crop: save/restore the grid options and the last used aspect ratio</li>
+          <li>File Format Preferences: show the selected value for scales</li>
+          <li>Added Alt+X to open the image overview; plus/minus to change zoom; arrow keys to scroll the image</li>
+          <li>Use an hand for the “start dragging” action</li>
+        </ul>
+        <p>This release fixes the following bugs:</p>
+        <ul>
+          <li>Load all camera RAW subtypes with libraw</li>
+          <li>Fix shortcut matching when NumLock is enabled</li>
+          <li>Show the new catalog/library dialogs above the folder selector</li>
+          <li>Edit Metadata: do not show the IPTC section for WEBP images</li>
+          <li>Make gstreamer and its plugins required</li>
+          <li>FolderTree: do not reload when changing order or showing hidden files</li>
+          <li>Playback Speed Menu: mark label as translatable</li>
+          <li>TIFF Preferences: mark compression values as translatable</li>
+        </ul>
+        <p>This release updates translations.</p>
+      </description>
+    </release>
     <release version="4.0.3" date="2026-11-15" type="stable">
       <description>
         <p>This release adds the following features:</p>
