@@ -203,13 +203,12 @@ class Gth.ScriptProcess {
 			flags |= SpawnFlags.DO_NOT_REAP_CHILD;
 		}
 		string[] env = Environ.get ();
-		int standard_input;
 		int standard_output;
 		int standard_error;
 		Process.spawn_async_with_pipes (
 			null, argv, env, flags, child_setup,
 			out child_pid,
-			out standard_input,
+			null,
 			out standard_output,
 			out standard_error
 		);
