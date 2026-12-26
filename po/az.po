@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gthumb.HEAD.az\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gthumb/-/work_items\n"
 "POT-Creation-Date: 2026-09-22 12:13+0000\n"
-"PO-Revision-Date: 2026-12-26 19:20+0300\n"
+"PO-Revision-Date: 2026-12-26 19:30+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
@@ -3184,7 +3184,7 @@ msgstr "İdxal et"
 
 #: extensions/photo_importer/callbacks.c:41
 msgid "_Removable Device…"
-msgstr "Çıxarıla bilən _qurğu…"
+msgstr "Çıxarıla bilən _cihaz…"
 
 #: extensions/photo_importer/callbacks.c:42
 msgid "F_older…"
@@ -3196,7 +3196,7 @@ msgstr "_Buradan idxal et"
 
 #: extensions/photo_importer/data/ui/photo-importer-options.ui:15
 msgid "After importing from a device:"
-msgstr "Qurğudan idxal edəndən sonra:"
+msgstr "Cihazdan idxal edəndən sonra:"
 
 #: extensions/photo_importer/data/ui/photo-importer-options.ui:42 extensions/photo_importer/data/ui/photo-importer.ui:273
 msgid "_Delete the imported files from the source"
@@ -3239,7 +3239,7 @@ msgstr "_İdxal et"
 
 #: extensions/photo_importer/dlg-photo-importer.c:584
 msgid "Import from Removable Device"
-msgstr "Çıxarıla bilən qurğudan idxal et"
+msgstr "Çıxarıla bilən cihazdan idxal et"
 
 #: extensions/photo_importer/dlg-photo-importer.c:616
 msgid "Import from Folder"
@@ -3251,7 +3251,7 @@ msgstr "Fotoları idxal et"
 
 #: extensions/photo_importer/photo_importer.extension.desktop.in.in:3
 msgid "Import photos from removable devices."
-msgstr "Çıxarıla bilən qurğulardan fotoları idxal edin."
+msgstr "Çıxarıla bilən cihazlardan fotoları idxal edin."
 
 #: extensions/raw_files/gth-metadata-provider-raw.c:91
 msgid "RAW Format"
